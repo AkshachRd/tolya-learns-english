@@ -13,57 +13,57 @@ window.DATA = {
     {
       "id": "to-be",
       "title": "Глагол to be и местоимения",
-      "videoId": "0RHucGBZOxM",
-      "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM",
+      "videoId": "zYEXcYeS9Dw",
+      "videoUrl": "https://www.youtube.com/watch?v=zYEXcYeS9Dw",
       "week": 1
     },
     {
       "id": "articles",
       "title": "Артикли a / an",
-      "videoId": "0RHucGBZOxM",
-      "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM",
+      "videoId": "sF3a2k-Ga4k",
+      "videoUrl": "https://www.youtube.com/watch?v=sF3a2k-Ga4k",
       "week": 1
     },
     {
       "id": "have-got",
       "title": "have got и притяжательные местоимения",
-      "videoId": "0RHucGBZOxM",
-      "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM",
+      "videoId": "lwpMHktLAh4",
+      "videoUrl": "https://www.youtube.com/watch?v=lwpMHktLAh4",
       "week": 2
     },
     {
       "id": "present-simple",
       "title": "Present Simple: я, ты, мы",
-      "videoId": "0RHucGBZOxM",
-      "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM",
+      "videoId": "WPxXwOKFniQ",
+      "videoUrl": "https://www.youtube.com/watch?v=WPxXwOKFniQ",
       "week": 2
     },
     {
       "id": "there-is-are",
       "title": "there is / there are",
-      "videoId": "0RHucGBZOxM",
-      "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM",
+      "videoId": "vDPdI9yJyTw",
+      "videoUrl": "https://www.youtube.com/watch?v=vDPdI9yJyTw",
       "week": 3
     },
     {
       "id": "would-like",
       "title": "would like / can I have",
-      "videoId": "0RHucGBZOxM",
-      "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM",
+      "videoId": "piNw0h93RdY",
+      "videoUrl": "https://www.youtube.com/watch?v=piNw0h93RdY",
       "week": 3
     },
     {
       "id": "like-ing",
       "title": "like + -ing и can (умение)",
-      "videoId": "0RHucGBZOxM",
-      "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM",
+      "videoId": "buImo2nxdRo",
+      "videoUrl": "https://www.youtube.com/watch?v=buImo2nxdRo",
       "week": 4
     },
     {
       "id": "present-continuous",
       "title": "Present Continuous и going to",
-      "videoId": "0RHucGBZOxM",
-      "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM",
+      "videoId": "wB9Wwizcgvc",
+      "videoUrl": "https://www.youtube.com/watch?v=wB9Wwizcgvc",
       "week": 4
     }
   ],
@@ -1264,8 +1264,8 @@ window.DATA = {
     ]
   },
   "ankiGuide": {
-    "videoId": "0RHucGBZOxM",
-    "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM",
+    "videoId": "_9UWDz_o9JY",
+    "videoUrl": "https://www.youtube.com/watch?v=_9UWDz_o9JY",
     "steps": [
       "Скачай Anki Desktop с apps.ankiweb.net и установи на компьютер.",
       "Скачай нашу колоду tolya_a1.apkg со вкладки «Колоды».",
