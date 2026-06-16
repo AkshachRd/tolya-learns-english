@@ -1,0 +1,61 @@
+import json
+import pathlib
+import pytest
+from tools.curriculum import load_curriculum, validate_curriculum
+
+FIX = pathlib.Path(__file__).parent / "fixtures" / "minimal_valid.json"
+
+
+def load_fix():
+    return json.loads(FIX.read_text(encoding="utf-8"))
+
+
+def test_minimal_fixture_is_valid():
+    assert validate_curriculum(load_fix()) is True
+
+
+def test_load_curriculum_reads_file():
+    data = load_curriculum(str(FIX))
+    assert data["meta"]["targetLevel"] == "A1"
+
+
+def test_missing_top_level_key_fails():
+    data = load_fix()
+    del data["phrases"]
+    with pytest.raises(ValueError, match="phrases"):
+        validate_curriculum(data)
+
+
+def test_weeks_count_must_match_meta():
+    data = load_fix()
+    data["weeks"] = data["weeks"][:3]
+    with pytest.raises(ValueError, match="weeks"):
+        validate_curriculum(data)
+
+
+def test_lesson_phraseid_must_exist():
+    data = load_fix()
+    data["weeks"][0]["lessons"][0]["phraseIds"] = ["does-not-exist"]
+    with pytest.raises(ValueError, match="does-not-exist"):
+        validate_curriculum(data)
+
+
+def test_lesson_grammar_topicid_must_exist():
+    data = load_fix()
+    data["weeks"][0]["lessons"][0]["grammar"]["topicId"] = "nope"
+    with pytest.raises(ValueError, match="nope"):
+        validate_curriculum(data)
+
+
+def test_quiz_answer_index_in_range():
+    data = load_fix()
+    data["weeks"][0]["lessons"][0]["quiz"][0]["answer"] = 9
+    with pytest.raises(ValueError, match="answer"):
+        validate_curriculum(data)
+
+
+def test_duplicate_phrase_id_fails():
+    data = load_fix()
+    data["phrases"].append({"id": "p001", "week": 1, "ru": "x", "en": "y"})
+    with pytest.raises(ValueError, match="duplicate"):
+        validate_curriculum(data)

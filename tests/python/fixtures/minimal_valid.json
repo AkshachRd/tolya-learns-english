@@ -1,0 +1,51 @@
+{
+  "meta": { "title": "Толя · A1", "targetLevel": "A1", "weeks": 4 },
+  "dailyRoutine": { "ankiMin": 25, "lessonMin": 25, "speakMin": 10 },
+  "grammarTopics": [
+    { "id": "to-be", "title": "Глагол to be", "videoId": "0RHucGBZOxM", "videoUrl": "https://www.youtube.com/watch?v=0RHucGBZOxM", "week": 1 }
+  ],
+  "phrases": [
+    { "id": "p001", "week": 1, "ru": "Привет!", "en": "Hi!", "example": "Hi! How are you?" }
+  ],
+  "weeks": [
+    { "id": 1, "title": "Я и знакомство", "canDo": "Могу представиться",
+      "lessons": [
+        { "id": "1-1", "title": "Привет", "canDo": "Могу поздороваться",
+          "intro": { "dialogue": [ { "en": "Hi!", "ru": "Привет!" } ] },
+          "phraseIds": ["p001"],
+          "grammar": { "topicId": "to-be", "note": "Заметь I'm в фразах" },
+          "speakingTask": { "title": "Знакомство", "context": "...", "you": ["Hi!"], "tolya": ["Hi!"] },
+          "quiz": [ { "prompt": "Как сказать «Привет»?", "options": ["Hi!", "Bye!"], "answer": 0 } ]
+        }
+      ]
+    },
+    { "id": 2, "title": "Моя жизнь", "canDo": "...", "lessons": [
+        { "id": "2-1", "title": "Семья", "canDo": "...",
+          "intro": { "dialogue": [ { "en": "This is my mum.", "ru": "Это моя мама." } ] },
+          "phraseIds": ["p001"],
+          "grammar": { "topicId": "to-be", "note": "..." },
+          "speakingTask": { "title": "Семья", "context": "...", "you": ["..."], "tolya": ["..."] },
+          "quiz": [ { "prompt": "...", "options": ["a", "b"], "answer": 1 } ] } ] },
+    { "id": 3, "title": "Еда и город", "canDo": "...", "lessons": [
+        { "id": "3-1", "title": "Кафе", "canDo": "...",
+          "intro": { "dialogue": [ { "en": "A coffee, please.", "ru": "Кофе, пожалуйста." } ] },
+          "phraseIds": ["p001"],
+          "grammar": { "topicId": "to-be", "note": "..." },
+          "speakingTask": { "title": "Кафе", "context": "...", "you": ["..."], "tolya": ["..."] },
+          "quiz": [ { "prompt": "...", "options": ["a", "b"], "answer": 0 } ] } ] },
+    { "id": 4, "title": "Планы", "canDo": "...", "lessons": [
+        { "id": "4-1", "title": "Хобби", "canDo": "...",
+          "intro": { "dialogue": [ { "en": "I like music.", "ru": "Я люблю музыку." } ] },
+          "phraseIds": ["p001"],
+          "grammar": { "topicId": "to-be", "note": "..." },
+          "speakingTask": { "title": "Выходные", "context": "...", "you": ["..."], "tolya": ["..."] },
+          "quiz": [ { "prompt": "...", "options": ["a", "b"], "answer": 1 } ] } ] }
+  ],
+  "decks": {
+    "custom": { "file": "dist/tolya_a1.apkg", "title": "Толя · A1", "desc": "Костяк месяца" },
+    "recommended": [
+      { "title": "Refold 1000 Words in English", "url": "https://ankiweb.net/shared/info/1296580445", "note": "en-en, позже" }
+    ]
+  },
+  "ankiGuide": { "videoId": "dummy", "videoUrl": "https://www.youtube.com/watch?v=dummy", "steps": ["Скачать Anki", "Импортировать колоду"] }
+}
