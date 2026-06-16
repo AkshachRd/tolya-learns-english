@@ -1243,6 +1243,587 @@
       "ru": "Расскажи о своём распорядке дня.",
       "en": "Tell me about your daily routine.",
       "example": "Tell me about your daily routine. What time do you get up?"
+    },
+    {
+      "id": "w3-001",
+      "week": 3,
+      "ru": "хлеб",
+      "en": "bread",
+      "example": "There is some bread on the table."
+    },
+    {
+      "id": "w3-002",
+      "week": 3,
+      "ru": "масло",
+      "en": "butter",
+      "example": "Can I have some butter, please?"
+    },
+    {
+      "id": "w3-003",
+      "week": 3,
+      "ru": "сыр",
+      "en": "cheese",
+      "example": "I would like a cheese sandwich."
+    },
+    {
+      "id": "w3-004",
+      "week": 3,
+      "ru": "яйцо / яйца",
+      "en": "egg / eggs",
+      "example": "There are two eggs in the fridge."
+    },
+    {
+      "id": "w3-005",
+      "week": 3,
+      "ru": "мясо",
+      "en": "meat",
+      "example": "There is some meat on the menu."
+    },
+    {
+      "id": "w3-006",
+      "week": 3,
+      "ru": "курица",
+      "en": "chicken",
+      "example": "I would like the chicken, please."
+    },
+    {
+      "id": "w3-007",
+      "week": 3,
+      "ru": "рыба",
+      "en": "fish",
+      "example": "Is there any fish on the menu?"
+    },
+    {
+      "id": "w3-008",
+      "week": 3,
+      "ru": "рис",
+      "en": "rice",
+      "example": "There is rice with chicken on the menu."
+    },
+    {
+      "id": "w3-009",
+      "week": 3,
+      "ru": "суп",
+      "en": "soup",
+      "example": "I would like a bowl of soup, please."
+    },
+    {
+      "id": "w3-010",
+      "week": 3,
+      "ru": "салат",
+      "en": "salad",
+      "example": "Can I have a salad, please?"
+    },
+    {
+      "id": "w3-011",
+      "week": 3,
+      "ru": "сэндвич",
+      "en": "sandwich",
+      "example": "There is a chicken sandwich on the menu."
+    },
+    {
+      "id": "w3-012",
+      "week": 3,
+      "ru": "пицца",
+      "en": "pizza",
+      "example": "Can I have a pizza, please?"
+    },
+    {
+      "id": "w3-013",
+      "week": 3,
+      "ru": "бургер",
+      "en": "burger",
+      "example": "I would like a burger, please."
+    },
+    {
+      "id": "w3-014",
+      "week": 3,
+      "ru": "торт",
+      "en": "cake",
+      "example": "There is a chocolate cake on the menu."
+    },
+    {
+      "id": "w3-015",
+      "week": 3,
+      "ru": "мороженое",
+      "en": "ice cream",
+      "example": "Can I have an ice cream, please?"
+    },
+    {
+      "id": "w3-016",
+      "week": 3,
+      "ru": "фрукты",
+      "en": "fruit",
+      "example": "There is some fruit on the table."
+    },
+    {
+      "id": "w3-017",
+      "week": 3,
+      "ru": "яблоко",
+      "en": "apple",
+      "example": "Can I have an apple, please?"
+    },
+    {
+      "id": "w3-018",
+      "week": 3,
+      "ru": "банан",
+      "en": "banana",
+      "example": "There are three bananas in the bag."
+    },
+    {
+      "id": "w3-019",
+      "week": 3,
+      "ru": "овощи",
+      "en": "vegetables",
+      "example": "There are vegetables on the menu today."
+    },
+    {
+      "id": "w3-020",
+      "week": 3,
+      "ru": "картофель / картошка",
+      "en": "potatoes",
+      "example": "There are potatoes with fish today."
+    },
+    {
+      "id": "w3-021",
+      "week": 3,
+      "ru": "кофе",
+      "en": "coffee",
+      "example": "I would like a coffee, please."
+    },
+    {
+      "id": "w3-022",
+      "week": 3,
+      "ru": "чай",
+      "en": "tea",
+      "example": "Can I have a tea, please?"
+    },
+    {
+      "id": "w3-023",
+      "week": 3,
+      "ru": "вода",
+      "en": "water",
+      "example": "There is some water on the table."
+    },
+    {
+      "id": "w3-024",
+      "week": 3,
+      "ru": "сок",
+      "en": "juice",
+      "example": "I would like an orange juice, please."
+    },
+    {
+      "id": "w3-025",
+      "week": 3,
+      "ru": "молоко",
+      "en": "milk",
+      "example": "Can I have a glass of milk, please?"
+    },
+    {
+      "id": "w3-026",
+      "week": 3,
+      "ru": "кола",
+      "en": "cola",
+      "example": "Can I have a cola, please?"
+    },
+    {
+      "id": "w3-027",
+      "week": 3,
+      "ru": "апельсиновый сок",
+      "en": "orange juice",
+      "example": "I would like an orange juice, please."
+    },
+    {
+      "id": "w3-028",
+      "week": 3,
+      "ru": "стакан",
+      "en": "glass",
+      "example": "Can I have a glass of water, please?"
+    },
+    {
+      "id": "w3-029",
+      "week": 3,
+      "ru": "чашка",
+      "en": "cup",
+      "example": "I would like a cup of tea, please."
+    },
+    {
+      "id": "w3-030",
+      "week": 3,
+      "ru": "бутылка",
+      "en": "bottle",
+      "example": "There is a bottle of water on the table."
+    },
+    {
+      "id": "w3-031",
+      "week": 3,
+      "ru": "Я бы хотел... / Я бы хотела...",
+      "en": "I would like...",
+      "example": "I would like a coffee, please."
+    },
+    {
+      "id": "w3-032",
+      "week": 3,
+      "ru": "Можно мне...? / Мне, пожалуйста,...",
+      "en": "Can I have...?",
+      "example": "Can I have a sandwich, please?"
+    },
+    {
+      "id": "w3-033",
+      "week": 3,
+      "ru": "Что вы будете? / Что вам?",
+      "en": "What would you like?",
+      "example": "What would you like? — I would like a tea, please."
+    },
+    {
+      "id": "w3-034",
+      "week": 3,
+      "ru": "Что-нибудь ещё?",
+      "en": "Anything else?",
+      "example": "Anything else? — No, thank you."
+    },
+    {
+      "id": "w3-035",
+      "week": 3,
+      "ru": "Нет, спасибо.",
+      "en": "No, thank you.",
+      "example": "Anything else? — No, thank you."
+    },
+    {
+      "id": "w3-036",
+      "week": 3,
+      "ru": "Конечно! (в ответ на заказ)",
+      "en": "Of course!",
+      "example": "Can I have a coffee? — Of course!"
+    },
+    {
+      "id": "w3-037",
+      "week": 3,
+      "ru": "Пожалуйста. (подавая что-то)",
+      "en": "Here you are.",
+      "example": "Here you are. — Thank you!"
+    },
+    {
+      "id": "w3-038",
+      "week": 3,
+      "ru": "Счёт, пожалуйста.",
+      "en": "Can I have the bill, please?",
+      "example": "Can I have the bill, please? — Of course!"
+    },
+    {
+      "id": "w3-039",
+      "week": 3,
+      "ru": "Приятного аппетита!",
+      "en": "Enjoy your meal!",
+      "example": "Here is your food. Enjoy your meal!"
+    },
+    {
+      "id": "w3-040",
+      "week": 3,
+      "ru": "Это вкусно!",
+      "en": "It is delicious!",
+      "example": "This pizza is delicious!"
+    },
+    {
+      "id": "w3-041",
+      "week": 3,
+      "ru": "Я голоден. / Я голодна.",
+      "en": "I am hungry.",
+      "example": "I am hungry. Can we go to a cafe?"
+    },
+    {
+      "id": "w3-042",
+      "week": 3,
+      "ru": "Я хочу пить.",
+      "en": "I am thirsty.",
+      "example": "I am thirsty. Can I have some water, please?"
+    },
+    {
+      "id": "w3-043",
+      "week": 3,
+      "ru": "меню",
+      "en": "menu",
+      "example": "Can I have the menu, please?"
+    },
+    {
+      "id": "w3-044",
+      "week": 3,
+      "ru": "столик",
+      "en": "table",
+      "example": "There is a table near the window."
+    },
+    {
+      "id": "w3-045",
+      "week": 3,
+      "ru": "на двоих",
+      "en": "for two",
+      "example": "A table for two, please."
+    },
+    {
+      "id": "w3-046",
+      "week": 3,
+      "ru": "магазин",
+      "en": "shop",
+      "example": "There is a big shop near my house."
+    },
+    {
+      "id": "w3-047",
+      "week": 3,
+      "ru": "рынок",
+      "en": "market",
+      "example": "There is a market in the city centre."
+    },
+    {
+      "id": "w3-048",
+      "week": 3,
+      "ru": "супермаркет",
+      "en": "supermarket",
+      "example": "There is a supermarket near the cafe."
+    },
+    {
+      "id": "w3-049",
+      "week": 3,
+      "ru": "Сколько это стоит?",
+      "en": "How much is it?",
+      "example": "How much is it? — It is fifty roubles."
+    },
+    {
+      "id": "w3-050",
+      "week": 3,
+      "ru": "Это стоит... (цена)",
+      "en": "It is... (price)",
+      "example": "It is twenty pounds."
+    },
+    {
+      "id": "w3-051",
+      "week": 3,
+      "ru": "дорого",
+      "en": "expensive",
+      "example": "This bag is very expensive!"
+    },
+    {
+      "id": "w3-052",
+      "week": 3,
+      "ru": "дёшево / недорого",
+      "en": "cheap",
+      "example": "This cafe is cheap and good."
+    },
+    {
+      "id": "w3-053",
+      "week": 3,
+      "ru": "двадцать",
+      "en": "twenty",
+      "example": "It is twenty pounds."
+    },
+    {
+      "id": "w3-054",
+      "week": 3,
+      "ru": "тридцать",
+      "en": "thirty",
+      "example": "The coffee is thirty roubles."
+    },
+    {
+      "id": "w3-055",
+      "week": 3,
+      "ru": "сорок",
+      "en": "forty",
+      "example": "The sandwich is forty roubles."
+    },
+    {
+      "id": "w3-056",
+      "week": 3,
+      "ru": "пятьдесят",
+      "en": "fifty",
+      "example": "It is fifty roubles."
+    },
+    {
+      "id": "w3-057",
+      "week": 3,
+      "ru": "шестьдесят",
+      "en": "sixty",
+      "example": "The pizza is sixty roubles."
+    },
+    {
+      "id": "w3-058",
+      "week": 3,
+      "ru": "семьдесят",
+      "en": "seventy",
+      "example": "It is seventy roubles."
+    },
+    {
+      "id": "w3-059",
+      "week": 3,
+      "ru": "восемьдесят",
+      "en": "eighty",
+      "example": "The burger is eighty roubles."
+    },
+    {
+      "id": "w3-060",
+      "week": 3,
+      "ru": "девяносто",
+      "en": "ninety",
+      "example": "It is ninety roubles."
+    },
+    {
+      "id": "w3-061",
+      "week": 3,
+      "ru": "сто",
+      "en": "one hundred",
+      "example": "It is one hundred roubles."
+    },
+    {
+      "id": "w3-062",
+      "week": 3,
+      "ru": "У вас есть...?",
+      "en": "Have you got...?",
+      "example": "Have you got any apples? — Yes, of course."
+    },
+    {
+      "id": "w3-063",
+      "week": 3,
+      "ru": "Я возьму это.",
+      "en": "I will take this.",
+      "example": "I will take this, please."
+    },
+    {
+      "id": "w3-064",
+      "week": 3,
+      "ru": "Есть... (ед. ч.)",
+      "en": "There is...",
+      "example": "There is a cafe on this street."
+    },
+    {
+      "id": "w3-065",
+      "week": 3,
+      "ru": "Есть... (мн. ч.)",
+      "en": "There are...",
+      "example": "There are two cafes near the station."
+    },
+    {
+      "id": "w3-066",
+      "week": 3,
+      "ru": "Нет... (ед. ч.)",
+      "en": "There is no...",
+      "example": "There is no milk in the fridge."
+    },
+    {
+      "id": "w3-067",
+      "week": 3,
+      "ru": "Нет... (мн. ч.)",
+      "en": "There are no...",
+      "example": "There are no eggs in the fridge."
+    },
+    {
+      "id": "w3-068",
+      "week": 3,
+      "ru": "Есть ли...? (ед. ч.)",
+      "en": "Is there...?",
+      "example": "Is there a market near here?"
+    },
+    {
+      "id": "w3-069",
+      "week": 3,
+      "ru": "Есть ли...? (мн. ч.)",
+      "en": "Are there...?",
+      "example": "Are there any cafes near here?"
+    },
+    {
+      "id": "w3-070",
+      "week": 3,
+      "ru": "В холодильнике есть молоко.",
+      "en": "There is some milk in the fridge.",
+      "example": "There is some milk in the fridge. Do you want some?"
+    },
+    {
+      "id": "w3-071",
+      "week": 3,
+      "ru": "На столе есть хлеб.",
+      "en": "There is some bread on the table.",
+      "example": "There is some bread on the table. Help yourself."
+    },
+    {
+      "id": "w3-072",
+      "week": 3,
+      "ru": "На этой улице есть кафе.",
+      "en": "There is a cafe on this street.",
+      "example": "There is a cafe on this street. Let us go!"
+    },
+    {
+      "id": "w3-073",
+      "week": 3,
+      "ru": "В меню есть суп.",
+      "en": "There is soup on the menu.",
+      "example": "There is soup on the menu today."
+    },
+    {
+      "id": "w3-074",
+      "week": 3,
+      "ru": "В магазине нет хлеба.",
+      "en": "There is no bread in the shop.",
+      "example": "There is no bread in the shop. Let us go to the market."
+    },
+    {
+      "id": "w3-075",
+      "week": 3,
+      "ru": "Здесь есть два кафе.",
+      "en": "There are two cafes here.",
+      "example": "There are two cafes here. Which one do you like?"
+    },
+    {
+      "id": "w3-076",
+      "week": 3,
+      "ru": "это (рядом)",
+      "en": "this",
+      "example": "This coffee is very good!"
+    },
+    {
+      "id": "w3-077",
+      "week": 3,
+      "ru": "то (далеко)",
+      "en": "that",
+      "example": "What is that? — That is a market."
+    },
+    {
+      "id": "w3-078",
+      "week": 3,
+      "ru": "Что это? (рядом)",
+      "en": "What is this?",
+      "example": "What is this? — It is a menu."
+    },
+    {
+      "id": "w3-079",
+      "week": 3,
+      "ru": "Что это? (вдали)",
+      "en": "What is that?",
+      "example": "What is that over there? — That is a supermarket."
+    },
+    {
+      "id": "w3-080",
+      "week": 3,
+      "ru": "Этот кофе вкусный!",
+      "en": "This coffee is delicious!",
+      "example": "This coffee is delicious! I love it."
+    },
+    {
+      "id": "w3-081",
+      "week": 3,
+      "ru": "рядом / неподалёку",
+      "en": "near here",
+      "example": "Is there a supermarket near here?"
+    },
+    {
+      "id": "w3-082",
+      "week": 3,
+      "ru": "в центре города",
+      "en": "in the city centre",
+      "example": "There is a big market in the city centre."
+    },
+    {
+      "id": "w3-083",
+      "week": 3,
+      "ru": "Пойдём в кафе!",
+      "en": "Let us go to a cafe!",
+      "example": "I am hungry. Let us go to a cafe!"
     }
   ],
   "weeks": [
@@ -2076,43 +2657,415 @@
       "lessons": [
         {
           "id": "3-1",
-          "title": "Заглушка — В кафе",
-          "canDo": "Могу заказать еду и напитки",
+          "title": "Еда и напитки",
+          "canDo": "Могу назвать основные продукты и напитки по-английски",
           "intro": {
             "dialogue": [
               {
-                "en": "Can I have a coffee, please?",
-                "ru": "Можно мне кофе, пожалуйста?"
+                "en": "I am hungry! Is there a cafe near here?",
+                "ru": "Я голоден! Здесь есть какое-нибудь кафе?"
               },
               {
-                "en": "Of course! Anything else?",
-                "ru": "Конечно! Что-нибудь ещё?"
+                "en": "Yes! There is a cafe on this street.",
+                "ru": "Да! На этой улице есть кафе."
+              },
+              {
+                "en": "Great! There is soup and pizza on the menu.",
+                "ru": "Отлично! В меню есть суп и пицца."
+              },
+              {
+                "en": "I would like a pizza, please!",
+                "ru": "Я бы хотел пиццу, пожалуйста!"
               }
             ]
           },
           "phraseIds": [
-            "w1-001"
+            "w3-001",
+            "w3-002",
+            "w3-003",
+            "w3-004",
+            "w3-005",
+            "w3-006",
+            "w3-007",
+            "w3-008",
+            "w3-009",
+            "w3-010",
+            "w3-011",
+            "w3-012",
+            "w3-013",
+            "w3-014",
+            "w3-015",
+            "w3-016",
+            "w3-017",
+            "w3-018",
+            "w3-019",
+            "w3-020",
+            "w3-021",
+            "w3-022",
+            "w3-023",
+            "w3-024",
+            "w3-025",
+            "w3-026",
+            "w3-027",
+            "w3-041",
+            "w3-042",
+            "w3-043",
+            "w3-083"
           ],
           "grammar": {
             "topicId": "there-is-are",
-            "note": "Заглушка — контент появится на Неделе 3."
+            "note": "Заметь: There is a cafe — «есть кафе» (единственное число). There are two cafes — «есть два кафе» (множественное число). В русском мы говорим просто «есть», а в английском нужно выбрать is или are."
           },
           "speakingTask": {
-            "title": "В кафе",
-            "context": "Сыграй роль: ты в кафе.",
+            "title": "Что есть в холодильнике?",
+            "context": "Ты (девушка) и Толя решаете, что приготовить. Ты спрашиваешь, что есть в холодильнике и что он хочет поесть.",
             "you": [
-              "What would you like?"
+              "I am hungry. Is there any bread?",
+              "Are there any eggs in the fridge?",
+              "Have you got any cheese?",
+              "What would you like for dinner?"
             ],
             "tolya": [
-              "A coffee and a sandwich, please."
+              "Yes, there is some bread on the table.",
+              "Yes, there are two eggs in the fridge.",
+              "No, there is no cheese. Let us go to the shop.",
+              "I would like soup and a salad, please."
             ]
           },
           "quiz": [
             {
-              "prompt": "Как заказать кофе?",
+              "prompt": "Как сказать «В меню есть суп» (одно блюдо)?",
               "options": [
-                "A coffee, please.",
-                "Give coffee me."
+                "There are soup on the menu.",
+                "There is soup on the menu.",
+                "There soup on the menu."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Как спросить «Здесь есть кафе?» (одно кафе)?",
+              "options": [
+                "Is there a cafe near here?",
+                "Are there a cafe near here?",
+                "There is cafe near here?"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "Что значит «I am hungry»?",
+              "options": [
+                "Я хочу пить.",
+                "Мне холодно.",
+                "Я голоден."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "3-2",
+          "title": "В кафе: заказываем еду",
+          "canDo": "Могу сделать заказ в кафе с помощью would like и can I have",
+          "intro": {
+            "dialogue": [
+              {
+                "en": "Good afternoon! What would you like?",
+                "ru": "Добрый день! Что вы будете?"
+              },
+              {
+                "en": "I would like a coffee and a sandwich, please.",
+                "ru": "Я бы хотел кофе и сэндвич, пожалуйста."
+              },
+              {
+                "en": "Of course! Anything else?",
+                "ru": "Конечно! Что-нибудь ещё?"
+              },
+              {
+                "en": "Can I have a glass of water too, please?",
+                "ru": "Можно мне ещё стакан воды, пожалуйста?"
+              }
+            ]
+          },
+          "phraseIds": [
+            "w3-021",
+            "w3-022",
+            "w3-023",
+            "w3-024",
+            "w3-025",
+            "w3-026",
+            "w3-027",
+            "w3-028",
+            "w3-029",
+            "w3-031",
+            "w3-032",
+            "w3-033",
+            "w3-034",
+            "w3-035",
+            "w3-036",
+            "w3-037",
+            "w3-038",
+            "w3-039",
+            "w3-040",
+            "w3-043",
+            "w3-044",
+            "w3-045",
+            "w1-066",
+            "w1-067",
+            "w1-069",
+            "w1-079"
+          ],
+          "grammar": {
+            "topicId": "would-like",
+            "note": "Заметь: I would like a coffee — вежливый способ сделать заказ. Это не то же самое, что I like coffee (мне нравится кофе). «Would like» = «хотел бы» — вежливая просьба. Сокращение: I'd like a coffee, please."
+          },
+          "speakingTask": {
+            "title": "Ролевая игра: в кафе",
+            "context": "Ты (девушка) — официантка в кафе. Толя — клиент. Он делает заказ по-английски.",
+            "you": [
+              "Good afternoon! What would you like?",
+              "Of course! Anything else?",
+              "Would you like a small or a large coffee?",
+              "Here you are. Enjoy your meal!"
+            ],
+            "tolya": [
+              "I would like a pizza and a salad, please.",
+              "Can I have a glass of orange juice too, please?",
+              "A large coffee, please.",
+              "Thank you! It looks delicious."
+            ]
+          },
+          "quiz": [
+            {
+              "prompt": "Как вежливо заказать кофе в кафе?",
+              "options": [
+                "I want a coffee.",
+                "Give me a coffee.",
+                "I would like a coffee, please."
+              ],
+              "answer": 2
+            },
+            {
+              "prompt": "Официант говорит «Anything else?». Что это значит?",
+              "options": [
+                "Приятного аппетита!",
+                "Что-нибудь ещё?",
+                "Сколько стоит?"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Как попросить счёт в кафе?",
+              "options": [
+                "Can I have the bill, please?",
+                "I would like money.",
+                "Where is the bill?"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "3-3",
+          "title": "Покупки: цены и числа 20–100",
+          "canDo": "Могу узнать цену и назвать числа от 20 до 100",
+          "intro": {
+            "dialogue": [
+              {
+                "en": "Excuse me. How much is this apple?",
+                "ru": "Простите. Сколько стоит это яблоко?"
+              },
+              {
+                "en": "It is thirty roubles.",
+                "ru": "Тридцать рублей."
+              },
+              {
+                "en": "And how much is that cake?",
+                "ru": "А сколько стоит тот торт?"
+              },
+              {
+                "en": "It is one hundred roubles. It is delicious!",
+                "ru": "Сто рублей. Он вкусный!"
+              }
+            ]
+          },
+          "phraseIds": [
+            "w3-017",
+            "w3-018",
+            "w3-046",
+            "w3-047",
+            "w3-048",
+            "w3-049",
+            "w3-050",
+            "w3-051",
+            "w3-052",
+            "w3-053",
+            "w3-054",
+            "w3-055",
+            "w3-056",
+            "w3-057",
+            "w3-058",
+            "w3-059",
+            "w3-060",
+            "w3-061",
+            "w3-062",
+            "w3-063",
+            "w3-076",
+            "w3-077",
+            "w3-078",
+            "w3-079",
+            "w3-081",
+            "w3-082",
+            "w1-066",
+            "w1-067",
+            "w1-071"
+          ],
+          "grammar": {
+            "topicId": "there-is-are",
+            "note": "Заметь: this — «это» (рядом), that — «то» (вдали). «How much is this?» — сколько стоит это (что рядом)? «How much is that?» — сколько стоит то (что вдали)? В русском разница не так заметна, в английском она важна."
+          },
+          "speakingTask": {
+            "title": "Ролевая игра: в магазине",
+            "context": "Ты (девушка) — продавец на рынке. Толя — покупатель. Он спрашивает о ценах и делает покупку.",
+            "you": [
+              "Good morning! Can I help you?",
+              "This apple is forty roubles. That cake is one hundred roubles.",
+              "Anything else?",
+              "That is eighty roubles in total."
+            ],
+            "tolya": [
+              "Good morning! How much is this apple?",
+              "And how much is that cake?",
+              "I will take the apple and the cake, please.",
+              "Here you are. Thank you!"
+            ]
+          },
+          "quiz": [
+            {
+              "prompt": "Как спросить «Сколько это стоит?»",
+              "options": [
+                "What price is this?",
+                "How much is it?",
+                "How many money is it?"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Ты хочешь купить яблоко, которое лежит прямо перед тобой. Как спросить цену?",
+              "options": [
+                "How much is that apple?",
+                "How much is this apple?",
+                "How much are apples?"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Сколько будет по-английски «восемьдесят»?",
+              "options": [
+                "seventy",
+                "ninety",
+                "eighty"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "3-4",
+          "title": "Город: there is / there are",
+          "canDo": "Могу описать, что есть в городе, с помощью there is / there are",
+          "intro": {
+            "dialogue": [
+              {
+                "en": "Is there a supermarket near here?",
+                "ru": "Здесь есть супермаркет?"
+              },
+              {
+                "en": "Yes, there is a supermarket in the city centre.",
+                "ru": "Да, в центре города есть супермаркет."
+              },
+              {
+                "en": "Are there any cafes near the station?",
+                "ru": "У вокзала есть кафе?"
+              },
+              {
+                "en": "Yes, there are two cafes near the station.",
+                "ru": "Да, у вокзала есть два кафе."
+              }
+            ]
+          },
+          "phraseIds": [
+            "w3-044",
+            "w3-046",
+            "w3-047",
+            "w3-048",
+            "w3-064",
+            "w3-065",
+            "w3-066",
+            "w3-067",
+            "w3-068",
+            "w3-069",
+            "w3-070",
+            "w3-071",
+            "w3-072",
+            "w3-073",
+            "w3-074",
+            "w3-075",
+            "w3-076",
+            "w3-077",
+            "w3-080",
+            "w3-081",
+            "w3-082",
+            "w3-083",
+            "w1-066",
+            "w1-067",
+            "w1-078",
+            "w1-079"
+          ],
+          "grammar": {
+            "topicId": "there-is-are",
+            "note": "Запомни структуру: There is + единственное число (There is a shop). There are + множественное число (There are two shops). Вопрос: Is there...? / Are there...? Отрицание: There is no... / There are no... В русском одно слово «есть», в английском выбираем is или are."
+          },
+          "speakingTask": {
+            "title": "Опиши свой район",
+            "context": "Ты (девушка) спрашиваешь Толю о его районе в Москве. Он рассказывает, что там есть.",
+            "you": [
+              "Is there a supermarket near your house?",
+              "Are there any cafes near you?",
+              "Is there a market in your area?",
+              "What is that big building over there?"
+            ],
+            "tolya": [
+              "Yes, there is a big supermarket near my house.",
+              "Yes, there are two cafes. One is cheap and one is expensive.",
+              "No, there is no market. But there is a big shop.",
+              "That is a cinema. There are films every day."
+            ]
+          },
+          "quiz": [
+            {
+              "prompt": "Как сказать «У вокзала есть два кафе»?",
+              "options": [
+                "There is two cafes near the station.",
+                "There are two cafes near the station.",
+                "Two cafes is near the station."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Как спросить «В этом районе есть рынок?» (один рынок)?",
+              "options": [
+                "Are there a market here?",
+                "Is there a market here?",
+                "There is a market here?"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Как сказать «В магазине нет хлеба»?",
+              "options": [
+                "There is no bread in the shop.",
+                "There are no bread in the shop.",
+                "There not bread in the shop."
               ],
               "answer": 0
             }
