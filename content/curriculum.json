@@ -1284,7 +1284,7 @@
       "week": 3,
       "ru": "курица",
       "en": "chicken",
-      "example": "I would like the chicken, please."
+      "example": "I would like chicken, please."
     },
     {
       "id": "w3-007",
@@ -1410,7 +1410,7 @@
       "week": 3,
       "ru": "сок",
       "en": "juice",
-      "example": "I would like an orange juice, please."
+      "example": "There is apple juice on the menu."
     },
     {
       "id": "w3-025",
@@ -1522,7 +1522,7 @@
       "week": 3,
       "ru": "Это вкусно!",
       "en": "It is delicious!",
-      "example": "This pizza is delicious!"
+      "example": "Mmm, it is delicious! Thank you."
     },
     {
       "id": "w3-041",
@@ -1681,9 +1681,9 @@
     {
       "id": "w3-063",
       "week": 3,
-      "ru": "Я возьму это.",
-      "en": "I will take this.",
-      "example": "I will take this, please."
+      "ru": "Можно мне это, пожалуйста?",
+      "en": "Can I have this, please?",
+      "example": "Can I have this, please? — Sure, here you are."
     },
     {
       "id": "w3-064",
@@ -1746,7 +1746,7 @@
       "week": 3,
       "ru": "На этой улице есть кафе.",
       "en": "There is a cafe on this street.",
-      "example": "There is a cafe on this street. Let us go!"
+      "example": "There is a cafe on this street. Let's go!"
     },
     {
       "id": "w3-073",
@@ -1760,14 +1760,14 @@
       "week": 3,
       "ru": "В магазине нет хлеба.",
       "en": "There is no bread in the shop.",
-      "example": "There is no bread in the shop. Let us go to the market."
+      "example": "There is no bread in the shop. Let's go to the market."
     },
     {
       "id": "w3-075",
       "week": 3,
       "ru": "Здесь есть два кафе.",
       "en": "There are two cafes here.",
-      "example": "There are two cafes here. Which one do you like?"
+      "example": "There are two cafes here. Let's go to the cheap one."
     },
     {
       "id": "w3-076",
@@ -1822,8 +1822,8 @@
       "id": "w3-083",
       "week": 3,
       "ru": "Пойдём в кафе!",
-      "en": "Let us go to a cafe!",
-      "example": "I am hungry. Let us go to a cafe!"
+      "en": "Let's go to a cafe!",
+      "example": "I'm hungry. Let's go to a cafe!"
     }
   ],
   "weeks": [
@@ -2928,14 +2928,14 @@
             "context": "Ты (девушка) — продавец на рынке. Толя — покупатель. Он спрашивает о ценах и делает покупку.",
             "you": [
               "Good morning! Can I help you?",
-              "This apple is forty roubles. That cake is one hundred roubles.",
-              "Anything else?",
-              "That is eighty roubles in total."
+              "This apple is forty roubles.",
+              "That cake is one hundred roubles. Anything else?",
+              "That is one hundred and forty roubles in total."
             ],
             "tolya": [
               "Good morning! How much is this apple?",
               "And how much is that cake?",
-              "I will take the apple and the cake, please.",
+              "Can I have the apple and the cake, please?",
               "Here you are. Thank you!"
             ]
           },
@@ -2954,7 +2954,7 @@
               "options": [
                 "How much is that apple?",
                 "How much is this apple?",
-                "How much are apples?"
+                "How many is this apple?"
               ],
               "answer": 1
             },
