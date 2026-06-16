@@ -56,6 +56,29 @@
       '<p><a href="' + url + '" target="_blank" rel="noopener">Открыть видео на YouTube</a></p>';
   }
 
+  function lessonNeighbors(data, id) {
+    var ids = orderedLessonIds(data);
+    var i = ids.indexOf(id);
+    if (i === -1) return { prevId: null, nextId: null };
+    return {
+      prevId: i > 0 ? ids[i - 1] : null,
+      nextId: i < ids.length - 1 ? ids[i + 1] : null
+    };
+  }
+
+  function lessonLocation(data, id) {
+    var weeks = data.weeks || [];
+    for (var w = 0; w < weeks.length; w++) {
+      var lessons = weeks[w].lessons || [];
+      for (var k = 0; k < lessons.length; k++) {
+        if (lessons[k].id === id) {
+          return { lesson: lessons[k], week: weeks[w], position: k + 1, weekTotal: lessons.length };
+        }
+      }
+    }
+    return null;
+  }
+
   var api = {
     progressPercent: progressPercent,
     orderedLessonIds: orderedLessonIds,
@@ -64,7 +87,9 @@
     escapeHtml: escapeHtml,
     phrasesById: phrasesById,
     topicById: topicById,
-    videoFacade: videoFacade
+    videoFacade: videoFacade,
+    lessonNeighbors: lessonNeighbors,
+    lessonLocation: lessonLocation
   };
 
   if (typeof module !== "undefined" && module.exports) {

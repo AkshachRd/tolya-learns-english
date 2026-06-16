@@ -51,3 +51,25 @@ test("videoFacade builds a thumbnail facade, not an auto-loading iframe", () => 
   assert.strictEqual(L.videoFacade({}), "");
   assert.strictEqual(L.videoFacade(null), "");
 });
+
+const NAV_DATA = { weeks: [
+  { id: 1, title: "W1", canDo: "c1", lessons: [{ id: "1-1", title: "A" }, { id: "1-2", title: "B" }] },
+  { id: 2, title: "W2", canDo: "c2", lessons: [{ id: "2-1", title: "C" }] }
+] };
+
+test("lessonNeighbors: edges, middle, cross-week, missing", () => {
+  assert.deepStrictEqual(L.lessonNeighbors(NAV_DATA, "1-1"), { prevId: null, nextId: "1-2" });
+  assert.deepStrictEqual(L.lessonNeighbors(NAV_DATA, "1-2"), { prevId: "1-1", nextId: "2-1" });
+  assert.deepStrictEqual(L.lessonNeighbors(NAV_DATA, "2-1"), { prevId: "1-2", nextId: null });
+  assert.deepStrictEqual(L.lessonNeighbors(NAV_DATA, "nope"), { prevId: null, nextId: null });
+});
+
+test("lessonLocation: position, weekTotal, week, lesson, missing", () => {
+  const loc = L.lessonLocation(NAV_DATA, "1-2");
+  assert.strictEqual(loc.position, 2);
+  assert.strictEqual(loc.weekTotal, 2);
+  assert.strictEqual(loc.week.id, 1);
+  assert.strictEqual(loc.lesson.title, "B");
+  assert.strictEqual(L.lessonLocation(NAV_DATA, "2-1").position, 1);
+  assert.strictEqual(L.lessonLocation(NAV_DATA, "nope"), null);
+});
