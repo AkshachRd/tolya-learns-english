@@ -52,6 +52,14 @@ def phrase_to_note(phrase, audio):
     )
 
 
+def image_files_for(phrase):
+    import re
+    out = []
+    for m in re.findall(r"src=['\"]([^'\"]+)['\"]", phrase.get("image") or ""):
+        out.append(os.path.join(MEDIA_DIR, "img", os.path.basename(m)))
+    return out
+
+
 async def synthesize(text, out_path):
     import edge_tts
     await edge_tts.Communicate(text, VOICE).save(out_path)
@@ -72,6 +80,7 @@ def build(curriculum_path="content/curriculum.json"):
         if not os.path.exists(out):
             asyncio.run(synthesize(p["en"], out))
         media_files.append(out)
+        media_files.extend(f for f in image_files_for(p) if os.path.exists(f))
         decks[p["week"]].add_note(phrase_to_note(p, audio=True))
 
     pkg = genanki.Package([decks[w] for w in (1, 2, 3, 4)])

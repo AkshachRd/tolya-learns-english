@@ -668,56 +668,64 @@
       "week": 2,
       "ru": "мама",
       "en": "mum",
-      "example": "My mum is a doctor."
+      "example": "My mum is a doctor.",
+      "image": "<img src='openmoji_1F469.png'>"
     },
     {
       "id": "w2-002",
       "week": 2,
       "ru": "папа",
       "en": "dad",
-      "example": "My dad works in an office."
+      "example": "My dad works in an office.",
+      "image": "<img src='openmoji_1F468.png'>"
     },
     {
       "id": "w2-003",
       "week": 2,
       "ru": "сестра",
       "en": "sister",
-      "example": "I have got one sister. Her name is Lena."
+      "example": "I have got one sister. Her name is Lena.",
+      "image": "<img src='openmoji_1F467.png'>"
     },
     {
       "id": "w2-004",
       "week": 2,
       "ru": "брат",
       "en": "brother",
-      "example": "My brother is twenty years old."
+      "example": "My brother is twenty years old.",
+      "image": "<img src='openmoji_1F466.png'>"
     },
     {
       "id": "w2-005",
       "week": 2,
       "ru": "бабушка",
       "en": "grandmother",
-      "example": "My grandmother lives in the countryside."
+      "example": "My grandmother lives in the countryside.",
+      "image": "<img src='openmoji_1F475.png'>"
     },
     {
       "id": "w2-006",
       "week": 2,
       "ru": "дедушка",
       "en": "grandfather",
-      "example": "My grandfather is seventy years old."
+      "example": "My grandfather is seventy years old.",
+      "image": "<img src='openmoji_1F474.png'>"
     },
     {
       "id": "w2-007",
       "week": 2,
       "ru": "жена",
       "en": "wife",
-      "example": "His wife is a teacher."
+      "example": "His wife is a teacher.",
+      "image": "<img src='openmoji_1F470.png'>"
     },
     {
       "id": "w2-008",
       "week": 2,
       "ru": "муж",
       "en": "husband",
-      "example": "Her husband is an engineer."
+      "example": "Her husband is an engineer.",
+      "image": "<img src='openmoji_1F935.png'>"
     },
     {
       "id": "w2-009",
@@ -738,7 +746,8 @@
       "week": 2,
       "ru": "семья",
       "en": "family",
-      "example": "I have a small family."
+      "example": "I have a small family.",
+      "image": "<img src='openmoji_1F46A.png'>"
     },
     {
       "id": "w2-012",
@@ -864,21 +873,24 @@
       "week": 2,
       "ru": "есть / питаться",
       "en": "eat",
-      "example": "I eat breakfast at eight o'clock."
+      "example": "I eat breakfast at eight o'clock.",
+      "image": "<img src='openmoji_1F374.png'>"
     },
     {
       "id": "w2-030",
       "week": 2,
       "ru": "пить",
       "en": "drink",
-      "example": "I drink coffee in the morning."
+      "example": "I drink coffee in the morning.",
+      "image": "<img src='openmoji_2615.png'>"
     },
     {
       "id": "w2-031",
       "week": 2,
       "ru": "спать",
       "en": "sleep",
-      "example": "I sleep eight hours every night."
+      "example": "I sleep eight hours every night.",
+      "image": "<img src='openmoji_1F4A4.png'>"
     },
     {
       "id": "w2-032",
@@ -906,21 +918,24 @@
       "week": 2,
       "ru": "готовить",
       "en": "cook",
-      "example": "I cook dinner in the evening."
+      "example": "I cook dinner in the evening.",
+      "image": "<img src='openmoji_1F373.png'>"
     },
     {
       "id": "w2-036",
       "week": 2,
       "ru": "смотреть телевизор",
       "en": "watch TV",
-      "example": "I watch TV after dinner."
+      "example": "I watch TV after dinner.",
+      "image": "<img src='openmoji_1F4FA.png'>"
     },
     {
       "id": "w2-037",
       "week": 2,
       "ru": "читать",
       "en": "read",
-      "example": "I read books before bed."
+      "example": "I read books before bed.",
+      "image": "<img src='openmoji_1F4D6.png'>"
     },
     {
       "id": "w2-038",
@@ -934,21 +949,24 @@
       "week": 2,
       "ru": "завтрак",
       "en": "breakfast",
-      "example": "I have breakfast at eight o'clock."
+      "example": "I have breakfast at eight o'clock.",
+      "image": "<img src='openmoji_1F373.png'>"
     },
     {
       "id": "w2-040",
       "week": 2,
       "ru": "обед",
       "en": "lunch",
-      "example": "I have lunch at one o'clock."
+      "example": "I have lunch at one o'clock.",
+      "image": "<img src='openmoji_1F37D.png'>"
     },
     {
       "id": "w2-041",
       "week": 2,
       "ru": "ужин",
       "en": "dinner",
-      "example": "We have dinner together at seven."
+      "example": "We have dinner together at seven.",
+      "image": "<img src='openmoji_1F37D.png'>"
     },
     {
       "id": "w2-042",
@@ -1158,7 +1176,8 @@
       "week": 2,
       "ru": "У меня есть собака.",
       "en": "I have got a dog.",
-      "example": "I have got a dog. His name is Rex."
+      "example": "I have got a dog. His name is Rex.",
+      "image": "<img src='openmoji_1F415.png'>"
     },
     {
       "id": "w2-072",
@@ -1249,210 +1268,240 @@
       "week": 3,
       "ru": "хлеб",
       "en": "bread",
-      "example": "There is some bread on the table."
+      "example": "There is some bread on the table.",
+      "image": "<img src='openmoji_1F35E.png'>"
     },
     {
       "id": "w3-002",
       "week": 3,
       "ru": "масло",
       "en": "butter",
-      "example": "Can I have some butter, please?"
+      "example": "Can I have some butter, please?",
+      "image": "<img src='openmoji_1F9C8.png'>"
     },
     {
       "id": "w3-003",
       "week": 3,
       "ru": "сыр",
       "en": "cheese",
-      "example": "I would like a cheese sandwich."
+      "example": "I would like a cheese sandwich.",
+      "image": "<img src='openmoji_1F9C0.png'>"
     },
     {
       "id": "w3-004",
       "week": 3,
       "ru": "яйцо / яйца",
       "en": "egg / eggs",
-      "example": "There are two eggs in the fridge."
+      "example": "There are two eggs in the fridge.",
+      "image": "<img src='openmoji_1F95A.png'>"
     },
     {
       "id": "w3-005",
       "week": 3,
       "ru": "мясо",
       "en": "meat",
-      "example": "There is some meat on the menu."
+      "example": "There is some meat on the menu.",
+      "image": "<img src='openmoji_1F969.png'>"
     },
     {
       "id": "w3-006",
       "week": 3,
       "ru": "курица",
       "en": "chicken",
-      "example": "I would like chicken, please."
+      "example": "I would like chicken, please.",
+      "image": "<img src='openmoji_1F357.png'>"
     },
     {
       "id": "w3-007",
       "week": 3,
       "ru": "рыба",
       "en": "fish",
-      "example": "Is there any fish on the menu?"
+      "example": "Is there any fish on the menu?",
+      "image": "<img src='openmoji_1F41F.png'>"
     },
     {
       "id": "w3-008",
       "week": 3,
       "ru": "рис",
       "en": "rice",
-      "example": "There is rice with chicken on the menu."
+      "example": "There is rice with chicken on the menu.",
+      "image": "<img src='openmoji_1F35A.png'>"
     },
     {
       "id": "w3-009",
       "week": 3,
       "ru": "суп",
       "en": "soup",
-      "example": "I would like a bowl of soup, please."
+      "example": "I would like a bowl of soup, please.",
+      "image": "<img src='openmoji_1F35C.png'>"
     },
     {
       "id": "w3-010",
       "week": 3,
       "ru": "салат",
       "en": "salad",
-      "example": "Can I have a salad, please?"
+      "example": "Can I have a salad, please?",
+      "image": "<img src='openmoji_1F957.png'>"
     },
     {
       "id": "w3-011",
       "week": 3,
       "ru": "сэндвич",
       "en": "sandwich",
-      "example": "There is a chicken sandwich on the menu."
+      "example": "There is a chicken sandwich on the menu.",
+      "image": "<img src='openmoji_1F96A.png'>"
     },
     {
       "id": "w3-012",
       "week": 3,
       "ru": "пицца",
       "en": "pizza",
-      "example": "Can I have a pizza, please?"
+      "example": "Can I have a pizza, please?",
+      "image": "<img src='openmoji_1F355.png'>"
     },
     {
       "id": "w3-013",
       "week": 3,
       "ru": "бургер",
       "en": "burger",
-      "example": "I would like a burger, please."
+      "example": "I would like a burger, please.",
+      "image": "<img src='openmoji_1F354.png'>"
     },
     {
       "id": "w3-014",
       "week": 3,
       "ru": "торт",
       "en": "cake",
-      "example": "There is a chocolate cake on the menu."
+      "example": "There is a chocolate cake on the menu.",
+      "image": "<img src='openmoji_1F370.png'>"
     },
     {
       "id": "w3-015",
       "week": 3,
       "ru": "мороженое",
       "en": "ice cream",
-      "example": "Can I have an ice cream, please?"
+      "example": "Can I have an ice cream, please?",
+      "image": "<img src='openmoji_1F368.png'>"
     },
     {
       "id": "w3-016",
       "week": 3,
       "ru": "фрукты",
       "en": "fruit",
-      "example": "There is some fruit on the table."
+      "example": "There is some fruit on the table.",
+      "image": "<img src='openmoji_1F34E.png'>"
     },
     {
       "id": "w3-017",
       "week": 3,
       "ru": "яблоко",
       "en": "apple",
-      "example": "Can I have an apple, please?"
+      "example": "Can I have an apple, please?",
+      "image": "<img src='openmoji_1F34E.png'>"
     },
     {
       "id": "w3-018",
       "week": 3,
       "ru": "банан",
       "en": "banana",
-      "example": "There are three bananas in the bag."
+      "example": "There are three bananas in the bag.",
+      "image": "<img src='openmoji_1F34C.png'>"
     },
     {
       "id": "w3-019",
       "week": 3,
       "ru": "овощи",
       "en": "vegetables",
-      "example": "There are vegetables on the menu today."
+      "example": "There are vegetables on the menu today.",
+      "image": "<img src='openmoji_1F966.png'>"
     },
     {
       "id": "w3-020",
       "week": 3,
       "ru": "картофель / картошка",
       "en": "potatoes",
-      "example": "There are potatoes with fish today."
+      "example": "There are potatoes with fish today.",
+      "image": "<img src='openmoji_1F954.png'>"
     },
     {
       "id": "w3-021",
       "week": 3,
       "ru": "кофе",
       "en": "coffee",
-      "example": "I would like a coffee, please."
+      "example": "I would like a coffee, please.",
+      "image": "<img src='openmoji_2615.png'>"
     },
     {
       "id": "w3-022",
       "week": 3,
       "ru": "чай",
       "en": "tea",
-      "example": "Can I have a tea, please?"
+      "example": "Can I have a tea, please?",
+      "image": "<img src='openmoji_1F375.png'>"
     },
     {
       "id": "w3-023",
       "week": 3,
       "ru": "вода",
       "en": "water",
-      "example": "There is some water on the table."
+      "example": "There is some water on the table.",
+      "image": "<img src='openmoji_1F4A7.png'>"
     },
     {
       "id": "w3-024",
       "week": 3,
       "ru": "сок",
       "en": "juice",
-      "example": "There is apple juice on the menu."
+      "example": "There is apple juice on the menu.",
+      "image": "<img src='openmoji_1F9C3.png'>"
     },
     {
       "id": "w3-025",
       "week": 3,
       "ru": "молоко",
       "en": "milk",
-      "example": "Can I have a glass of milk, please?"
+      "example": "Can I have a glass of milk, please?",
+      "image": "<img src='openmoji_1F95B.png'>"
     },
     {
       "id": "w3-026",
       "week": 3,
       "ru": "кола",
       "en": "cola",
-      "example": "Can I have a cola, please?"
+      "example": "Can I have a cola, please?",
+      "image": "<img src='openmoji_1F97A.png'>"
     },
     {
       "id": "w3-027",
       "week": 3,
       "ru": "апельсиновый сок",
       "en": "orange juice",
-      "example": "I would like an orange juice, please."
+      "example": "I would like an orange juice, please.",
+      "image": "<img src='openmoji_1F9C3.png'>"
     },
     {
       "id": "w3-028",
       "week": 3,
       "ru": "стакан",
       "en": "glass",
-      "example": "Can I have a glass of water, please?"
+      "example": "Can I have a glass of water, please?",
+      "image": "<img src='openmoji_1F964.png'>"
     },
     {
       "id": "w3-029",
       "week": 3,
       "ru": "чашка",
       "en": "cup",
-      "example": "I would like a cup of tea, please."
+      "example": "I would like a cup of tea, please.",
+      "image": "<img src='openmoji_2615.png'>"
     },
     {
       "id": "w3-030",
       "week": 3,
       "ru": "бутылка",
       "en": "bottle",
-      "example": "There is a bottle of water on the table."
+      "example": "There is a bottle of water on the table.",
+      "image": "<img src='openmoji_1F37E.png'>"
     },
     {
       "id": "w3-031",
@@ -1543,14 +1592,16 @@
       "week": 3,
       "ru": "меню",
       "en": "menu",
-      "example": "Can I have the menu, please?"
+      "example": "Can I have the menu, please?",
+      "image": "<img src='openmoji_1F4CB.png'>"
     },
     {
       "id": "w3-044",
       "week": 3,
       "ru": "столик",
       "en": "table",
-      "example": "There is a table near the window."
+      "example": "There is a table near the window.",
+      "image": "<img src='openmoji_1F4BA.png'>"
     },
     {
       "id": "w3-045",
@@ -1564,21 +1615,24 @@
       "week": 3,
       "ru": "магазин",
       "en": "shop",
-      "example": "There is a big shop near my house."
+      "example": "There is a big shop near my house.",
+      "image": "<img src='openmoji_1F6D2.png'>"
     },
     {
       "id": "w3-047",
       "week": 3,
       "ru": "рынок",
       "en": "market",
-      "example": "There is a market in the city centre."
+      "example": "There is a market in the city centre.",
+      "image": "<img src='openmoji_1F3EA.png'>"
     },
     {
       "id": "w3-048",
       "week": 3,
       "ru": "супермаркет",
       "en": "supermarket",
-      "example": "There is a supermarket near the cafe."
+      "example": "There is a supermarket near the cafe.",
+      "image": "<img src='openmoji_1F3EC.png'>"
     },
     {
       "id": "w3-049",
@@ -1830,14 +1884,16 @@
       "week": 4,
       "ru": "плавать",
       "en": "swim",
-      "example": "I can swim. Can you swim?"
+      "example": "I can swim. Can you swim?",
+      "image": "<img src='openmoji_1F3CA.png'>"
     },
     {
       "id": "w4-002",
       "week": 4,
       "ru": "бегать",
       "en": "run",
-      "example": "I like running in the park."
+      "example": "I like running in the park.",
+      "image": "<img src='openmoji_1F3C3.png'>"
     },
     {
       "id": "w4-003",
@@ -1851,49 +1907,56 @@
       "week": 4,
       "ru": "рисовать",
       "en": "draw",
-      "example": "She loves drawing pictures."
+      "example": "She loves drawing pictures.",
+      "image": "<img src='openmoji_1F58C.png'>"
     },
     {
       "id": "w4-005",
       "week": 4,
       "ru": "петь",
       "en": "sing",
-      "example": "I can sing! I love singing."
+      "example": "I can sing! I love singing.",
+      "image": "<img src='openmoji_1F3A4.png'>"
     },
     {
       "id": "w4-006",
       "week": 4,
       "ru": "танцевать",
       "en": "dance",
-      "example": "Do you like dancing?"
+      "example": "Do you like dancing?",
+      "image": "<img src='openmoji_1F483.png'>"
     },
     {
       "id": "w4-007",
       "week": 4,
       "ru": "играть на гитаре",
       "en": "play the guitar",
-      "example": "He can play the guitar very well."
+      "example": "He can play the guitar very well.",
+      "image": "<img src='openmoji_1F3B8.png'>"
     },
     {
       "id": "w4-008",
       "week": 4,
       "ru": "кататься на велосипеде",
       "en": "ride a bike",
-      "example": "I like riding a bike at weekends."
+      "example": "I like riding a bike at weekends.",
+      "image": "<img src='openmoji_1F6B2.png'>"
     },
     {
       "id": "w4-009",
       "week": 4,
       "ru": "гулять / ходить пешком",
       "en": "walk",
-      "example": "I love walking in the park."
+      "example": "I love walking in the park.",
+      "image": "<img src='openmoji_1F6B6.png'>"
     },
     {
       "id": "w4-010",
       "week": 4,
       "ru": "играть в футбол",
       "en": "play football",
-      "example": "He likes playing football with his friends."
+      "example": "He likes playing football with his friends.",
+      "image": "<img src='openmoji_26BD.png'>"
     },
     {
       "id": "w4-011",
@@ -2222,21 +2285,24 @@
       "week": 4,
       "ru": "парк",
       "en": "park",
-      "example": "Let's go to the park this afternoon!"
+      "example": "Let's go to the park this afternoon!",
+      "image": "<img src='openmoji_1F333.png'>"
     },
     {
       "id": "w4-058",
       "week": 4,
       "ru": "кино / кинотеатр",
       "en": "cinema",
-      "example": "I'm going to go to the cinema on Friday."
+      "example": "I'm going to go to the cinema on Friday.",
+      "image": "<img src='openmoji_1F3A6.png'>"
     },
     {
       "id": "w4-059",
       "week": 4,
       "ru": "бассейн",
       "en": "swimming pool",
-      "example": "There is a swimming pool near our house."
+      "example": "There is a swimming pool near our house.",
+      "image": "<img src='openmoji_1F3CA.png'>"
     },
     {
       "id": "w4-060",
