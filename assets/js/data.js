@@ -1824,6 +1824,566 @@ window.DATA = {
       "ru": "Пойдём в кафе!",
       "en": "Let's go to a cafe!",
       "example": "I'm hungry. Let's go to a cafe!"
+    },
+    {
+      "id": "w4-001",
+      "week": 4,
+      "ru": "плавать",
+      "en": "swim",
+      "example": "I can swim. Can you swim?"
+    },
+    {
+      "id": "w4-002",
+      "week": 4,
+      "ru": "бегать",
+      "en": "run",
+      "example": "I like running in the park."
+    },
+    {
+      "id": "w4-003",
+      "week": 4,
+      "ru": "готовить (еду)",
+      "en": "cook",
+      "example": "I can't cook. Can you cook?"
+    },
+    {
+      "id": "w4-004",
+      "week": 4,
+      "ru": "рисовать",
+      "en": "draw",
+      "example": "She loves drawing pictures."
+    },
+    {
+      "id": "w4-005",
+      "week": 4,
+      "ru": "петь",
+      "en": "sing",
+      "example": "I can sing! I love singing."
+    },
+    {
+      "id": "w4-006",
+      "week": 4,
+      "ru": "танцевать",
+      "en": "dance",
+      "example": "Do you like dancing?"
+    },
+    {
+      "id": "w4-007",
+      "week": 4,
+      "ru": "играть на гитаре",
+      "en": "play the guitar",
+      "example": "He can play the guitar very well."
+    },
+    {
+      "id": "w4-008",
+      "week": 4,
+      "ru": "кататься на велосипеде",
+      "en": "ride a bike",
+      "example": "I like riding a bike at weekends."
+    },
+    {
+      "id": "w4-009",
+      "week": 4,
+      "ru": "гулять / ходить пешком",
+      "en": "walk",
+      "example": "I love walking in the park."
+    },
+    {
+      "id": "w4-010",
+      "week": 4,
+      "ru": "играть в футбол",
+      "en": "play football",
+      "example": "He likes playing football with his friends."
+    },
+    {
+      "id": "w4-011",
+      "week": 4,
+      "ru": "Я люблю плавать.",
+      "en": "I love swimming.",
+      "example": "I love swimming. It's great exercise!"
+    },
+    {
+      "id": "w4-012",
+      "week": 4,
+      "ru": "Я ненавижу вставать рано.",
+      "en": "I hate getting up early.",
+      "example": "I hate getting up early on Mondays."
+    },
+    {
+      "id": "w4-013",
+      "week": 4,
+      "ru": "Что ты любишь делать?",
+      "en": "What do you like doing?",
+      "example": "What do you like doing at weekends?"
+    },
+    {
+      "id": "w4-014",
+      "week": 4,
+      "ru": "Мне нравится смотреть фильмы.",
+      "en": "I like watching films.",
+      "example": "I like watching films in the evening."
+    },
+    {
+      "id": "w4-015",
+      "week": 4,
+      "ru": "Мне нравится слушать музыку.",
+      "en": "I like listening to music.",
+      "example": "I like listening to music when I cook."
+    },
+    {
+      "id": "w4-016",
+      "week": 4,
+      "ru": "Мне нравится читать книги.",
+      "en": "I like reading books.",
+      "example": "I like reading books before bed."
+    },
+    {
+      "id": "w4-017",
+      "week": 4,
+      "ru": "Мне не нравится готовить.",
+      "en": "I don't like cooking.",
+      "example": "I don't like cooking. Let's order pizza!"
+    },
+    {
+      "id": "w4-018",
+      "week": 4,
+      "ru": "Мне нравится играть в игры.",
+      "en": "I like playing games.",
+      "example": "I like playing games on my phone."
+    },
+    {
+      "id": "w4-019",
+      "week": 4,
+      "ru": "По выходным я люблю гулять.",
+      "en": "At weekends I like walking.",
+      "example": "At weekends I like walking in the park."
+    },
+    {
+      "id": "w4-020",
+      "week": 4,
+      "ru": "Я умею плавать.",
+      "en": "I can swim.",
+      "example": "I can swim, but I can't dive."
+    },
+    {
+      "id": "w4-021",
+      "week": 4,
+      "ru": "Я не умею готовить.",
+      "en": "I can't cook.",
+      "example": "I can't cook. Can you cook?"
+    },
+    {
+      "id": "w4-022",
+      "week": 4,
+      "ru": "Ты умеешь петь?",
+      "en": "Can you sing?",
+      "example": "Can you sing? I love music!"
+    },
+    {
+      "id": "w4-023",
+      "week": 4,
+      "ru": "Я умею немного говорить по-английски.",
+      "en": "I can speak a little English.",
+      "example": "I can speak a little English. It's not easy!"
+    },
+    {
+      "id": "w4-024",
+      "week": 4,
+      "ru": "Он не умеет водить машину.",
+      "en": "He can't drive.",
+      "example": "He can't drive. He goes everywhere by bus."
+    },
+    {
+      "id": "w4-025",
+      "week": 4,
+      "ru": "Она умеет играть на пианино.",
+      "en": "She can play the piano.",
+      "example": "She can play the piano really well."
+    },
+    {
+      "id": "w4-026",
+      "week": 4,
+      "ru": "Мы не умеем танцевать.",
+      "en": "We can't dance.",
+      "example": "We can't dance, but we love music!"
+    },
+    {
+      "id": "w4-027",
+      "week": 4,
+      "ru": "Что ты умеешь делать?",
+      "en": "What can you do?",
+      "example": "What can you do? Can you cook or draw?"
+    },
+    {
+      "id": "w4-028",
+      "week": 4,
+      "ru": "Я сейчас читаю.",
+      "en": "I'm reading.",
+      "example": "I'm reading a great book right now."
+    },
+    {
+      "id": "w4-029",
+      "week": 4,
+      "ru": "Она сейчас смотрит телевизор.",
+      "en": "She's watching TV.",
+      "example": "She's watching TV. Don't call her now."
+    },
+    {
+      "id": "w4-030",
+      "week": 4,
+      "ru": "Что ты сейчас делаешь?",
+      "en": "What are you doing?",
+      "example": "What are you doing right now?"
+    },
+    {
+      "id": "w4-031",
+      "week": 4,
+      "ru": "Я сейчас слушаю музыку.",
+      "en": "I'm listening to music.",
+      "example": "I'm listening to music. It's so relaxing!"
+    },
+    {
+      "id": "w4-032",
+      "week": 4,
+      "ru": "Они сейчас играют в футбол.",
+      "en": "They're playing football.",
+      "example": "They're playing football in the park."
+    },
+    {
+      "id": "w4-033",
+      "week": 4,
+      "ru": "Он сейчас готовит обед.",
+      "en": "He's cooking lunch.",
+      "example": "He's cooking lunch. It smells good!"
+    },
+    {
+      "id": "w4-034",
+      "week": 4,
+      "ru": "Мы сейчас гуляем в парке.",
+      "en": "We're walking in the park.",
+      "example": "We're walking in the park. The weather is great!"
+    },
+    {
+      "id": "w4-035",
+      "week": 4,
+      "ru": "Я сейчас не сплю, я работаю.",
+      "en": "I'm not sleeping, I'm working.",
+      "example": "I'm not sleeping, I'm working on my English!"
+    },
+    {
+      "id": "w4-036",
+      "week": 4,
+      "ru": "Что он сейчас делает?",
+      "en": "What is he doing?",
+      "example": "What is he doing? Is he reading?"
+    },
+    {
+      "id": "w4-037",
+      "week": 4,
+      "ru": "Она сейчас бежит.",
+      "en": "She's running.",
+      "example": "She's running in the park right now."
+    },
+    {
+      "id": "w4-038",
+      "week": 4,
+      "ru": "Я собираюсь пойти в кино.",
+      "en": "I'm going to go to the cinema.",
+      "example": "I'm going to go to the cinema on Saturday."
+    },
+    {
+      "id": "w4-039",
+      "week": 4,
+      "ru": "Мы собираемся встретиться в субботу.",
+      "en": "We're going to meet on Saturday.",
+      "example": "We're going to meet on Saturday. Is that OK?"
+    },
+    {
+      "id": "w4-040",
+      "week": 4,
+      "ru": "Давай пойдём в парк!",
+      "en": "Let's go to the park!",
+      "example": "It's sunny. Let's go to the park!"
+    },
+    {
+      "id": "w4-041",
+      "week": 4,
+      "ru": "Давай посмотрим фильм!",
+      "en": "Let's watch a film!",
+      "example": "I'm bored. Let's watch a film!"
+    },
+    {
+      "id": "w4-042",
+      "week": 4,
+      "ru": "Ты хочешь пойти погулять?",
+      "en": "Would you like to go for a walk?",
+      "example": "Would you like to go for a walk this evening?"
+    },
+    {
+      "id": "w4-043",
+      "week": 4,
+      "ru": "Ты хочешь поиграть в теннис?",
+      "en": "Would you like to play tennis?",
+      "example": "Would you like to play tennis on Sunday?"
+    },
+    {
+      "id": "w4-044",
+      "week": 4,
+      "ru": "Да, с удовольствием!",
+      "en": "Yes, I'd love to!",
+      "example": "Would you like to go to the cinema? — Yes, I'd love to!"
+    },
+    {
+      "id": "w4-045",
+      "week": 4,
+      "ru": "Извини, я не могу.",
+      "en": "Sorry, I can't.",
+      "example": "Would you like to go out? — Sorry, I can't."
+    },
+    {
+      "id": "w4-046",
+      "week": 4,
+      "ru": "В котором часу?",
+      "en": "What time?",
+      "example": "Let's meet at the park. — What time?"
+    },
+    {
+      "id": "w4-047",
+      "week": 4,
+      "ru": "Встретимся в два часа.",
+      "en": "Let's meet at two o'clock.",
+      "example": "Let's meet at two o'clock near the cinema."
+    },
+    {
+      "id": "w4-048",
+      "week": 4,
+      "ru": "Где встретимся?",
+      "en": "Where shall we meet?",
+      "example": "Where shall we meet? Near the cafe?"
+    },
+    {
+      "id": "w4-049",
+      "week": 4,
+      "ru": "Встретимся у входа.",
+      "en": "Let's meet at the entrance.",
+      "example": "Let's meet at the entrance at three o'clock."
+    },
+    {
+      "id": "w4-050",
+      "week": 4,
+      "ru": "Звучит здорово!",
+      "en": "That sounds great!",
+      "example": "Let's go to the park! — That sounds great!"
+    },
+    {
+      "id": "w4-051",
+      "week": 4,
+      "ru": "Хорошая идея!",
+      "en": "Good idea!",
+      "example": "Let's watch a film tonight. — Good idea!"
+    },
+    {
+      "id": "w4-052",
+      "week": 4,
+      "ru": "В субботу",
+      "en": "on Saturday",
+      "example": "I'm going to go swimming on Saturday."
+    },
+    {
+      "id": "w4-053",
+      "week": 4,
+      "ru": "В воскресенье",
+      "en": "on Sunday",
+      "example": "Would you like to go for a walk on Sunday?"
+    },
+    {
+      "id": "w4-054",
+      "week": 4,
+      "ru": "на этих выходных",
+      "en": "at the weekend / this weekend",
+      "example": "What are you going to do this weekend?"
+    },
+    {
+      "id": "w4-055",
+      "week": 4,
+      "ru": "вечером",
+      "en": "in the evening",
+      "example": "I like reading in the evening."
+    },
+    {
+      "id": "w4-056",
+      "week": 4,
+      "ru": "сейчас / прямо сейчас",
+      "en": "now / right now",
+      "example": "What are you doing right now?"
+    },
+    {
+      "id": "w4-057",
+      "week": 4,
+      "ru": "парк",
+      "en": "park",
+      "example": "Let's go to the park this afternoon!"
+    },
+    {
+      "id": "w4-058",
+      "week": 4,
+      "ru": "кино / кинотеатр",
+      "en": "cinema",
+      "example": "I'm going to go to the cinema on Friday."
+    },
+    {
+      "id": "w4-059",
+      "week": 4,
+      "ru": "бассейн",
+      "en": "swimming pool",
+      "example": "There is a swimming pool near our house."
+    },
+    {
+      "id": "w4-060",
+      "week": 4,
+      "ru": "Я собираюсь поплавать в бассейне.",
+      "en": "I'm going to swim in the pool.",
+      "example": "I'm going to swim in the pool on Saturday morning."
+    },
+    {
+      "id": "w4-061",
+      "week": 4,
+      "ru": "Мне это нравится.",
+      "en": "I like it.",
+      "example": "Do you like swimming? — Yes, I like it a lot!"
+    },
+    {
+      "id": "w4-062",
+      "week": 4,
+      "ru": "Мне это не нравится.",
+      "en": "I don't like it.",
+      "example": "Do you like running? — No, I don't like it."
+    },
+    {
+      "id": "w4-063",
+      "week": 4,
+      "ru": "Это весело!",
+      "en": "It's fun!",
+      "example": "I love dancing. It's fun!"
+    },
+    {
+      "id": "w4-064",
+      "week": 4,
+      "ru": "Это скучно.",
+      "en": "It's boring.",
+      "example": "I don't like watching sport. It's boring."
+    },
+    {
+      "id": "w4-065",
+      "week": 4,
+      "ru": "Я сейчас пью кофе.",
+      "en": "I'm drinking coffee.",
+      "example": "I'm drinking coffee and reading a book."
+    },
+    {
+      "id": "w4-066",
+      "week": 4,
+      "ru": "Они сейчас разговаривают.",
+      "en": "They're talking.",
+      "example": "They're talking in the kitchen right now."
+    },
+    {
+      "id": "w4-067",
+      "week": 4,
+      "ru": "Ты сейчас занят?",
+      "en": "Are you busy right now?",
+      "example": "Are you busy right now? Can we talk?"
+    },
+    {
+      "id": "w4-068",
+      "week": 4,
+      "ru": "Я сейчас занят.",
+      "en": "I'm busy right now.",
+      "example": "Sorry, I'm busy right now. Let's talk later."
+    },
+    {
+      "id": "w4-069",
+      "week": 4,
+      "ru": "Я хочу пойти куда-нибудь в субботу.",
+      "en": "I want to go somewhere on Saturday.",
+      "example": "I want to go somewhere on Saturday. Any ideas?"
+    },
+    {
+      "id": "w4-070",
+      "week": 4,
+      "ru": "Что ты собираешься делать в воскресенье?",
+      "en": "What are you going to do on Sunday?",
+      "example": "What are you going to do on Sunday? Let's meet!"
+    },
+    {
+      "id": "w4-071",
+      "week": 4,
+      "ru": "Я собираюсь остаться дома.",
+      "en": "I'm going to stay at home.",
+      "example": "I'm going to stay at home and watch films."
+    },
+    {
+      "id": "w4-072",
+      "week": 4,
+      "ru": "Давай встретимся в субботу!",
+      "en": "Let's meet on Saturday!",
+      "example": "Let's meet on Saturday! We can go to the park."
+    },
+    {
+      "id": "w4-073",
+      "week": 4,
+      "ru": "Договорились!",
+      "en": "It's a deal! / Agreed!",
+      "example": "Let's meet at three. — It's a deal!"
+    },
+    {
+      "id": "w4-074",
+      "week": 4,
+      "ru": "Я не умею рисовать.",
+      "en": "I can't draw.",
+      "example": "I can't draw. Can you draw?"
+    },
+    {
+      "id": "w4-075",
+      "week": 4,
+      "ru": "Ты умеешь кататься на велосипеде?",
+      "en": "Can you ride a bike?",
+      "example": "Can you ride a bike? Let's go cycling!"
+    },
+    {
+      "id": "w4-076",
+      "week": 4,
+      "ru": "По выходным я обычно гуляю в парке.",
+      "en": "At weekends I usually walk in the park.",
+      "example": "At weekends I usually walk in the park with my friends."
+    },
+    {
+      "id": "w4-077",
+      "week": 4,
+      "ru": "Чем ты занимаешься в свободное время?",
+      "en": "What do you do in your free time?",
+      "example": "What do you do in your free time? Do you have any hobbies?"
+    },
+    {
+      "id": "w4-078",
+      "week": 4,
+      "ru": "У меня есть хобби.",
+      "en": "I've got a hobby.",
+      "example": "I've got a hobby. I love drawing."
+    },
+    {
+      "id": "w4-079",
+      "week": 4,
+      "ru": "Я люблю проводить время на природе.",
+      "en": "I love spending time outdoors.",
+      "example": "I love spending time outdoors at weekends."
+    },
+    {
+      "id": "w4-080",
+      "week": 4,
+      "ru": "Я собираюсь позвонить тебе позже.",
+      "en": "I'm going to call you later.",
+      "example": "I'm going to call you later, OK?"
     }
   ],
   "weeks": [
@@ -3080,45 +3640,390 @@ window.DATA = {
       "lessons": [
         {
           "id": "4-1",
-          "title": "Заглушка — Хобби и планы",
-          "canDo": "Могу рассказать о своих увлечениях",
+          "title": "Хобби и вкусы: like/love/hate + -ing",
+          "canDo": "Могу рассказать о том, что мне нравится и не нравится делать",
           "intro": {
             "dialogue": [
               {
-                "en": "What do you like doing?",
-                "ru": "Что ты любишь делать?"
+                "en": "What do you like doing at weekends?",
+                "ru": "Что ты любишь делать по выходным?"
               },
               {
-                "en": "I like listening to music and watching films.",
-                "ru": "Я люблю слушать музыку и смотреть фильмы."
+                "en": "I love swimming and I like reading books. What about you?",
+                "ru": "Я обожаю плавать и люблю читать книги. А ты?"
+              },
+              {
+                "en": "I like watching films, but I hate getting up early!",
+                "ru": "Я люблю смотреть фильмы, но ненавижу вставать рано!"
+              },
+              {
+                "en": "Me too! I don't like cooking either.",
+                "ru": "Я тоже! И готовить мне тоже не нравится."
               }
             ]
           },
           "phraseIds": [
-            "w1-001"
+            "w4-001",
+            "w4-002",
+            "w4-003",
+            "w4-004",
+            "w4-005",
+            "w4-006",
+            "w4-007",
+            "w4-008",
+            "w4-009",
+            "w4-010",
+            "w4-011",
+            "w4-012",
+            "w4-013",
+            "w4-014",
+            "w4-015",
+            "w4-016",
+            "w4-017",
+            "w4-018",
+            "w4-019",
+            "w4-061",
+            "w4-062",
+            "w4-063",
+            "w4-064",
+            "w4-077",
+            "w4-078",
+            "w4-079"
           ],
           "grammar": {
             "topicId": "like-ing",
-            "note": "Заглушка — контент появится на Неделе 4."
+            "note": "Заметь: после like, love, hate в английском всегда стоит глагол с -ing: I like swimming (не «swim»). Это главное правило! I love swimming. She hates cooking. Do you like reading? Запомни три степени: love (обожаю) > like (нравится) > hate (ненавижу). Отрицание: I don't like cooking."
           },
           "speakingTask": {
-            "title": "Хобби",
-            "context": "Поговорите о хобби.",
+            "title": "Что мы любим?",
+            "context": "Ты (девушка) и Толя рассказываете друг другу о своих вкусах и хобби. Используйте like/love/hate + -ing.",
             "you": [
-              "What do you like doing?"
+              "What do you like doing at weekends?",
+              "Do you like cooking?",
+              "I love swimming! Do you like swimming too?",
+              "What do you hate doing?"
             ],
             "tolya": [
-              "I like watching films and listening to music."
+              "I like watching films and listening to music at weekends.",
+              "No, I don't like cooking. I hate cooking!",
+              "Yes, I like swimming. It's fun!",
+              "I hate getting up early. It's terrible!"
             ]
           },
           "quiz": [
             {
-              "prompt": "Как сказать «Я люблю читать»?",
+              "prompt": "Как сказать «Она обожает плавать»?",
               "options": [
-                "I like reading.",
-                "I like to read books always."
+                "She loves swim.",
+                "She loves swimming.",
+                "She love to swim."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Как сказать «Мне не нравится готовить»?",
+              "options": [
+                "I don't like cooking.",
+                "I don't like cook.",
+                "I not like cooking."
               ],
               "answer": 0
+            },
+            {
+              "prompt": "Друг спрашивает «Do you like reading?» — что означает этот вопрос?",
+              "options": [
+                "Ты сейчас читаешь?",
+                "Ты умеешь читать?",
+                "Тебе нравится читать?"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "4-2",
+          "title": "Умения: I can / I can't",
+          "canDo": "Могу рассказать, что умею и что не умею делать",
+          "intro": {
+            "dialogue": [
+              {
+                "en": "Can you swim?",
+                "ru": "Ты умеешь плавать?"
+              },
+              {
+                "en": "Yes, I can swim! But I can't dive. Can you cook?",
+                "ru": "Да, умею плавать! Но нырять не умею. Ты умеешь готовить?"
+              },
+              {
+                "en": "I can cook a little. And I can play the guitar!",
+                "ru": "Немного умею готовить. И ещё умею играть на гитаре!"
+              },
+              {
+                "en": "Wow! I can't play any instrument. Can you sing too?",
+                "ru": "Вот это да! Я совсем не умею играть на инструментах. А петь тоже умеешь?"
+              }
+            ]
+          },
+          "phraseIds": [
+            "w4-020",
+            "w4-021",
+            "w4-022",
+            "w4-023",
+            "w4-024",
+            "w4-025",
+            "w4-026",
+            "w4-027",
+            "w4-074",
+            "w4-075",
+            "w4-001",
+            "w4-003",
+            "w4-005",
+            "w4-006",
+            "w4-007",
+            "w4-008"
+          ],
+          "grammar": {
+            "topicId": "like-ing",
+            "note": "Заметь: can не меняется — I can, you can, he can, she can, we can, they can. После can всегда стоит глагол в начальной форме (без -ing и без to): I can swim (не «I can swimming»). Отрицание: can't = cannot. Вопрос: Can you...? — Yes, I can. / No, I can't."
+          },
+          "speakingTask": {
+            "title": "Что мы умеем?",
+            "context": "Ты (девушка) и Толя рассказываете, что умеете и не умеете делать. Используйте can и can't.",
+            "you": [
+              "Can you swim?",
+              "Can you cook? I can't cook at all!",
+              "I can sing a little. Can you play the guitar?",
+              "What can you do really well?"
+            ],
+            "tolya": [
+              "Yes, I can swim. I go to the pool every week.",
+              "Yes, I can cook. I like cooking!",
+              "No, I can't play the guitar. But I can sing!",
+              "I can draw. I love drawing!"
+            ]
+          },
+          "quiz": [
+            {
+              "prompt": "Как сказать «Он не умеет водить машину»?",
+              "options": [
+                "He can't drive.",
+                "He can't driving.",
+                "He not can drive."
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "Выбери правильное предложение.",
+              "options": [
+                "She can to sing very well.",
+                "She can sings very well.",
+                "She can sing very well."
+              ],
+              "answer": 2
+            },
+            {
+              "prompt": "Друг говорит «I can't draw». Что это означает?",
+              "options": [
+                "Он не любит рисовать.",
+                "Он не умеет рисовать.",
+                "Он сейчас не рисует."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "4-3",
+          "title": "Прямо сейчас: Present Continuous",
+          "canDo": "Могу сказать, что происходит прямо сейчас",
+          "intro": {
+            "dialogue": [
+              {
+                "en": "Hi! What are you doing right now?",
+                "ru": "Привет! Что ты сейчас делаешь?"
+              },
+              {
+                "en": "I'm reading a book. And I'm drinking coffee.",
+                "ru": "Читаю книгу. И пью кофе."
+              },
+              {
+                "en": "Nice! I'm watching TV. My brother is cooking lunch.",
+                "ru": "Здорово! А я смотрю телевизор. Мой брат готовит обед."
+              },
+              {
+                "en": "Are they playing football in the park?",
+                "ru": "Они сейчас играют в футбол в парке?"
+              }
+            ]
+          },
+          "phraseIds": [
+            "w4-028",
+            "w4-029",
+            "w4-030",
+            "w4-031",
+            "w4-032",
+            "w4-033",
+            "w4-034",
+            "w4-035",
+            "w4-036",
+            "w4-037",
+            "w4-056",
+            "w4-065",
+            "w4-066",
+            "w4-067",
+            "w4-068"
+          ],
+          "grammar": {
+            "topicId": "present-continuous",
+            "note": "Заметь разницу: «I read books» (обычно, каждый день — Present Simple) vs «I'm reading right now» (прямо сейчас — Present Continuous). Формула: am/is/are + глагол с -ing. I'm reading. She's cooking. They're playing. Сигналы Present Continuous: right now, at the moment, now. Сигналы Present Simple: every day, usually, at weekends."
+          },
+          "speakingTask": {
+            "title": "Что происходит прямо сейчас?",
+            "context": "Ты (девушка) звонишь Толе и спрашиваешь, что он и другие сейчас делают. Он отвечает про себя и про окружающих.",
+            "you": [
+              "Hi! What are you doing right now?",
+              "Is your sister watching TV too?",
+              "Are you drinking coffee or tea?",
+              "What is your mum doing?"
+            ],
+            "tolya": [
+              "Hi! I'm listening to music. It's great!",
+              "No, she's reading a book in her room.",
+              "I'm drinking coffee. It's delicious!",
+              "She's cooking dinner. It smells amazing!"
+            ]
+          },
+          "quiz": [
+            {
+              "prompt": "Толя говорит: «Я сейчас читаю книгу». Как это сказать?",
+              "options": [
+                "I read a book.",
+                "I'm reading a book.",
+                "I reading a book."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Подруга говорит «She usually reads books» (обычно). Она говорит о действии прямо сейчас или об обычной привычке?",
+              "options": [
+                "Прямо сейчас.",
+                "Об обычной привычке.",
+                "О планах на будущее."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Как спросить «Что ты сейчас делаешь?» (прямо сейчас)?",
+              "options": [
+                "What do you do right now?",
+                "What are you doing right now?",
+                "What you are doing now?"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "4-4",
+          "title": "Планируем выходные вместе",
+          "canDo": "Могу предложить план, принять или отклонить приглашение и договориться о встрече",
+          "intro": {
+            "dialogue": [
+              {
+                "en": "What are you going to do this weekend?",
+                "ru": "Что ты собираешься делать на этих выходных?"
+              },
+              {
+                "en": "I'm going to stay at home on Saturday. Would you like to go to the cinema on Sunday?",
+                "ru": "В субботу я собираюсь остаться дома. Хочешь пойти в кино в воскресенье?"
+              },
+              {
+                "en": "Yes, I'd love to! What time? Let's meet at six o'clock.",
+                "ru": "Да, с удовольствием! В котором часу? Давай встретимся в шесть."
+              },
+              {
+                "en": "That sounds great! Let's meet at the entrance.",
+                "ru": "Звучит здорово! Встретимся у входа."
+              }
+            ]
+          },
+          "phraseIds": [
+            "w4-038",
+            "w4-039",
+            "w4-040",
+            "w4-041",
+            "w4-042",
+            "w4-043",
+            "w4-044",
+            "w4-045",
+            "w4-046",
+            "w4-047",
+            "w4-048",
+            "w4-049",
+            "w4-050",
+            "w4-051",
+            "w4-052",
+            "w4-053",
+            "w4-054",
+            "w4-055",
+            "w4-057",
+            "w4-058",
+            "w4-059",
+            "w4-060",
+            "w4-069",
+            "w4-070",
+            "w4-071",
+            "w4-072",
+            "w4-073",
+            "w4-080"
+          ],
+          "grammar": {
+            "topicId": "present-continuous",
+            "note": "Заметь: I'm going to + глагол = план на будущее: I'm going to go to the cinema (Я собираюсь пойти в кино). Let's + глагол = приглашение вдвоём: Let's meet at six! Would you like to + глагол = вежливое приглашение: Would you like to go for a walk? Ответы: Yes, I'd love to! / Sorry, I can't."
+          },
+          "speakingTask": {
+            "title": "Планируем выходные вместе",
+            "context": "Итоговое задание курса! Ты (девушка) и Толя планируете провести выходные вместе по-английски. Предложите занятия, примите или откажитесь, договоритесь о времени и месте встречи.",
+            "you": [
+              "What are you going to do this weekend?",
+              "Would you like to go to the park on Saturday?",
+              "Let's meet at two o'clock near the entrance!",
+              "And on Sunday — would you like to go to the cinema?"
+            ],
+            "tolya": [
+              "I'm going to stay at home on Saturday morning. What about you?",
+              "Yes, I'd love to! That sounds great! What time?",
+              "Perfect! It's a deal! I'm going to bring a coffee.",
+              "Yes, I'd love to! Let's meet at six o'clock. Would you like to have dinner after?"
+            ]
+          },
+          "quiz": [
+            {
+              "prompt": "Как вежливо пригласить друга на прогулку?",
+              "options": [
+                "Walk with me now.",
+                "Would you like to go for a walk?",
+                "You go for a walk with me."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Как сказать «Я собираюсь пойти в кино в субботу» (план на будущее)?",
+              "options": [
+                "I go to the cinema on Saturday.",
+                "I'm going to go to the cinema on Saturday.",
+                "I going cinema on Saturday."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Друг говорит «Would you like to play tennis?». Ты соглашаешься. Что сказать?",
+              "options": [
+                "Yes, I like.",
+                "Yes, I'd love to!",
+                "Yes, I can to play."
+              ],
+              "answer": 1
             }
           ]
         }
