@@ -74,42 +74,6 @@
       }).join("");
   }
 
-  function renderLessons() {
-    var byPhrase = L.phrasesById(DATA), byTopic = L.topicById(DATA), done = loadDone();
-    app.innerHTML = "<h1>Уроки</h1>" + DATA.weeks.map(function (w) {
-      return "<h2>Неделя " + w.id + ". " + L.escapeHtml(w.title) + "</h2>" + w.lessons.map(function (l) {
-        var topic = byTopic[l.grammar.topicId] || {};
-        var phrases = l.phraseIds.map(function (id) { return byPhrase[id]; }).filter(Boolean);
-        return '<section class="card" id="' + l.id + '">' +
-          "<h3>" + L.escapeHtml(l.title) + "</h3><p><i>" + L.escapeHtml(l.canDo) + "</i></p>" +
-          "<b>Диалог</b>" + l.intro.dialogue.map(function (d) {
-            return "<p>" + L.escapeHtml(d.en) + "<br><span class=\"ru\">" + L.escapeHtml(d.ru) + "</span></p>";
-          }).join("") +
-          "<b>Ключевые фразы</b>" + phrases.map(phraseRow).join("") +
-          "<b>Грамматика: " + L.escapeHtml(topic.title || "") + "</b><p>" + L.escapeHtml(l.grammar.note) + "</p>" + embed(topic) +
-          '<b>Разговор с партнёром: ' + L.escapeHtml(l.speakingTask.title) + "</b><p>" + L.escapeHtml(l.speakingTask.context) + "</p>" +
-          '<div class="speak"><p class="you"><b>Ты:</b> ' + l.speakingTask.you.map(L.escapeHtml).join(" / ") + "</p>" +
-          '<p class="tolya"><b>Толя:</b> ' + l.speakingTask.tolya.map(L.escapeHtml).join(" / ") + "</p></div>" +
-          "<b>Самопроверка</b>" + l.quiz.map(function (q, qi) {
-            return '<div class="quiz" data-lesson="' + l.id + '" data-q="' + qi + '"><p>' + L.escapeHtml(q.prompt) + "</p>" +
-              q.options.map(function (opt, oi) {
-                return '<button class="quiz-opt" data-i="' + oi + '">' + L.escapeHtml(opt) + "</button>";
-              }).join("") + "</div>";
-          }).join("") +
-          '<label class="done"><input type="checkbox" class="done-cb" data-id="' + l.id + '"' +
-          (done.indexOf(l.id) !== -1 ? " checked" : "") + "> Урок пройден (can-do выполнено)</label>" +
-          "</section>";
-      }).join("");
-    }).join("");
-  }
-
-  function renderGrammar() {
-    app.innerHTML = "<h1>Грамматика</h1><p>Смотри короткое видео по теме, потом замечай это правило в фразах урока.</p>" +
-      DATA.grammarTopics.map(function (t) {
-        return '<section class="card"><h3>Неделя ' + t.week + " · " + L.escapeHtml(t.title) + "</h3>" + embed(t) + "</section>";
-      }).join("");
-  }
-
   function renderAnki() {
     var g = DATA.ankiGuide;
     app.innerHTML = "<h1>Anki — как учить</h1>" +
@@ -179,7 +143,7 @@
     window.scrollTo(0, 0);
   }
 
-  var renderers = { home: renderProgram, lessons: renderLessons, grammar: renderGrammar, anki: renderAnki, decks: renderDecks, lesson: renderLesson };
+  var renderers = { home: renderProgram, anki: renderAnki, decks: renderDecks, lesson: renderLesson };
   (renderers[page] || function () {})();
   if (page === "lesson") { window.addEventListener("hashchange", renderLesson); }
 
