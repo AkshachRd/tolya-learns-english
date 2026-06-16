@@ -152,7 +152,91 @@
     { "id": "w1-082", "week": 1, "ru": "Я учу английский.", "en": "I'm learning English.", "example": "I'm learning English. It's interesting!" },
     { "id": "w1-083", "week": 1, "ru": "Это урок.", "en": "This is a lesson.", "example": "This is a lesson. Let's start!" },
     { "id": "w1-084", "week": 1, "ru": "Он учитель.", "en": "He's a teacher.", "example": "He's a teacher at a language school." },
-    { "id": "w1-085", "week": 1, "ru": "Она инженер.", "en": "She's an engineer.", "example": "She's an engineer. She works in an office." }
+    { "id": "w1-085", "week": 1, "ru": "Она инженер.", "en": "She's an engineer.", "example": "She's an engineer. She works in an office." },
+
+    { "id": "w2-001", "week": 2, "ru": "мама", "en": "mum", "example": "My mum is a doctor." },
+    { "id": "w2-002", "week": 2, "ru": "папа", "en": "dad", "example": "My dad works in an office." },
+    { "id": "w2-003", "week": 2, "ru": "сестра", "en": "sister", "example": "I have one sister. Her name is Lena." },
+    { "id": "w2-004", "week": 2, "ru": "брат", "en": "brother", "example": "My brother is twenty years old." },
+    { "id": "w2-005", "week": 2, "ru": "бабушка", "en": "grandmother", "example": "My grandmother lives in the countryside." },
+    { "id": "w2-006", "week": 2, "ru": "дедушка", "en": "grandfather", "example": "My grandfather is seventy years old." },
+    { "id": "w2-007", "week": 2, "ru": "жена", "en": "wife", "example": "His wife is a teacher." },
+    { "id": "w2-008", "week": 2, "ru": "муж", "en": "husband", "example": "Her husband is an engineer." },
+    { "id": "w2-009", "week": 2, "ru": "подруга / девушка", "en": "girlfriend", "example": "My girlfriend's name is Anna." },
+    { "id": "w2-010", "week": 2, "ru": "друг / парень", "en": "boyfriend", "example": "Her boyfriend is from Moscow." },
+    { "id": "w2-011", "week": 2, "ru": "семья", "en": "family", "example": "I have a small family." },
+    { "id": "w2-012", "week": 2, "ru": "У меня есть сестра.", "en": "I have got a sister.", "example": "I have got a sister. Her name is Olga." },
+    { "id": "w2-013", "week": 2, "ru": "У тебя есть брат?", "en": "Have you got a brother?", "example": "Have you got a brother? — Yes, I have." },
+    { "id": "w2-014", "week": 2, "ru": "У меня нет брата.", "en": "I haven't got a brother.", "example": "I haven't got a brother, but I have a sister." },
+    { "id": "w2-015", "week": 2, "ru": "У него есть машина.", "en": "He has got a car.", "example": "He has got a car. It's blue." },
+    { "id": "w2-016", "week": 2, "ru": "У неё нет собаки.", "en": "She hasn't got a dog.", "example": "She hasn't got a dog, but she has got a cat." },
+    { "id": "w2-017", "week": 2, "ru": "мой / моя / моё", "en": "my", "example": "My name is Tolya. My mum is a doctor." },
+    { "id": "w2-018", "week": 2, "ru": "твой / твоя / твоё", "en": "your", "example": "What's your name? Where is your family?" },
+    { "id": "w2-019", "week": 2, "ru": "его", "en": "his", "example": "His name is Igor. His sister is nice." },
+    { "id": "w2-020", "week": 2, "ru": "её", "en": "her", "example": "Her name is Anna. Her brother is tall." },
+    { "id": "w2-021", "week": 2, "ru": "наш / наша / наше", "en": "our", "example": "Our family is big. Our house is in Moscow." },
+    { "id": "w2-022", "week": 2, "ru": "их", "en": "their", "example": "Their daughter is five years old." },
+    { "id": "w2-023", "week": 2, "ru": "Это моя семья.", "en": "This is my family.", "example": "This is my family. We are four people." },
+    { "id": "w2-024", "week": 2, "ru": "Это его сестра.", "en": "This is his sister.", "example": "This is his sister. Her name is Maria." },
+    { "id": "w2-025", "week": 2, "ru": "Расскажи мне о своей семье.", "en": "Tell me about your family.", "example": "Tell me about your family. How many people are there?" },
+    { "id": "w2-026", "week": 2, "ru": "вставать", "en": "get up", "example": "I get up at seven every morning." },
+    { "id": "w2-027", "week": 2, "ru": "идти на работу", "en": "go to work", "example": "I go to work at nine o'clock." },
+    { "id": "w2-028", "week": 2, "ru": "возвращаться домой", "en": "come home", "example": "I come home at six in the evening." },
+    { "id": "w2-029", "week": 2, "ru": "есть / питаться", "en": "eat", "example": "I eat breakfast at eight o'clock." },
+    { "id": "w2-030", "week": 2, "ru": "пить", "en": "drink", "example": "I drink coffee in the morning." },
+    { "id": "w2-031", "week": 2, "ru": "спать", "en": "sleep", "example": "I sleep eight hours every night." },
+    { "id": "w2-032", "week": 2, "ru": "ложиться спать", "en": "go to bed", "example": "I go to bed at eleven o'clock." },
+    { "id": "w2-033", "week": 2, "ru": "работать", "en": "work", "example": "I work from nine to six." },
+    { "id": "w2-034", "week": 2, "ru": "учиться", "en": "study", "example": "I study English every day." },
+    { "id": "w2-035", "week": 2, "ru": "готовить", "en": "cook", "example": "I cook dinner in the evening." },
+    { "id": "w2-036", "week": 2, "ru": "смотреть телевизор", "en": "watch TV", "example": "I watch TV after dinner." },
+    { "id": "w2-037", "week": 2, "ru": "читать", "en": "read", "example": "I read books before bed." },
+    { "id": "w2-038", "week": 2, "ru": "заниматься спортом", "en": "do sport", "example": "I do sport on weekends." },
+    { "id": "w2-039", "week": 2, "ru": "завтрак", "en": "breakfast", "example": "I have breakfast at eight o'clock." },
+    { "id": "w2-040", "week": 2, "ru": "обед", "en": "lunch", "example": "I have lunch at one o'clock." },
+    { "id": "w2-041", "week": 2, "ru": "ужин", "en": "dinner", "example": "We have dinner together at seven." },
+    { "id": "w2-042", "week": 2, "ru": "утром", "en": "in the morning", "example": "I drink coffee in the morning." },
+    { "id": "w2-043", "week": 2, "ru": "днём", "en": "in the afternoon", "example": "I have lunch in the afternoon." },
+    { "id": "w2-044", "week": 2, "ru": "вечером", "en": "in the evening", "example": "I watch TV in the evening." },
+    { "id": "w2-045", "week": 2, "ru": "Я встаю в семь часов.", "en": "I get up at seven o'clock.", "example": "I get up at seven o'clock every day." },
+    { "id": "w2-046", "week": 2, "ru": "Который час?", "en": "What time is it?", "example": "Excuse me, what time is it? — It's three o'clock." },
+    { "id": "w2-047", "week": 2, "ru": "Сейчас три часа.", "en": "It's three o'clock.", "example": "What time is it? — It's three o'clock." },
+    { "id": "w2-048", "week": 2, "ru": "В котором часу ты работаешь?", "en": "What time do you work?", "example": "What time do you work? — I work from nine to six." },
+    { "id": "w2-049", "week": 2, "ru": "понедельник", "en": "Monday", "example": "I start work on Monday." },
+    { "id": "w2-050", "week": 2, "ru": "вторник", "en": "Tuesday", "example": "I have English class on Tuesday." },
+    { "id": "w2-051", "week": 2, "ru": "среда", "en": "Wednesday", "example": "We meet on Wednesday evening." },
+    { "id": "w2-052", "week": 2, "ru": "четверг", "en": "Thursday", "example": "I do sport on Thursday." },
+    { "id": "w2-053", "week": 2, "ru": "пятница", "en": "Friday", "example": "Friday is my favourite day!" },
+    { "id": "w2-054", "week": 2, "ru": "суббота", "en": "Saturday", "example": "I sleep in on Saturday." },
+    { "id": "w2-055", "week": 2, "ru": "воскресенье", "en": "Sunday", "example": "We visit family on Sunday." },
+    { "id": "w2-056", "week": 2, "ru": "в понедельник", "en": "on Monday", "example": "I go to the gym on Monday." },
+    { "id": "w2-057", "week": 2, "ru": "в выходные", "en": "at the weekend", "example": "What do you do at the weekend?" },
+    { "id": "w2-058", "week": 2, "ru": "каждый день", "en": "every day", "example": "I study English every day." },
+    { "id": "w2-059", "week": 2, "ru": "каждое утро", "en": "every morning", "example": "I drink coffee every morning." },
+    { "id": "w2-060", "week": 2, "ru": "обычно", "en": "usually", "example": "I usually get up at seven." },
+    { "id": "w2-061", "week": 2, "ru": "иногда", "en": "sometimes", "example": "I sometimes cook dinner." },
+    { "id": "w2-062", "week": 2, "ru": "никогда", "en": "never", "example": "I never watch TV in the morning." },
+    { "id": "w2-063", "week": 2, "ru": "всегда", "en": "always", "example": "I always have breakfast." },
+    { "id": "w2-064", "week": 2, "ru": "Что ты обычно делаешь утром?", "en": "What do you usually do in the morning?", "example": "What do you usually do in the morning? — I drink coffee and read." },
+    { "id": "w2-065", "week": 2, "ru": "Ты работаешь каждый день?", "en": "Do you work every day?", "example": "Do you work every day? — No, not on weekends." },
+    { "id": "w2-066", "week": 2, "ru": "Мы работаем с девяти до шести.", "en": "We work from nine to six.", "example": "We work from nine to six, Monday to Friday." },
+    { "id": "w2-067", "week": 2, "ru": "Я хожу в спортзал.", "en": "I go to the gym.", "example": "I go to the gym on Tuesday and Thursday." },
+    { "id": "w2-068", "week": 2, "ru": "Я хожу в магазин.", "en": "I go to the shop.", "example": "I go to the shop on Saturday morning." },
+    { "id": "w2-069", "week": 2, "ru": "Мы вместе ужинаем.", "en": "We eat dinner together.", "example": "We eat dinner together every evening." },
+    { "id": "w2-070", "week": 2, "ru": "Я пью кофе утром.", "en": "I drink coffee in the morning.", "example": "I drink coffee in the morning before work." },
+    { "id": "w2-071", "week": 2, "ru": "У меня есть собака.", "en": "I have got a dog.", "example": "I have got a dog. His name is Rex." },
+    { "id": "w2-072", "week": 2, "ru": "У тебя есть домашние животные?", "en": "Have you got any pets?", "example": "Have you got any pets? — Yes, I have a cat." },
+    { "id": "w2-073", "week": 2, "ru": "У нас есть машина.", "en": "We have got a car.", "example": "We have got a car. It's a white Toyota." },
+    { "id": "w2-074", "week": 2, "ru": "большая семья", "en": "a big family", "example": "I have a big family. There are six of us." },
+    { "id": "w2-075", "week": 2, "ru": "маленькая семья", "en": "a small family", "example": "It's a small family — just me and my parents." },
+    { "id": "w2-076", "week": 2, "ru": "Ты живёшь один?", "en": "Do you live alone?", "example": "Do you live alone? — No, I live with my girlfriend." },
+    { "id": "w2-077", "week": 2, "ru": "Я живу с родителями.", "en": "I live with my parents.", "example": "I live with my parents in Moscow." },
+    { "id": "w2-078", "week": 2, "ru": "Я живу с девушкой.", "en": "I live with my girlfriend.", "example": "I live with my girlfriend. We have a flat in Moscow." },
+    { "id": "w2-079", "week": 2, "ru": "Мой рабочий день начинается в девять.", "en": "My working day starts at nine.", "example": "My working day starts at nine in the morning." },
+    { "id": "w2-080", "week": 2, "ru": "Мой рабочий день заканчивается в шесть.", "en": "My working day ends at six.", "example": "My working day ends at six in the evening." },
+    { "id": "w2-081", "week": 2, "ru": "После работы я иду домой.", "en": "After work I go home.", "example": "After work I go home and cook dinner." },
+    { "id": "w2-082", "week": 2, "ru": "Перед работой я пью кофе.", "en": "Before work I drink coffee.", "example": "Before work I drink coffee and check my phone." },
+    { "id": "w2-083", "week": 2, "ru": "Расскажи о своём распорядке дня.", "en": "Tell me about your daily routine.", "example": "Tell me about your daily routine. What time do you get up?" }
   ],
   "weeks": [
     {
@@ -398,34 +482,232 @@
     {
       "id": 2,
       "title": "Моя жизнь",
-      "canDo": "Могу рассказать о семье и своём распорядке дня",
+      "canDo": "Могу рассказать о семье и своём дне",
       "lessons": [
         {
           "id": "2-1",
-          "title": "Заглушка — Семья и распорядок дня",
-          "canDo": "Могу рассказать о своей семье",
+          "title": "Моя семья",
+          "canDo": "Могу назвать членов семьи и рассказать о них",
           "intro": {
             "dialogue": [
-              { "en": "Do you have a big family?", "ru": "У тебя большая семья?" },
-              { "en": "Yes, I have a mum, a dad and a sister.", "ru": "Да, у меня есть мама, папа и сестра." }
+              { "en": "Tolya, have you got a big family?", "ru": "Толя, у тебя большая семья?" },
+              { "en": "Not very big. I have got a mum, a dad and a sister.", "ru": "Не очень. У меня есть мама, папа и сестра." },
+              { "en": "What does your sister do?", "ru": "Кем работает твоя сестра?" },
+              { "en": "She's a student. And your family?", "ru": "Она студентка. А твоя семья?" }
             ]
           },
-          "phraseIds": ["w1-001"],
+          "phraseIds": [
+            "w2-001", "w2-002", "w2-003", "w2-004", "w2-005",
+            "w2-006", "w2-007", "w2-008", "w2-009", "w2-010",
+            "w2-011", "w2-012", "w2-013", "w2-014", "w2-015",
+            "w2-016", "w2-023", "w2-024", "w2-025", "w2-074",
+            "w2-075", "w2-076", "w2-077", "w2-078"
+          ],
           "grammar": {
             "topicId": "have-got",
-            "note": "Заглушка — контент появится на Неделе 2."
+            "note": "Have got = «есть у меня». I have got a sister = У меня есть сестра. Отрицание: I haven't got. Вопрос: Have you got…? В разговорной речи часто сокращают: I've got, she's got."
           },
           "speakingTask": {
-            "title": "Расскажи о семье",
-            "context": "Поговорите о своих семьях.",
-            "you": ["Tell me about your family."],
-            "tolya": ["I have a mum, a dad and a sister."]
+            "title": "Расскажи о своей семье",
+            "context": "Ты (девушка) спрашиваешь Толю о его семье. Он отвечает и задаёт вопросы тебе. Говорите по-английски.",
+            "you": [
+              "Have you got a big family?",
+              "Have you got any brothers or sisters?",
+              "What does your mum do?",
+              "Do you live with your family?"
+            ],
+            "tolya": [
+              "Not very big. There are four of us.",
+              "I have got one sister. Her name is Lena.",
+              "My mum is a teacher. And your mum?",
+              "No, I live with my girlfriend."
+            ]
           },
           "quiz": [
             {
-              "prompt": "Как сказать «У меня есть сестра»?",
-              "options": ["I have a sister.", "I has a sister."],
+              "prompt": "Как сказать «У меня есть брат»?",
+              "options": ["I have got a brother.", "I has got a brother.", "I have a brother got."],
               "answer": 0
+            },
+            {
+              "prompt": "Как сказать «У неё нет машины»?",
+              "options": ["She hasn't got a car.", "She haven't got a car.", "She not have car."],
+              "answer": 0
+            },
+            {
+              "prompt": "Что значит «his» в предложении «His sister is a doctor»?",
+              "options": ["её", "его", "наша"],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2-2",
+          "title": "Притяжательные местоимения",
+          "canDo": "Могу использовать my, your, his, her, our, their в речи",
+          "intro": {
+            "dialogue": [
+              { "en": "Is this your phone?", "ru": "Это твой телефон?" },
+              { "en": "No, it's his phone. My phone is here.", "ru": "Нет, это его телефон. Мой телефон здесь." },
+              { "en": "And whose bag is this?", "ru": "А чья это сумка?" },
+              { "en": "It's her bag. Her name is Anna.", "ru": "Это её сумка. Её зовут Анна." }
+            ]
+          },
+          "phraseIds": [
+            "w2-017", "w2-018", "w2-019", "w2-020", "w2-021",
+            "w2-022", "w2-023", "w2-024", "w2-071", "w2-072",
+            "w2-073", "w1-063", "w1-064"
+          ],
+          "grammar": {
+            "topicId": "have-got",
+            "note": "Притяжательные: my, your, his, her, our, their — стоят перед существительным и не меняются. «Её сумка» = her bag (не «hers bag»). Сравни: his car, her car, their car — слово 'car' одно и то же."
+          },
+          "speakingTask": {
+            "title": "Чьё это?",
+            "context": "Ты (девушка) и Толя разбирают вещи. Ты указываешь на разные предметы и спрашиваешь, чьи они.",
+            "you": [
+              "Is this your bag?",
+              "Whose phone is this?",
+              "Have you got our keys?",
+              "Is this her jacket?"
+            ],
+            "tolya": [
+              "No, it's not my bag. My bag is black.",
+              "It's my phone. Her phone is on the table.",
+              "Yes, our keys are here.",
+              "Yes, it's her jacket. Her name is written inside."
+            ]
+          },
+          "quiz": [
+            {
+              "prompt": "Как сказать «его машина»?",
+              "options": ["her car", "his car", "their car"],
+              "answer": 1
+            },
+            {
+              "prompt": "Выбери правильный вариант: «Это наш дом»",
+              "options": ["This is ours home.", "This is our home.", "This is we home."],
+              "answer": 1
+            },
+            {
+              "prompt": "У Анны есть кошка. Как сказать по-английски «её кошка»?",
+              "options": ["his cat", "their cat", "her cat"],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2-3",
+          "title": "Мой день: Present Simple",
+          "canDo": "Могу рассказать о своём распорядке дня в Present Simple",
+          "intro": {
+            "dialogue": [
+              { "en": "What time do you usually get up, Tolya?", "ru": "В какое время ты обычно встаёшь, Толя?" },
+              { "en": "I usually get up at seven. Then I drink coffee and go to work.", "ru": "Обычно встаю в семь. Потом пью кофе и иду на работу." },
+              { "en": "What time do you come home?", "ru": "В какое время ты приходишь домой?" },
+              { "en": "I come home at six. We eat dinner together.", "ru": "Прихожу домой в шесть. Мы вместе ужинаем." }
+            ]
+          },
+          "phraseIds": [
+            "w2-026", "w2-027", "w2-028", "w2-029", "w2-030",
+            "w2-031", "w2-032", "w2-033", "w2-034", "w2-035",
+            "w2-036", "w2-037", "w2-038", "w2-039", "w2-040",
+            "w2-041", "w2-042", "w2-043", "w2-044", "w2-045",
+            "w2-058", "w2-059", "w2-060", "w2-061", "w2-062",
+            "w2-063", "w2-064", "w2-065", "w2-066", "w2-069",
+            "w2-070", "w2-079", "w2-080", "w2-081", "w2-082",
+            "w2-083"
+          ],
+          "grammar": {
+            "topicId": "present-simple",
+            "note": "Present Simple для распорядка дня: I get up, you work, we eat. С I/you/we/they форма глагола не меняется. Отрицание: I don't work. Вопрос: Do you work? Слова-маркеры: usually, every day, always, sometimes."
+          },
+          "speakingTask": {
+            "title": "Интервью о распорядке дня",
+            "context": "Ты (девушка) берёшь интервью у Толи о его типичном рабочем дне. Задавай вопросы и отвечай на его вопросы про себя.",
+            "you": [
+              "What time do you usually get up?",
+              "Do you have breakfast at home?",
+              "What time do you go to work?",
+              "What do you do in the evening?"
+            ],
+            "tolya": [
+              "I usually get up at seven o'clock.",
+              "Yes, I always have breakfast. I drink coffee and eat bread.",
+              "I go to work at nine. My working day starts at nine.",
+              "I come home at six. We eat dinner together and watch TV."
+            ]
+          },
+          "quiz": [
+            {
+              "prompt": "Как спросить «Ты обычно встаёшь в семь?» (про привычку, каждый день)",
+              "options": ["Are you usually getting up at seven?", "Do you usually get up at seven?", "You usually get up at seven?"],
+              "answer": 1
+            },
+            {
+              "prompt": "Выбери правильный вариант: «Я обычно пью кофе утром»",
+              "options": ["I usually drink coffee in the morning.", "I usually drinks coffee in the morning.", "I am usually drink coffee in the morning."],
+              "answer": 0
+            },
+            {
+              "prompt": "Как сказать «Мы не работаем в воскресенье»?",
+              "options": ["We not work on Sunday.", "We doesn't work on Sunday.", "We don't work on Sunday."],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2-4",
+          "title": "Время и дни недели",
+          "canDo": "Могу сказать время и день недели, назначить дело на конкретный день",
+          "intro": {
+            "dialogue": [
+              { "en": "What day is it today?", "ru": "Какой сегодня день?" },
+              { "en": "It's Wednesday. Why?", "ru": "Среда. Почему?" },
+              { "en": "I go to the gym on Wednesday. What time is it now?", "ru": "Я хожу в спортзал по средам. Который сейчас час?" },
+              { "en": "It's half past six. You have time!", "ru": "Половина седьмого. У тебя есть время!" }
+            ]
+          },
+          "phraseIds": [
+            "w2-046", "w2-047", "w2-048", "w2-049", "w2-050",
+            "w2-051", "w2-052", "w2-053", "w2-054", "w2-055",
+            "w2-056", "w2-057", "w2-067", "w2-068"
+          ],
+          "grammar": {
+            "topicId": "present-simple",
+            "note": "Время: It's seven o'clock / half past seven / quarter past eight. День: on Monday, on Tuesday — предлог on. Вопрос о времени: What time is it? / What time do you…? What day is it today?"
+          },
+          "speakingTask": {
+            "title": "Распорядок по дням недели",
+            "context": "Ты (девушка) и Толя планируете неделю. Спрашивай, что он делает в разные дни, и рассказывай о своих планах.",
+            "you": [
+              "What do you do on Monday?",
+              "Do you work on Saturday?",
+              "What time do you usually go to bed?",
+              "Do you want to go to the gym on Thursday?"
+            ],
+            "tolya": [
+              "On Monday I go to work. My working day starts at nine.",
+              "No, I don't work at the weekend. I stay at home.",
+              "I usually go to bed at eleven o'clock.",
+              "Yes! I usually do sport on Thursday. What time?"
+            ]
+          },
+          "quiz": [
+            {
+              "prompt": "Как сказать «Сегодня пятница»?",
+              "options": ["Today is on Friday.", "Today is Friday.", "It's on Friday today."],
+              "answer": 1
+            },
+            {
+              "prompt": "Как сказать «Я хожу в спортзал по понедельникам» (каждую неделю)?",
+              "options": ["I go to the gym on Monday.", "I am going to the gym on Monday.", "I go to the gym in Monday."],
+              "answer": 0
+            },
+            {
+              "prompt": "Который час? — «Половина восьмого»",
+              "options": ["It's half past eight.", "It's half past seven.", "It's seven and half."],
+              "answer": 1
             }
           ]
         }

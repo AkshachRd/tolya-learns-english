@@ -12,3 +12,11 @@ def test_week1_is_authored():
     assert len(week1["lessons"]) >= 4
     w1_phrases = [p for p in data["phrases"] if p["week"] == 1]
     assert len(w1_phrases) >= 50
+
+
+def test_week2_authored():
+    data = load_curriculum("content/curriculum.json")
+    w2 = next(w for w in data["weeks"] if w["id"] == 2)
+    assert len(w2["lessons"]) >= 4
+    assert all(l["title"] != "Заглушка" for l in w2["lessons"])
+    assert len([p for p in data["phrases"] if p["week"] == 2]) >= 50
