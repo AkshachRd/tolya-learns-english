@@ -42,7 +42,7 @@
 - **Listening** — слышишь английскую фразу, вспоминаешь русский
 - **Picture** — видишь картинку OpenMoji, вспоминаешь английское слово
 
-Каждая карточка содержит **TTS-озвучку** (Microsoft Edge TTS, голос `en-GB-SoniaNeural`) и **иллюстрацию OpenMoji** там, где она уместна.
+Каждая карточка содержит **TTS-озвучку** (Microsoft Edge TTS, голос `en-US-AriaNeural`) и **иллюстрацию OpenMoji** там, где она уместна.
 
 **Как импортировать:**
 1. Установи [Anki Desktop](https://apps.ankiweb.net/).
@@ -94,5 +94,5 @@ python -m tools.check_links
 
 ## Атрибуция
 
-- **Озвучка** — [Microsoft Edge TTS](https://github.com/rany2/edge-tts) (`edge-tts`), голос `en-GB-SoniaNeural`.
+- **Озвучка** — [Microsoft Edge TTS](https://github.com/rany2/edge-tts) (`edge-tts`), голос `en-US-AriaNeural`.
 - **Картинки** — [OpenMoji](https://openmoji.org/), лицензия [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
