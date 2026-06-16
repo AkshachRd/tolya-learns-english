@@ -3686,6 +3686,7 @@
             "w4-062",
             "w4-063",
             "w4-064",
+            "w4-076",
             "w4-077",
             "w4-078",
             "w4-079"
@@ -3848,7 +3849,7 @@
               },
               {
                 "en": "Nice! I'm watching TV. My brother is cooking lunch.",
-                "ru": "Здорово! А я смотрю телевизор. Мой брат готовит обед."
+                "ru": "Здорово! Я сейчас смотрю телевизор. Мой брат сейчас готовит обед."
               },
               {
                 "en": "Are they playing football in the park?",
@@ -3897,7 +3898,7 @@
             {
               "prompt": "Толя говорит: «Я сейчас читаю книгу». Как это сказать?",
               "options": [
-                "I read a book.",
+                "I read books every day.",
                 "I'm reading a book.",
                 "I reading a book."
               ],
