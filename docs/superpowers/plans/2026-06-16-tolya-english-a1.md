@@ -61,7 +61,7 @@ node_modules/
 
 ```
 genanki==0.13.1
-edge-tts==6.1.12
+edge-tts==7.2.8
 ```
 
 - [ ] **Step 4: Create `README.md` skeleton**
