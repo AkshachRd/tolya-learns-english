@@ -24,3 +24,14 @@ h1 { font-size:1.6rem; } h2 { font-size:1.25rem; margin-top:2rem; }
 .yt-play::before { content:""; position:absolute; left:50%; top:50%; transform:translate(-40%,-50%); border-style:solid; border-width:11px 0 11px 19px; border-color:transparent transparent transparent #fff; }
 .speak .you { color:var(--accent); } .speak .tolya { color:var(--fg); }
 label.done { display:flex; gap:.5rem; align-items:center; margin-top:1rem; }
+.crumb { color:var(--muted); margin-top:0; }
+.crumb a { color:var(--accent); text-decoration:none; }
+.lesson-nav { display:flex; justify-content:space-between; gap:.75rem; margin-top:1.5rem; }
+.lesson-list { list-style:none; margin:.5rem 0 0; padding:0; }
+.lesson-list li { border-top:1px solid var(--line); }
+.lesson-list a { display:flex; gap:.5rem; align-items:baseline; flex-wrap:wrap; padding:.6rem .4rem; text-decoration:none; color:var(--fg); border-radius:8px; }
+.lesson-list a:hover { background:#f7f7f7; }
+.lesson-list .mark { flex:0 0 1.1rem; color:var(--ok); font-weight:500; }
+.lesson-list .lt { font-weight:500; }
+.lesson-list .lc { color:var(--muted); }
+.week h2 { margin-top:.25rem; }
