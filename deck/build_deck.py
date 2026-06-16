@@ -1,0 +1,87 @@
+"""Сборка кастомной колоды Anki (стиль Languages on Fire) + регенерация data.js."""
+import asyncio
+import os
+import sys
+
+import genanki
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from tools.curriculum import load_curriculum, validate_curriculum  # noqa: E402
+from tools.gen_data_js import write_data_js  # noqa: E402
+
+MODEL_ID = 1607392319
+DECK_BASE_ID = 1980000000
+VOICE = "en-US-AriaNeural"
+MEDIA_DIR = os.path.join(os.path.dirname(__file__), "media")
+OUT_APKG = "dist/tolya_a1.apkg"
+
+MODEL = genanki.Model(
+    MODEL_ID,
+    "Толя A1 (LoF-стиль)",
+    fields=[{"name": "ru"}, {"name": "en"}, {"name": "audio"}, {"name": "image"}, {"name": "example"}],
+    templates=[
+        {"name": "Recall",
+         "qfmt": '<div class="ru">{{ru}}</div>',
+         "afmt": '{{FrontSide}}<hr><div class="en">{{en}}</div>{{audio}}<div class="ex">{{example}}</div>{{#image}}<div>{{image}}</div>{{/image}}'},
+        {"name": "Listening",
+         "qfmt": '{{#audio}}{{audio}}{{/audio}}{{^audio}}{{en}}{{/audio}}',
+         "afmt": '{{FrontSide}}<hr><div class="en">{{en}}</div><div class="ru">{{ru}}</div>'},
+        {"name": "Picture",
+         "qfmt": '{{#image}}{{image}}{{/image}}',
+         "afmt": '{{FrontSide}}<hr><div class="en">{{en}}</div>{{audio}}<div class="ru">{{ru}}</div>'},
+    ],
+    css=".card{font-family:system-ui,sans-serif;font-size:22px;text-align:center;color:#222}.ru{color:#666}.en{font-weight:600}.ex{font-size:16px;color:#888;margin-top:8px}",
+)
+
+
+def audio_filename(phrase_id):
+    return "tolya_" + phrase_id + ".mp3"
+
+
+def week_deck(week):
+    return genanki.Deck(DECK_BASE_ID + week, "Толя · Английский A1::Неделя " + str(week))
+
+
+def phrase_to_note(phrase, audio):
+    audio_field = "[sound:" + audio_filename(phrase["id"]) + "]" if audio else ""
+    image_field = phrase.get("image") or ""
+    return genanki.Note(
+        model=MODEL,
+        fields=[phrase["ru"], phrase["en"], audio_field, image_field, phrase.get("example", "")],
+        guid=genanki.guid_for(phrase["id"]),
+    )
+
+
+async def synthesize(text, out_path):
+    import edge_tts
+    await edge_tts.Communicate(text, VOICE).save(out_path)
+
+
+def build(curriculum_path="content/curriculum.json"):
+    data = load_curriculum(curriculum_path)
+    validate_curriculum(data)
+    os.makedirs(MEDIA_DIR, exist_ok=True)
+    os.makedirs("dist", exist_ok=True)
+
+    decks, media_files = {}, []
+    for w in (1, 2, 3, 4):
+        decks[w] = week_deck(w)
+
+    for p in data["phrases"]:
+        out = os.path.join(MEDIA_DIR, audio_filename(p["id"]))
+        if not os.path.exists(out):
+            asyncio.run(synthesize(p["en"], out))
+        media_files.append(out)
+        decks[p["week"]].add_note(phrase_to_note(p, audio=True))
+
+    pkg = genanki.Package([decks[w] for w in (1, 2, 3, 4)])
+    pkg.media_files = media_files
+    pkg.write_to_file(OUT_APKG)
+
+    write_data_js(curriculum_path)  # держим сайт и колоду в синхроне
+    return OUT_APKG
+
+
+if __name__ == "__main__":
+    path = build()
+    print("wrote " + path, file=sys.stderr)
