@@ -1,7 +1,7 @@
 (function () {
   var DATA = window.DATA, L = window.Logic;
   var app = document.getElementById("app");
-  if (!app || !DATA) return;
+  if (!app || !DATA || !L) return;
   var page = app.getAttribute("data-page");
 
   var STORE_KEY = "tolya_progress_v1";
@@ -30,6 +30,7 @@
   }
 
   function embed(topic) {
+    if (!topic || !topic.videoId) return "";
     return '<div class="embed"><iframe loading="lazy" allowfullscreen ' +
       'src="https://www.youtube-nocookie.com/embed/' + L.escapeHtml(topic.videoId) + '"></iframe></div>' +
       '<p><a href="' + L.escapeHtml(topic.videoUrl) + '" target="_blank" rel="noopener">Открыть видео на YouTube</a></p>';
@@ -123,10 +124,12 @@
     var opt = e.target.closest(".quiz-opt");
     if (opt) {
       var box = opt.closest(".quiz");
+      if (!box) return;
       var li = box.getAttribute("data-lesson"), qi = +box.getAttribute("data-q");
       var lesson = null;
       DATA.weeks.forEach(function (w) { w.lessons.forEach(function (l) { if (l.id === li) lesson = l; }); });
       if (!lesson) return;
+      if (!lesson.quiz[qi]) return;
       var correct = L.isQuizCorrect(lesson.quiz[qi], +opt.getAttribute("data-i"));
       opt.classList.add(correct ? "ok" : "bad");
       return;
