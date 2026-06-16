@@ -30,10 +30,19 @@
   }
 
   function embed(topic) {
-    if (!topic || !topic.videoId) return "";
-    return '<div class="embed"><iframe loading="lazy" allowfullscreen ' +
-      'src="https://www.youtube-nocookie.com/embed/' + L.escapeHtml(topic.videoId) + '"></iframe></div>' +
-      '<p><a href="' + L.escapeHtml(topic.videoUrl) + '" target="_blank" rel="noopener">Открыть видео на YouTube</a></p>';
+    return L.videoFacade(topic);
+  }
+
+  function playFacade(facade) {
+    if (location.protocol === "file:") {
+      window.open(facade.getAttribute("data-url"), "_blank", "noopener");
+      return;
+    }
+    var box = facade.closest(".embed");
+    if (box) {
+      box.innerHTML = '<iframe allow="autoplay; encrypted-media" allowfullscreen ' +
+        'src="https://www.youtube-nocookie.com/embed/' + facade.getAttribute("data-yt") + '?autoplay=1&rel=0"></iframe>';
+    }
   }
 
   function phraseRow(p) {
@@ -119,6 +128,8 @@
   (renderers[page] || function () {})();
 
   app.addEventListener("click", function (e) {
+    var facade = e.target.closest(".yt-facade");
+    if (facade) { playFacade(facade); return; }
     var play = e.target.closest("[data-say]");
     if (play) { speak(play.getAttribute("data-say")); return; }
     var opt = e.target.closest(".quiz-opt");

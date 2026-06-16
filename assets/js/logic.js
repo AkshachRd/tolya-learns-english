@@ -45,6 +45,17 @@
     return map;
   }
 
+  function videoFacade(topic) {
+    if (!topic || !topic.videoId) return "";
+    var id = escapeHtml(topic.videoId);
+    var url = escapeHtml(topic.videoUrl || ("https://www.youtube.com/watch?v=" + topic.videoId));
+    return '<div class="embed"><button type="button" class="yt-facade" data-yt="' + id +
+      '" data-url="' + url + '" aria-label="Смотреть видео на YouTube" ' +
+      'style="background-image:url(https://i.ytimg.com/vi/' + id + '/hqdefault.jpg)">' +
+      '<span class="yt-play"></span></button></div>' +
+      '<p><a href="' + url + '" target="_blank" rel="noopener">Открыть видео на YouTube</a></p>';
+  }
+
   var api = {
     progressPercent: progressPercent,
     orderedLessonIds: orderedLessonIds,
@@ -52,7 +63,8 @@
     isQuizCorrect: isQuizCorrect,
     escapeHtml: escapeHtml,
     phrasesById: phrasesById,
-    topicById: topicById
+    topicById: topicById,
+    videoFacade: videoFacade
   };
 
   if (typeof module !== "undefined" && module.exports) {

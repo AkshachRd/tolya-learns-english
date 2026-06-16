@@ -40,3 +40,14 @@ test("topicById indexes grammar topics", () => {
   const data = { grammarTopics: [{ id: "to-be", title: "to be" }] };
   assert.strictEqual(L.topicById(data)["to-be"].title, "to be");
 });
+
+test("videoFacade builds a thumbnail facade, not an auto-loading iframe", () => {
+  const html = L.videoFacade({ videoId: "abc123", videoUrl: "https://www.youtube.com/watch?v=abc123" });
+  assert.ok(html.includes("i.ytimg.com/vi/abc123/hqdefault.jpg"), "shows a thumbnail preview");
+  assert.ok(html.includes('class="yt-facade"'), "renders a facade button");
+  assert.ok(html.includes('data-yt="abc123"'), "carries the video id");
+  assert.ok(html.includes('href="https://www.youtube.com/watch?v=abc123"'), "keeps the fallback link");
+  assert.ok(!html.includes("<iframe"), "does NOT auto-load an iframe (fails on file://)");
+  assert.strictEqual(L.videoFacade({}), "");
+  assert.strictEqual(L.videoFacade(null), "");
+});
