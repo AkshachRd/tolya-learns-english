@@ -51,7 +51,7 @@
       '<span><span class="en">' + L.escapeHtml(p.en) + '</span> — <span class="ru">' + L.escapeHtml(p.ru) + '</span></span></div>';
   }
 
-  function renderHome() {
+  function renderProgram() {
     var ordered = L.orderedLessonIds(DATA), done = loadDone();
     var pct = L.progressPercent(done, ordered);
     var nxt = L.nextLessonId(done, ordered);
@@ -59,10 +59,18 @@
     app.innerHTML =
       "<h1>" + L.escapeHtml(DATA.meta.title) + "</h1>" +
       '<div class="card"><b>Прогресс: ' + pct + "%</b><div class=\"progress\"><i style=\"width:" + pct + '%"></i></div>' +
-      (nxt ? '<p><a class="btn" href="lessons.html#' + nxt + '">Продолжить</a></p>' : "<p>Все уроки пройдены 🎉</p>") + "</div>" +
+      (nxt ? '<p><a class="btn" href="lesson.html#' + nxt + '">Продолжить</a></p>' : "<p>Все уроки пройдены 🎉</p>") + "</div>" +
       '<div class="card"><b>Ежедневный ритм (~1 час)</b><p>Anki ~' + r.ankiMin + " мин → урок ~" + r.lessonMin + " мин → разговор с партнёром ~" + r.speakMin + " мин</p></div>" +
-      "<h2>4 недели</h2>" + DATA.weeks.map(function (w) {
-        return '<div class="card"><b>Неделя ' + w.id + ". " + L.escapeHtml(w.title) + "</b><p>" + L.escapeHtml(w.canDo) + "</p></div>";
+      DATA.weeks.map(function (w) {
+        return '<section class="card week"><h2>Неделя ' + w.id + ". " + L.escapeHtml(w.title) + "</h2>" +
+          "<p><i>" + L.escapeHtml(w.canDo) + "</i></p><ul class=\"lesson-list\">" +
+          w.lessons.map(function (l) {
+            var isDone = done.indexOf(l.id) !== -1;
+            return '<li><a href="lesson.html#' + l.id + '">' +
+              '<span class="mark">' + (isDone ? "✓" : "·") + "</span>" +
+              '<span class="lt">' + L.escapeHtml(l.title) + "</span>" +
+              '<span class="lc">— ' + L.escapeHtml(l.canDo) + "</span></a></li>";
+          }).join("") + "</ul></section>";
       }).join("");
   }
 
@@ -171,7 +179,7 @@
     window.scrollTo(0, 0);
   }
 
-  var renderers = { home: renderHome, lessons: renderLessons, grammar: renderGrammar, anki: renderAnki, decks: renderDecks, lesson: renderLesson };
+  var renderers = { home: renderProgram, lessons: renderLessons, grammar: renderGrammar, anki: renderAnki, decks: renderDecks, lesson: renderLesson };
   (renderers[page] || function () {})();
   if (page === "lesson") { window.addEventListener("hashchange", renderLesson); }
 
