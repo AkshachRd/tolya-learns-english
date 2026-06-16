@@ -59,3 +59,10 @@ def test_duplicate_phrase_id_fails():
     data["phrases"].append({"id": "p001", "week": 1, "ru": "x", "en": "y"})
     with pytest.raises(ValueError, match="duplicate"):
         validate_curriculum(data)
+
+
+def test_duplicate_grammar_topic_id_fails():
+    data = load_fix()
+    data["grammarTopics"].append({"id": "to-be", "title": "dup", "videoId": "x", "videoUrl": "https://y", "week": 1})
+    with pytest.raises(ValueError, match="duplicate grammar topic id"):
+        validate_curriculum(data)

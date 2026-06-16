@@ -3,6 +3,8 @@ import json
 
 TOP_LEVEL_KEYS = ["meta", "dailyRoutine", "weeks", "phrases", "grammarTopics", "decks", "ankiGuide"]
 
+EXPECTED_WEEKS = 4
+
 
 def load_curriculum(path):
     with open(path, encoding="utf-8") as f:
@@ -21,7 +23,7 @@ def validate_curriculum(data):
     _require(data["meta"].get("targetLevel") == "A1", "meta.targetLevel must be A1")
     weeks = data["weeks"]
     _require(data["meta"].get("weeks") == len(weeks), "meta.weeks must equal number of weeks")
-    _require(len(weeks) == 4, "there must be exactly 4 weeks")
+    _require(len(weeks) == EXPECTED_WEEKS, f"there must be exactly {EXPECTED_WEEKS} weeks")
 
     topic_ids = set()
     for t in data["grammarTopics"]:
@@ -53,7 +55,7 @@ def validate_curriculum(data):
                 _require(pid in phrase_ids, f"lesson {lesson['id']} references missing phrase: {pid}")
             g = lesson["grammar"]
             _require("note" in g, f"lesson {lesson['id']} grammar needs note")
-            _require(g.get("topicId") in topic_ids, f"lesson {lesson['id']} grammar.topicId missing: {g.get('topicId')}")
+            _require(g.get("topicId") in topic_ids, f"lesson {lesson['id']} grammar.topicId unknown: {g.get('topicId')}")
             st = lesson["speakingTask"]
             for k in ("title", "context", "you", "tolya"):
                 _require(k in st, f"lesson {lesson['id']} speakingTask missing {k}")
