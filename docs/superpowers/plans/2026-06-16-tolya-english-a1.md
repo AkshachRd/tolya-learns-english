@@ -278,7 +278,7 @@ def validate_curriculum(data):
     for w in weeks:
         for k in ("id", "title", "canDo", "lessons"):
             _require(k in w, f"week missing {k}")
-        _require(3 <= len(w["lessons"]) <= 5, f"week {w['id']} must have 3..5 lessons")
+        _require(len(w["lessons"]) >= 1, f"week {w['id']} must have at least 1 lesson")
         for lesson in w["lessons"]:
             for k in ("id", "title", "canDo", "intro", "phraseIds", "grammar", "speakingTask", "quiz"):
                 _require(k in lesson, f"lesson {lesson.get('id')} missing {k}")
