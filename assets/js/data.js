@@ -682,7 +682,7 @@ window.DATA = {
       "week": 2,
       "ru": "сестра",
       "en": "sister",
-      "example": "I have one sister. Her name is Lena."
+      "example": "I have got one sister. Her name is Lena."
     },
     {
       "id": "w2-004",
@@ -722,14 +722,14 @@ window.DATA = {
     {
       "id": "w2-009",
       "week": 2,
-      "ru": "подруга / девушка",
+      "ru": "девушка (любимая)",
       "en": "girlfriend",
       "example": "My girlfriend's name is Anna."
     },
     {
       "id": "w2-010",
       "week": 2,
-      "ru": "друг / парень",
+      "ru": "парень (любимый)",
       "en": "boyfriend",
       "example": "Her boyfriend is from Moscow."
     },
@@ -988,7 +988,7 @@ window.DATA = {
     {
       "id": "w2-047",
       "week": 2,
-      "ru": "Сейчас три часа.",
+      "ru": "Три часа.",
       "en": "It's three o'clock.",
       "example": "What time is it? — It's three o'clock."
     },
@@ -997,7 +997,7 @@ window.DATA = {
       "week": 2,
       "ru": "В котором часу ты работаешь?",
       "en": "What time do you work?",
-      "example": "What time do you work? — I work from nine to six."
+      "example": "What time do you work? — I start at nine o'clock."
     },
     {
       "id": "w2-049",
@@ -1039,7 +1039,7 @@ window.DATA = {
       "week": 2,
       "ru": "суббота",
       "en": "Saturday",
-      "example": "I sleep in on Saturday."
+      "example": "I don't work on Saturday."
     },
     {
       "id": "w2-055",
@@ -1740,7 +1740,7 @@ window.DATA = {
               "Do you live with your family?"
             ],
             "tolya": [
-              "Not very big. There are four of us.",
+              "Not very big. I have got a mum, a dad and a sister.",
               "I have got one sister. Her name is Lena.",
               "My mum is a teacher. And your mum?",
               "No, I live with my girlfriend."
@@ -1832,7 +1832,7 @@ window.DATA = {
               "No, it's not my bag. My bag is black.",
               "It's my phone. Her phone is on the table.",
               "Yes, our keys are here.",
-              "Yes, it's her jacket. Her name is written inside."
+              "Yes, it's her jacket. Her name is Anna."
             ]
           },
           "quiz": [
@@ -1943,7 +1943,7 @@ window.DATA = {
             "tolya": [
               "I usually get up at seven o'clock.",
               "Yes, I always have breakfast. I drink coffee and eat bread.",
-              "I go to work at nine. My working day starts at nine.",
+              "I go to work at nine. My working day starts then.",
               "I come home at six. We eat dinner together and watch TV."
             ]
           },
@@ -1992,7 +1992,7 @@ window.DATA = {
                 "ru": "Среда. Почему?"
               },
               {
-                "en": "I go to the gym on Wednesday. What time is it now?",
+                "en": "I go to the gym on Wednesdays. What time is it now?",
                 "ru": "Я хожу в спортзал по средам. Который сейчас час?"
               },
               {
