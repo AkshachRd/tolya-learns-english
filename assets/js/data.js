@@ -2531,7 +2531,11 @@ window.DATA = {
                 "I name Tolya.",
                 "Me is Tolya."
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "«name» здесь использовано как глагол, но оно существительное. Нужен глагол to be: My name IS Tolya.",
+                "2": "«Me» — это объектное местоимение (меня/мне), а не подлежащее. Нужно «My name is Tolya» или «I am Tolya»."
+              }
             },
             {
               "prompt": "Как правильно ответить на «How are you?»",
@@ -2540,7 +2544,11 @@ window.DATA = {
                 "I'm fine, thanks.",
                 "I'm Russia."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«I'm Tolya» — это ответ на «What's your name?», но не на «How are you?» (как дела?). Нужно рассказать о самочувствии.",
+                "2": "«I'm Russia» грамматически неверно и бессмысленно: «Я — Россия». Правильно: «I'm from Russia» (откуда ты), но это не ответ на «How are you?»."
+              }
             },
             {
               "prompt": "Что значит «Nice to meet you»?",
@@ -2549,7 +2557,11 @@ window.DATA = {
                 "Как дела?",
                 "Приятно познакомиться!"
               ],
-              "answer": 2
+              "answer": 2,
+              "explanations": {
+                "0": "«Пока!» по-английски — «Bye!» или «Goodbye!». «Nice to meet you» — фраза при знакомстве, а не при прощании.",
+                "1": "«Как дела?» — это «How are you?». «Nice to meet you» буквально значит «приятно (тебя) встретить», то есть «приятно познакомиться»."
+              }
             }
           ]
         },
@@ -2630,7 +2642,11 @@ window.DATA = {
                 "Where are you from?",
                 "What are you from?"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Who» спрашивает о человеке («кто»), а не о месте. Для вопроса о месте нужно «Where»: Where are you from?",
+                "2": "«What» спрашивает о предмете или понятии («что»), а не о месте происхождения. Нужно «Where are you from?»"
+              }
             },
             {
               "prompt": "Выбери правильный вариант: «Я инженер»",
@@ -2639,7 +2655,11 @@ window.DATA = {
                 "I'm a engineer.",
                 "I'm an engineer."
               ],
-              "answer": 2
+              "answer": 2,
+              "explanations": {
+                "0": "Перед названием профессии в английском обязателен артикль. «engineer» начинается с гласного звука [ɪ], поэтому нужен артикль «an»: I'm an engineer.",
+                "1": "«engineer» начинается с гласного звука [ɪ], поэтому нужен артикль «an», а не «a». Правило: «a» — перед согласным звуком, «an» — перед гласным."
+              }
             },
             {
               "prompt": "Как сказать «Я программист»?",
@@ -2648,7 +2668,11 @@ window.DATA = {
                 "I am programmer.",
                 "I programmer."
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "Перед профессией нужен артикль: I am A programmer. Без артикля это ошибка — в английском так не говорят.",
+                "2": "Пропущен глагол to be. Нельзя просто поставить местоимение рядом с существительным: нужно «I AM a programmer»."
+              }
             }
           ]
         },
@@ -2734,7 +2758,11 @@ window.DATA = {
                 "I'm eighteen years old.",
                 "My age is eighteen."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "В английском возраст выражается через to be, а не have: не «I have years», а «I AM eighteen». Конструкция «have + years» — калька с русского, по-английски так не говорят.",
+                "2": "«My age is eighteen» технически понятна, но так не говорят в живой речи. Стандартная формула — «I'm eighteen (years old)»."
+              }
             },
             {
               "prompt": "Какое число — thirteen?",
@@ -2743,7 +2771,11 @@ window.DATA = {
                 "13",
                 "3"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "30 по-английски — «thirty». «Thirteen» — это 13: тринадцать. Суффикс «-teen» всегда означает «+10» (13–19).",
+                "2": "3 — это «three». «Thirteen» = «three» + «-teen» (десять), то есть 13, тринадцать."
+              }
             },
             {
               "prompt": "Как спросить возраст?",
@@ -2752,7 +2784,11 @@ window.DATA = {
                 "What is your age have?",
                 "How many years you?"
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "«What is your age have?» — бессмысленная фраза: смешаны две конструкции. По-английски нужно «How old are you?» или «What is your age?» (более формально).",
+                "2": "Пропущен глагол: нельзя сказать «How many years you?». Правильный вопрос — «How old ARE you?»."
+              }
             }
           ]
         },
@@ -2854,7 +2890,11 @@ window.DATA = {
                 "I'm an engineer.",
                 "I an engineer."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«engineer» начинается с гласного звука [ɪ], поэтому нужен артикль «an», а не «a»: I'm AN engineer.",
+                "2": "Пропущен глагол to be: «I an engineer» — не предложение. Нужно «I AM an engineer» или сокращение «I'm an engineer»."
+              }
             },
             {
               "prompt": "Как сказать «Я сейчас учу английский»?",
@@ -2863,7 +2903,11 @@ window.DATA = {
                 "I'm learning English.",
                 "I am learn English."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«I learn English» — Present Simple, это про привычку (я учу английский вообще, в принципе). Если действие происходит прямо сейчас или в этот период — нужен Present Continuous: I'm learning.",
+                "2": "После «I am» нельзя ставить инфинитив: «I am learn» — ошибка. В Present Continuous нужна форма на -ing: «I AM learNING English»."
+              }
             },
             {
               "prompt": "Что значит «Do you speak English?»",
@@ -2872,7 +2916,11 @@ window.DATA = {
                 "Ты говоришь по-английски?",
                 "Ты понимаешь по-английски?"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Ты изучаешь английский?» — это «Do you study/learn English?». Глагол «speak» значит «говорить», а не «изучать».",
+                "2": "«Ты понимаешь?» — это «Do you understand English?». «Speak» значит «говорить», то есть производить речь."
+              }
             }
           ]
         }
@@ -2961,7 +3009,11 @@ window.DATA = {
                 "I has got a brother.",
                 "I have a brother got."
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "«Has got» используется только с he/she/it (третье лицо единственного числа). С местоимением «I» нужно «HAVE got»: I have got a brother.",
+                "2": "«Got» должно стоять сразу после «have»: «I have GOT a brother». Перестановка ломает конструкцию."
+              }
             },
             {
               "prompt": "Как сказать «У неё нет машины»?",
@@ -2970,7 +3022,11 @@ window.DATA = {
                 "She haven't got a car.",
                 "She not have car."
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "«Haven't» используется с I/you/we/they, а с she нужна форма «HAS»: She HASN'T got a car.",
+                "2": "Нельзя просто поставить «not» после местоимения. Отрицание с have got строится так: She HASN'T got a car. Также пропущен артикль «a» перед «car»."
+              }
             },
             {
               "prompt": "Что значит «his» в предложении «His sister is a doctor»?",
@@ -2979,7 +3035,11 @@ window.DATA = {
                 "его",
                 "наша"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Её» по-английски — «her»: her sister. «His» — это притяжательное местоимение мужского рода: его.",
+                "2": "«Наша» по-английски — «our»: our sister. «His» относится к одному мужчине (его, his)."
+              }
             }
           ]
         },
@@ -3050,7 +3110,11 @@ window.DATA = {
                 "his car",
                 "their car"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«her» — притяжательное местоимение женского рода (её). Если речь о мужчине, нужно «his»: his car.",
+                "2": "«their» — это «их» (множественное число). Если речь об одном мужчине, нужно «his»: his car."
+              }
             },
             {
               "prompt": "Выбери правильный вариант: «Это наш дом»",
@@ -3059,7 +3123,11 @@ window.DATA = {
                 "This is our home.",
                 "This is we home."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Ours» — самостоятельное местоимение (без существительного): «This house is ours». Перед существительным нужна форма «our»: our home.",
+                "2": "«We» — это подлежащее (мы), а не притяжательное местоимение. Перед существительным нужно «our»: our home."
+              }
             },
             {
               "prompt": "У Анны есть кошка. Как сказать по-английски «её кошка»?",
@@ -3068,7 +3136,11 @@ window.DATA = {
                 "their cat",
                 "her cat"
               ],
-              "answer": 2
+              "answer": 2,
+              "explanations": {
+                "0": "«his» — это «его» (мужской род). Анна — женщина, поэтому нужно «her»: her cat.",
+                "1": "«their» — это «их» (множественное число). Речь об одной Анне, поэтому нужно «her»: her cat."
+              }
             }
           ]
         },
@@ -3162,7 +3234,11 @@ window.DATA = {
                 "Do you usually get up at seven?",
                 "You usually get up at seven?"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Are you getting up» — это Present Continuous, который описывает действие прямо сейчас, а не привычку. Для регулярных действий используется Present Simple с вспомогательным «Do»: Do you usually get up?",
+                "2": "В вопросе Present Simple нужен вспомогательный глагол «do». Без него это не вопрос, а утверждение с вопросительной интонацией — по-письменному так не пишут: Do you usually get up at seven?"
+              }
             },
             {
               "prompt": "Выбери правильный вариант: «Я обычно пью кофе утром»",
@@ -3171,7 +3247,11 @@ window.DATA = {
                 "I usually drinks coffee in the morning.",
                 "I am usually drink coffee in the morning."
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "Окончание «-s/-es» в Present Simple добавляется только для he/she/it. С «I» форма глагола не меняется: I DRINK (не drinks).",
+                "2": "«I am drink» — неверная конструкция: после «am» нужна форма -ing (Present Continuous). Но привычка выражается Present Simple без «am»: I DRINK coffee."
+              }
             },
             {
               "prompt": "Как сказать «Мы не работаем в воскресенье»?",
@@ -3180,7 +3260,11 @@ window.DATA = {
                 "We doesn't work on Sunday.",
                 "We don't work on Sunday."
               ],
-              "answer": 2
+              "answer": 2,
+              "explanations": {
+                "0": "В Present Simple нельзя образовать отрицание простым «not» после подлежащего. Нужен вспомогательный глагол: We DON'T work on Sunday.",
+                "1": "«Doesn't» используется только с he/she/it (третье лицо единственного числа). С «we» нужно «don't»: We DON'T work on Sunday."
+              }
             }
           ]
         },
@@ -3252,7 +3336,11 @@ window.DATA = {
                 "Today is Friday.",
                 "It's on Friday today."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "Предлог «on» перед днём недели нужен только когда «on Friday» стоит как обстоятельство времени («в пятницу»). Когда мы называем сегодняшний день, предлог не нужен: Today IS Friday.",
+                "2": "«It's on Friday today» — неверный порядок слов и лишний предлог. Для называния дня недели говорят «Today is Friday» или «It's Friday today»."
+              }
             },
             {
               "prompt": "Как сказать «Я хожу в спортзал по понедельникам» (каждую неделю)?",
@@ -3261,7 +3349,11 @@ window.DATA = {
                 "I am going to the gym on Monday.",
                 "I go to the gym in Monday."
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "«I am going» — Present Continuous, который описывает конкретный план или действие прямо сейчас. Регулярная привычка «по понедельникам» выражается Present Simple: I GO to the gym on Monday.",
+                "2": "С днями недели используется предлог «on», а не «in»: on Monday, on Tuesday. «In» используется с месяцами и временами года: in January, in summer."
+              }
             },
             {
               "prompt": "Который час? — «Половина восьмого»",
@@ -3270,7 +3362,11 @@ window.DATA = {
                 "It's half past seven.",
                 "It's seven and half."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Half past eight» — это половина девятого (8:30), а не половина восьмого. «Половина восьмого» = 7:30, по-английски «half past SEVEN».",
+                "2": "«Seven and half» — не английская конструкция. Правильный шаблон: «half PAST [час]»: half past seven (половина восьмого = 7:30)."
+              }
             }
           ]
         }
