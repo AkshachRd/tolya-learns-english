@@ -29,6 +29,17 @@
     window.speechSynthesis.speak(u);
   }
 
+  var currentAudio = null;
+  function playPhrase(src, fallback) {
+    if (currentAudio) { try { currentAudio.pause(); } catch (e) {} }
+    if (src) {
+      currentAudio = new Audio(src);
+      currentAudio.play().catch(function () { speak(fallback); });
+    } else {
+      speak(fallback);
+    }
+  }
+
   function embed(topic) {
     return L.videoFacade(topic);
   }
@@ -47,7 +58,7 @@
 
   function phraseRow(p) {
     return '<div class="phrase">' +
-      (canSpeak ? '<button class="play" data-say="' + L.escapeHtml(p.en) + '" aria-label="Произнести">▶</button>' : "") +
+      '<button class="play" data-audio="' + L.escapeHtml(L.audioSrc(p)) + '" data-say="' + L.escapeHtml(p.en) + '" aria-label="Произнести">▶</button>' +
       '<span><span class="en">' + L.escapeHtml(p.en) + '</span> — <span class="ru">' + L.escapeHtml(p.ru) + '</span></span></div>';
   }
 
@@ -172,8 +183,8 @@
   app.addEventListener("click", function (e) {
     var facade = e.target.closest(".yt-facade");
     if (facade) { playFacade(facade); return; }
-    var play = e.target.closest("[data-say]");
-    if (play) { speak(play.getAttribute("data-say")); return; }
+    var play = e.target.closest(".play");
+    if (play) { playPhrase(play.getAttribute("data-audio"), play.getAttribute("data-say")); return; }
     var cbtn = e.target.closest(".complete-btn");
     if (cbtn) {
       var lid = cbtn.getAttribute("data-id");
