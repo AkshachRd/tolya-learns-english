@@ -3695,7 +3695,7 @@
               ],
               "answer": 1,
               "explanations": {
-                "0": "«What price is this?» грамматически верно, но нестандартно для повседневной речи. На A1 важно освоить общепринятую формулу: «How much is it?»",
+                "0": "What price is this? — нестандартная конструкция (обычно говорят What is the price?). На A1 важно запомнить устойчивую формулу: How much is it?",
                 "2": "«Money» — несчислимое существительное, поэтому с ним нельзя использовать «how many» (оно для счётных слов: how many apples?). Нужно «how much»: How much is it?"
               }
             },
@@ -3932,7 +3932,7 @@
               "answer": 1,
               "explanations": {
                 "0": "После love/like/hate нужна форма глагола на -ing, а не инфинитив без to. Правильно: She loves SWIMMING.",
-                "2": "Здесь две ошибки: с «she» нужно «loves» (не «love»), и после loves должна быть форма на -ing, а не «to + инфинитив»: She LOVES SWIMMING."
+                "2": "Два недочёта: с she нужно loves (не love) — это главная ошибка. Форма to swim тоже допустима, но в курсе мы используем loves swimming — более частый вариант для A1."
               }
             },
             {
@@ -3944,7 +3944,7 @@
               ],
               "answer": 0,
               "explanations": {
-                "1": "После «like» нужна форма на -ing: «I don't like COOKING». Инфинитив без -ing («cook») здесь неверен.",
+                "1": "После «like» нужна форма на -ing или «to + инфинитив»: I don't like COOKING или I don't like to COOK. Голый инфинитив без «to» и без -ing (cook) — неверен.",
                 "2": "В отрицании Present Simple нужен вспомогательный глагол «do»: «I DON'T like cooking». Просто «not» после местоимения не работает."
               }
             },
@@ -4164,7 +4164,7 @@
               ],
               "answer": 1,
               "explanations": {
-                "0": "«What do you do?» — вопрос Present Simple, он спрашивает о профессии или привычке («Кем ты работаешь?»). Действие прямо сейчас → Present Continuous: What ARE you DOING right now?",
+                "0": "What do you do? — вопрос Present Simple о профессии или привычке. Добавление right now не меняет форму: для действия прямо сейчас нужен Present Continuous — What ARE you DOING right now?",
                 "2": "В вопросе вспомогательный глагол «are» должен стоять перед подлежащим: WHAT ARE YOU doing now? — порядок слов «What you are...» неверен."
               }
             }
