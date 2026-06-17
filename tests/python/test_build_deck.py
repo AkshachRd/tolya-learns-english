@@ -33,3 +33,18 @@ def test_model_has_three_card_templates():
     assert len(bd.MODEL.templates) == 3
     names = [t["name"] for t in bd.MODEL.templates]
     assert names == ["Recall", "Listening", "Picture"]
+
+
+def test_voice_for_is_stable_and_in_pool():
+    assert bd.voice_for("w1-001") == bd.voice_for("w1-001")
+    assert bd.voice_for("w1-001") in bd.VOICE_POOL
+    assert len(bd.VOICE_POOL) == 6
+    assert "en-US-AriaNeural" not in bd.VOICE_POOL
+
+
+def test_voice_for_spreads_across_pool():
+    from tools.curriculum import load_curriculum
+    ids = [p["id"] for p in load_curriculum("content/curriculum.json")["phrases"]]
+    used = {bd.voice_for(i) for i in ids}
+    assert used <= set(bd.VOICE_POOL)
+    assert len(used) >= 4
