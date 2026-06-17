@@ -79,6 +79,10 @@
     return null;
   }
 
+  function audioSrc(phrase) {
+    return "assets/audio/tolya_" + phrase.id + ".mp3";
+  }
+
   var api = {
     progressPercent: progressPercent,
     orderedLessonIds: orderedLessonIds,
@@ -89,7 +93,8 @@
     topicById: topicById,
     videoFacade: videoFacade,
     lessonNeighbors: lessonNeighbors,
-    lessonLocation: lessonLocation
+    lessonLocation: lessonLocation,
+    audioSrc: audioSrc
   };
 
   if (typeof module !== "undefined" && module.exports) {

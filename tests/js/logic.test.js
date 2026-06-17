@@ -73,3 +73,8 @@ test("lessonLocation: position, weekTotal, week, lesson, missing", () => {
   assert.strictEqual(L.lessonLocation(NAV_DATA, "2-1").position, 1);
   assert.strictEqual(L.lessonLocation(NAV_DATA, "nope"), null);
 });
+
+test("audioSrc builds the phrase mp3 path", () => {
+  assert.strictEqual(L.audioSrc({ id: "w1-001" }), "assets/audio/tolya_w1-001.mp3");
+  assert.strictEqual(L.audioSrc({ id: "w3-042" }), "assets/audio/tolya_w3-042.mp3");
+});
