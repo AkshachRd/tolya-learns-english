@@ -96,6 +96,29 @@
       }).join("");
   }
 
+  function completeBtn(id, isDone) {
+    return '<div class="complete-wrap"><button type="button" class="complete-btn' + (isDone ? " done" : "") +
+      '" data-id="' + id + '"><span class="cb-label">' +
+      (isDone ? "Урок пройден!" : "Отметить урок пройденным") + "</span></button></div>";
+  }
+
+  function spawnConfetti(host) {
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var colors = ["#7F77DD", "#1D9E75", "#D85A30", "#EF9F27", "#D4537E"];
+    for (var i = 0; i < 30; i++) {
+      var p = document.createElement("span");
+      p.className = "confetti-piece";
+      var ang = Math.random() * Math.PI * 2, dist = 55 + Math.random() * 75;
+      p.style.setProperty("--dx", Math.round(Math.cos(ang) * dist) + "px");
+      p.style.setProperty("--dy", Math.round(Math.sin(ang) * dist + 45) + "px");
+      p.style.setProperty("--rot", Math.round(Math.random() * 540 - 270) + "deg");
+      p.style.background = colors[i % colors.length];
+      p.style.animationDelay = Math.round(Math.random() * 60) + "ms";
+      host.appendChild(p);
+      (function (el) { setTimeout(function () { el.remove(); }, 1000); })(p);
+    }
+  }
+
   function navBtns(nb) {
     var prev = nb.prevId
       ? '<a class="btn" href="lesson.html#' + nb.prevId + '">← Предыдущий</a>'
@@ -137,8 +160,7 @@
             return '<button class="quiz-opt" data-i="' + oi + '">' + L.escapeHtml(opt) + "</button>";
           }).join("") + "</div>";
       }).join("") +
-      '<label class="done"><input type="checkbox" class="done-cb" data-id="' + l.id + '"' +
-      (done.indexOf(l.id) !== -1 ? " checked" : "") + "> Урок пройден (can-do выполнено)</label>" +
+      completeBtn(l.id, done.indexOf(l.id) !== -1) +
       navBtns(nb);
     window.scrollTo(0, 0);
   }
@@ -152,23 +174,50 @@
     if (facade) { playFacade(facade); return; }
     var play = e.target.closest("[data-say]");
     if (play) { speak(play.getAttribute("data-say")); return; }
+    var cbtn = e.target.closest(".complete-btn");
+    if (cbtn) {
+      var lid = cbtn.getAttribute("data-id");
+      var nowDone = !cbtn.classList.contains("done");
+      toggleDone(lid, nowDone);
+      cbtn.classList.toggle("done", nowDone);
+      cbtn.querySelector(".cb-label").textContent = nowDone ? "Урок пройден!" : "Отметить урок пройденным";
+      if (nowDone) spawnConfetti(cbtn.parentNode);
+      return;
+    }
+    var why = e.target.closest(".quiz-why");
+    if (why) {
+      var ex = document.createElement("div");
+      ex.className = "quiz-exp";
+      ex.textContent = why.getAttribute("data-exp");
+      why.replaceWith(ex);
+      return;
+    }
     var opt = e.target.closest(".quiz-opt");
     if (opt) {
+      if (opt.classList.contains("ok") || opt.classList.contains("bad")) return;
       var box = opt.closest(".quiz");
       if (!box) return;
       var li = box.getAttribute("data-lesson"), qi = +box.getAttribute("data-q");
       var lesson = null;
       DATA.weeks.forEach(function (w) { w.lessons.forEach(function (l) { if (l.id === li) lesson = l; }); });
-      if (!lesson) return;
-      if (!lesson.quiz[qi]) return;
-      var correct = L.isQuizCorrect(lesson.quiz[qi], +opt.getAttribute("data-i"));
-      opt.classList.add(correct ? "ok" : "bad");
+      if (!lesson || !lesson.quiz[qi]) return;
+      var oi = +opt.getAttribute("data-i");
+      if (L.isQuizCorrect(lesson.quiz[qi], oi)) {
+        opt.classList.add("ok");
+        opt.insertAdjacentHTML("beforeend", ' <span class="quiz-ok-tag">верно</span>');
+        return;
+      }
+      opt.classList.add("bad");
+      var exp = (lesson.quiz[qi].explanations || {})[String(oi)];
+      if (exp) {
+        var why2 = document.createElement("button");
+        why2.type = "button";
+        why2.className = "quiz-why";
+        why2.setAttribute("data-exp", exp);
+        why2.textContent = "почему неверно?";
+        opt.after(why2);
+      }
       return;
     }
-  });
-
-  app.addEventListener("change", function (e) {
-    var cb = e.target.closest(".done-cb");
-    if (cb) toggleDone(cb.getAttribute("data-id"), cb.checked);
   });
 })();
