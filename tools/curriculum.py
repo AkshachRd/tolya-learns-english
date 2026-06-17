@@ -65,6 +65,14 @@ def validate_curriculum(data):
                 _require("prompt" in q and len(q.get("options", [])) >= 2, f"lesson {lesson['id']} quiz needs prompt+options")
                 _require(isinstance(q.get("answer"), int) and 0 <= q["answer"] < len(q["options"]),
                          f"lesson {lesson['id']} quiz answer out of range")
+                exps = q.get("explanations", {})
+                _require(isinstance(exps, dict), f"lesson {lesson['id']} quiz needs an explanations object")
+                for oi in range(len(q["options"])):
+                    if oi == q["answer"]:
+                        continue
+                    val = exps.get(str(oi))
+                    _require(isinstance(val, str) and val.strip(),
+                             f"lesson {lesson['id']} quiz needs explanation for wrong option {oi}")
 
     decks = data["decks"]
     for k in ("file", "title", "desc"):

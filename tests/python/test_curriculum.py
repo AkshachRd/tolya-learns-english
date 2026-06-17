@@ -66,3 +66,23 @@ def test_duplicate_grammar_topic_id_fails():
     data["grammarTopics"].append({"id": "to-be", "title": "dup", "videoId": "x", "videoUrl": "https://y", "week": 1})
     with pytest.raises(ValueError, match="duplicate grammar topic id"):
         validate_curriculum(data)
+
+
+def test_quiz_missing_explanations_fails():
+    data = load_fix()
+    data["weeks"][0]["lessons"][0]["quiz"][0].pop("explanations", None)
+    with pytest.raises(ValueError, match="explanation"):
+        validate_curriculum(data)
+
+
+def test_quiz_empty_explanation_for_wrong_option_fails():
+    data = load_fix()
+    q = data["weeks"][0]["lessons"][0]["quiz"][0]
+    wrong = next(i for i in range(len(q["options"])) if i != q["answer"])
+    q["explanations"] = {str(wrong): "   "}
+    with pytest.raises(ValueError, match="explanation"):
+        validate_curriculum(data)
+
+
+def test_quiz_with_full_explanations_passes():
+    assert validate_curriculum(load_fix()) is True

@@ -15,7 +15,7 @@
           "phraseIds": ["p001"],
           "grammar": { "topicId": "to-be", "note": "Заметь I'm в фразах" },
           "speakingTask": { "title": "Знакомство", "context": "...", "you": ["Hi!"], "tolya": ["Hi!"] },
-          "quiz": [ { "prompt": "Как сказать «Привет»?", "options": ["Hi!", "Bye!"], "answer": 0 } ]
+          "quiz": [ { "prompt": "Как сказать «Привет»?", "options": ["Hi!", "Bye!"], "answer": 0, "explanations": {"1": "Bye! значит «пока», а не «привет»."} } ]
         }
       ]
     },
@@ -25,21 +25,21 @@
           "phraseIds": ["p001"],
           "grammar": { "topicId": "to-be", "note": "..." },
           "speakingTask": { "title": "Семья", "context": "...", "you": ["..."], "tolya": ["..."] },
-          "quiz": [ { "prompt": "...", "options": ["a", "b"], "answer": 1 } ] } ] },
+          "quiz": [ { "prompt": "...", "options": ["a", "b"], "answer": 1, "explanations": {"0": "вариант a неверный"} } ] } ] },
     { "id": 3, "title": "Еда и город", "canDo": "...", "lessons": [
         { "id": "3-1", "title": "Кафе", "canDo": "...",
           "intro": { "dialogue": [ { "en": "A coffee, please.", "ru": "Кофе, пожалуйста." } ] },
           "phraseIds": ["p001"],
           "grammar": { "topicId": "to-be", "note": "..." },
           "speakingTask": { "title": "Кафе", "context": "...", "you": ["..."], "tolya": ["..."] },
-          "quiz": [ { "prompt": "...", "options": ["a", "b"], "answer": 0 } ] } ] },
+          "quiz": [ { "prompt": "...", "options": ["a", "b"], "answer": 0, "explanations": {"1": "вариант b неверный"} } ] } ] },
     { "id": 4, "title": "Планы", "canDo": "...", "lessons": [
         { "id": "4-1", "title": "Хобби", "canDo": "...",
           "intro": { "dialogue": [ { "en": "I like music.", "ru": "Я люблю музыку." } ] },
           "phraseIds": ["p001"],
           "grammar": { "topicId": "to-be", "note": "..." },
           "speakingTask": { "title": "Выходные", "context": "...", "you": ["..."], "tolya": ["..."] },
-          "quiz": [ { "prompt": "...", "options": ["a", "b"], "answer": 1 } ] } ] }
+          "quiz": [ { "prompt": "...", "options": ["a", "b"], "answer": 1, "explanations": {"0": "вариант a неверный"} } ] } ] }
   ],
   "decks": {
     "custom": { "file": "dist/tolya_a1.apkg", "title": "Толя · A1", "desc": "Костяк месяца" },
