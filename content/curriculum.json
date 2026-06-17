@@ -3462,7 +3462,11 @@
                 "There is soup on the menu.",
                 "There soup on the menu."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Soup» — несчислимое существительное, единственное число. После «there» с единственным числом нужен «is», а не «are»: There IS soup on the menu.",
+                "2": "Пропущен глагол: без «is» или «are» предложение с there не строится. Правильно: There IS soup on the menu."
+              }
             },
             {
               "prompt": "Как спросить «Здесь есть кафе?» (одно кафе)?",
@@ -3471,7 +3475,11 @@
                 "Are there a cafe near here?",
                 "There is cafe near here?"
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "«Are there» используется с множественным числом (are there cafes?). Одно кафе — единственное число, нужно «Is there a cafe near here?»",
+                "2": "Чтобы задать вопрос с there is, нужно вынести «is» вперёд: IS there a cafe? Кроме того, перед «cafe» пропущен артикль «a»."
+              }
             },
             {
               "prompt": "Что значит «I am hungry»?",
@@ -3480,7 +3488,11 @@
                 "Мне холодно.",
                 "Я голоден."
               ],
-              "answer": 2
+              "answer": 2,
+              "explanations": {
+                "0": "«Я хочу пить» — это «I am thirsty». «Hungry» означает «голодный», а не «жаждущий».",
+                "1": "«Мне холодно» — это «I am cold». «Hungry» значит «голодный»: I am hungry = Я голоден / Я голодна."
+              }
             }
           ]
         },
@@ -3564,7 +3576,11 @@
                 "Give me a coffee.",
                 "I would like a coffee, please."
               ],
-              "answer": 2
+              "answer": 2,
+              "explanations": {
+                "0": "«I want a coffee» грамматически правильно, но звучит резко и невежливо. В кафе принято использовать «I would like»: I would like a coffee, please.",
+                "1": "«Give me a coffee» — грубый приказ, неуместный при вежливом заказе. В кафе говорят: «I would like a coffee, please» или «Can I have a coffee, please?»"
+              }
             },
             {
               "prompt": "Официант говорит «Anything else?». Что это значит?",
@@ -3573,7 +3589,11 @@
                 "Что-нибудь ещё?",
                 "Сколько стоит?"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Приятного аппетита!» по-английски — «Enjoy your meal!». «Anything else?» дословно: «Что-нибудь ещё?» — официант спрашивает, нужно ли вам ещё что-то.",
+                "2": "«Сколько стоит?» — это «How much is it?». «Anything else?» не о цене, а о том, желаете ли вы ещё что-то заказать."
+              }
             },
             {
               "prompt": "Как попросить счёт в кафе?",
@@ -3582,7 +3602,11 @@
                 "I would like money.",
                 "Where is the bill?"
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "«I would like money» значит «Я бы хотел денег» — это просьба о деньгах, а не о счёте. Чтобы попросить счёт: «Can I have the bill, please?»",
+                "2": "«Where is the bill?» — вопрос о местонахождении счёта, а не вежливая просьба принести его. Правильная форма: «Can I have the bill, please?»"
+              }
             }
           ]
         },
@@ -3669,7 +3693,11 @@
                 "How much is it?",
                 "How many money is it?"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«What price is this?» грамматически верно, но нестандартно для повседневной речи. На A1 важно освоить общепринятую формулу: «How much is it?»",
+                "2": "«Money» — несчислимое существительное, поэтому с ним нельзя использовать «how many» (оно для счётных слов: how many apples?). Нужно «how much»: How much is it?"
+              }
             },
             {
               "prompt": "Ты хочешь купить яблоко, которое лежит прямо перед тобой. Как спросить цену?",
@@ -3678,7 +3706,11 @@
                 "How much is this apple?",
                 "How many is this apple?"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«That» указывает на предмет вдали. Яблоко прямо перед тобой — это «this» (рядом): How much is THIS apple?",
+                "2": "«How many» используется для подсчёта отдельных предметов (how many apples?), а не для вопроса о цене. Цена — «how much»: How much is this apple?"
+              }
             },
             {
               "prompt": "Сколько будет по-английски «восемьдесят»?",
@@ -3687,7 +3719,11 @@
                 "ninety",
                 "eighty"
               ],
-              "answer": 2
+              "answer": 2,
+              "explanations": {
+                "0": "«Seventy» — это семьдесят (70), а не восемьдесят. Восемьдесят — «eighty» (80).",
+                "1": "«Ninety» — это девяносто (90), а не восемьдесят. Восемьдесят — «eighty» (80)."
+              }
             }
           ]
         },
@@ -3771,7 +3807,11 @@
                 "There are two cafes near the station.",
                 "Two cafes is near the station."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Two cafes» — множественное число, поэтому нужен «are», а не «is»: There ARE two cafes near the station.",
+                "2": "Конструкция there is/are всегда начинается с «there»: «Two cafes is near...» нарушает структуру и звучит неграмотно. Правильно: There ARE two cafes near the station."
+              }
             },
             {
               "prompt": "Как спросить «В этом районе есть рынок?» (один рынок)?",
@@ -3780,7 +3820,11 @@
                 "Is there a market here?",
                 "There is a market here?"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Are there» используется с множественным числом. «A market» — единственное число, поэтому нужно «IS there a market here?»",
+                "2": "Чтобы задать вопрос, нужно вынести «is» на первое место: IS there a market here? Порядок слов «There is...?» — это утверждение, а не вопрос."
+              }
             },
             {
               "prompt": "Как сказать «В магазине нет хлеба»?",
@@ -3789,7 +3833,11 @@
                 "There are no bread in the shop.",
                 "There not bread in the shop."
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "«Bread» — несчислимое существительное, единственное число. После «there» с несчётными словами используется «is», а не «are»: There IS no bread in the shop.",
+                "2": "«There not bread» — нет глагола. Отрицание строится как «There is NO...» или «There isn't...»: There IS no bread in the shop."
+              }
             }
           ]
         }
@@ -3881,7 +3929,11 @@
                 "She loves swimming.",
                 "She love to swim."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "После love/like/hate нужна форма глагола на -ing, а не инфинитив без to. Правильно: She loves SWIMMING.",
+                "2": "Здесь две ошибки: с «she» нужно «loves» (не «love»), и после loves должна быть форма на -ing, а не «to + инфинитив»: She LOVES SWIMMING."
+              }
             },
             {
               "prompt": "Как сказать «Мне не нравится готовить»?",
@@ -3890,7 +3942,11 @@
                 "I don't like cook.",
                 "I not like cooking."
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "После «like» нужна форма на -ing: «I don't like COOKING». Инфинитив без -ing («cook») здесь неверен.",
+                "2": "В отрицании Present Simple нужен вспомогательный глагол «do»: «I DON'T like cooking». Просто «not» после местоимения не работает."
+              }
             },
             {
               "prompt": "Друг спрашивает «Do you like reading?» — что означает этот вопрос?",
@@ -3899,7 +3955,11 @@
                 "Ты умеешь читать?",
                 "Тебе нравится читать?"
               ],
-              "answer": 2
+              "answer": 2,
+              "explanations": {
+                "0": "«Ты сейчас читаешь?» — это «Are you reading right now?» (Present Continuous). «Do you like reading?» — вопрос о вкусах, а не о текущем действии.",
+                "1": "«Ты умеешь читать?» — это «Can you read?». «Like» значит «нравится», а не «уметь»: Do you like reading? = Тебе нравится читать?"
+              }
             }
           ]
         },
@@ -3973,7 +4033,11 @@
                 "He can't driving.",
                 "He not can drive."
               ],
-              "answer": 0
+              "answer": 0,
+              "explanations": {
+                "1": "После can/can't всегда стоит глагол в начальной форме (инфинитив без to), а не с -ing. Правильно: He can't DRIVE, а не «driving».",
+                "2": "Отрицание от can — это «can't» (единое слово), а не «not can». Слово «not» не ставится между подлежащим и «can»: He CAN'T drive."
+              }
             },
             {
               "prompt": "Выбери правильное предложение.",
@@ -3982,7 +4046,11 @@
                 "She can sings very well.",
                 "She can sing very well."
               ],
-              "answer": 2
+              "answer": 2,
+              "explanations": {
+                "0": "После «can» не нужен «to» перед глаголом. «Can» уже является модальным глаголом: She can SING (не «to sing»).",
+                "1": "После «can» глагол не получает окончания -s/-es, даже с «she». Правило: can + глагол в начальной форме: She can SING (не «sings»)."
+              }
             },
             {
               "prompt": "Друг говорит «I can't draw». Что это означает?",
@@ -3991,7 +4059,11 @@
                 "Он не умеет рисовать.",
                 "Он сейчас не рисует."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Он не любит рисовать» — это «I don't like drawing». «Can't» — про умение: I can't = Я не умею.",
+                "2": "«Он сейчас не рисует» — это «I'm not drawing». «Can't draw» означает отсутствие навыка: I CAN'T draw = Я не умею рисовать."
+              }
             }
           ]
         },
@@ -4064,7 +4136,11 @@
                 "I'm reading a book.",
                 "I reading a book."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "Действие сейчас → нужен Present Continuous: I'm reading. «I read books every day» — это Present Simple про привычку, а не про то, что происходит прямо сейчас.",
+                "2": "Пропущен вспомогательный глагол. В Present Continuous нужен am/is/are: I AM reading (I'M reading) a book."
+              }
             },
             {
               "prompt": "Подруга говорит «She usually reads books» (обычно). Она говорит о действии прямо сейчас или об обычной привычке?",
@@ -4073,7 +4149,11 @@
                 "Об обычной привычке.",
                 "О планах на будущее."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "Слово «usually» (обычно) — маркер Present Simple, который описывает привычку. Для действия прямо сейчас нужен Present Continuous с «right now» или «at the moment»: She is reading right now.",
+                "2": "О планах на будущее говорит «going to» или «will»: She is going to read. «Usually reads» — это регулярная привычка, Present Simple."
+              }
             },
             {
               "prompt": "Как спросить «Что ты сейчас делаешь?» (прямо сейчас)?",
@@ -4082,7 +4162,11 @@
                 "What are you doing right now?",
                 "What you are doing now?"
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«What do you do?» — вопрос Present Simple, он спрашивает о профессии или привычке («Кем ты работаешь?»). Действие прямо сейчас → Present Continuous: What ARE you DOING right now?",
+                "2": "В вопросе вспомогательный глагол «are» должен стоять перед подлежащим: WHAT ARE YOU doing now? — порядок слов «What you are...» неверен."
+              }
             }
           ]
         },
@@ -4168,7 +4252,11 @@
                 "Would you like to go for a walk?",
                 "You go for a walk with me."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Walk with me now» — короткий приказ, а не вежливое приглашение. Для вежливого предложения используется «Would you like to...?»",
+                "2": "«You go for a walk with me» — утверждение, а не вопрос-приглашение. Вежливое приглашение: «Would you like to go for a walk?»"
+              }
             },
             {
               "prompt": "Как сказать «Я собираюсь пойти в кино в субботу» (план на будущее)?",
@@ -4177,7 +4265,11 @@
                 "I'm going to go to the cinema on Saturday.",
                 "I going cinema on Saturday."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«I go to the cinema» — Present Simple, который описывает привычку (я хожу в кино по субботам вообще). Для конкретного плана на будущее нужно «I'm going TO go to the cinema on Saturday».",
+                "2": "Здесь две ошибки: пропущен вспомогательный глагол «am» и «to» перед «go», а также пропущен артикль «the» перед «cinema». Правильно: I'm going TO GO TO THE cinema on Saturday."
+              }
             },
             {
               "prompt": "Друг говорит «Would you like to play tennis?». Ты соглашаешься. Что сказать?",
@@ -4186,7 +4278,11 @@
                 "Yes, I'd love to!",
                 "Yes, I can to play."
               ],
-              "answer": 1
+              "answer": 1,
+              "explanations": {
+                "0": "«Yes, I like» — неполный ответ и не та конструкция. На «Would you like to...?» принято отвечать «Yes, I'd love to!» или «Yes, I'd like to!», а не просто «I like».",
+                "2": "«I can to play» — ошибка: после «can» не используется «to». Кроме того, это про умение, а не про согласие. Стандартный ответ на приглашение: «Yes, I'd love to!»"
+              }
             }
           ]
         }
