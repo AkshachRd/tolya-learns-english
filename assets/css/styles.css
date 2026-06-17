@@ -23,7 +23,6 @@ h1 { font-size:1.6rem; } h2 { font-size:1.25rem; margin-top:2rem; }
 .yt-facade:hover .yt-play { background:#c2410c; }
 .yt-play::before { content:""; position:absolute; left:50%; top:50%; transform:translate(-40%,-50%); border-style:solid; border-width:11px 0 11px 19px; border-color:transparent transparent transparent #fff; }
 .speak .you { color:var(--accent); } .speak .tolya { color:var(--fg); }
-label.done { display:flex; gap:.5rem; align-items:center; margin-top:1rem; }
 .crumb { color:var(--muted); margin-top:0; }
 .crumb a { color:var(--accent); text-decoration:none; }
 .lesson-nav { display:flex; justify-content:space-between; gap:.75rem; margin-top:1.5rem; }
