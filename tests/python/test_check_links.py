@@ -22,3 +22,8 @@ def test_check_url_uses_injected_opener():
         return R()
     assert check_url("https://youtu.be/a", opener=fake_opener) == 200
     assert calls["url"] == "https://youtu.be/a"
+
+
+def test_extract_urls_includes_transcription_video():
+    data = {"transcription": {"video": {"videoUrl": "https://youtu.be/t"}}}
+    assert "https://youtu.be/t" in extract_urls(data)

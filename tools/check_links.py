@@ -12,6 +12,9 @@ def extract_urls(data):
             urls.append(t["videoUrl"])
     if data.get("ankiGuide", {}).get("videoUrl"):
         urls.append(data["ankiGuide"]["videoUrl"])
+    tr = data.get("transcription", {})
+    if tr.get("video", {}).get("videoUrl"):
+        urls.append(tr["video"]["videoUrl"])
     for d in data.get("decks", {}).get("recommended", []):
         if d.get("url"):
             urls.append(d["url"])
