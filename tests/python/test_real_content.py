@@ -36,3 +36,19 @@ def test_week4_authored():
     assert len(w4["lessons"]) >= 4
     assert all(l["title"] != "Заглушка" for l in w4["lessons"])
     assert len([p for p in data["phrases"] if p["week"] == 4]) >= 50
+
+
+def test_transcription_block_authored():
+    data = load_curriculum("content/curriculum.json")
+    tr = data["transcription"]
+    assert tr["video"]["videoId"]
+    assert tr["intro"].strip()
+    sounds = tr["sounds"]
+    assert len(sounds) >= 44
+    cats = {s["category"] for s in sounds}
+    assert cats == {"vowel", "diphthong", "consonant"}
+    for s in sounds:
+        for k in ("id", "symbol", "word", "ipa", "hint"):
+            assert isinstance(s[k], str) and s[k].strip(), f"sound {s.get('id')} bad {k}"
+    ids = [s["id"] for s in sounds]
+    assert len(ids) == len(set(ids))
