@@ -46,6 +46,29 @@ MODEL = genanki.Model(
     css=".card{font-family:system-ui,sans-serif;font-size:22px;text-align:center;color:#222}.ru{color:#666}.en{font-weight:600}.ex{font-size:16px;color:#888;margin-top:8px}",
 )
 
+SOUND_MODEL_ID = 1607392320
+SOUND_DECK_ID = DECK_BASE_ID + 5
+
+SOUND_MODEL = genanki.Model(
+    SOUND_MODEL_ID,
+    "Толя · Звуки (транскрипция)",
+    fields=[{"name": "symbol"}, {"name": "word"}, {"name": "ipa"}, {"name": "hint"}, {"name": "audio"}],
+    templates=[
+        {"name": "Reading",
+         "qfmt": '<div class="ipa">[{{ipa}}]</div>',
+         "afmt": '{{FrontSide}}<hr><div class="en">{{word}}</div>{{audio}}'
+                 '<div class="sym">{{symbol}}</div><div class="ex">{{hint}}</div>'},
+        {"name": "Listening",
+         "qfmt": '{{audio}}',
+         "afmt": '{{FrontSide}}<hr><div class="en">{{word}}</div>'
+                 '<div class="ipa">[{{ipa}}]</div><div class="sym">{{symbol}}</div>'
+                 '<div class="ex">{{hint}}</div>'},
+    ],
+    css=".card{font-family:system-ui,sans-serif;font-size:22px;text-align:center;color:#222}"
+        ".en{font-weight:600}.ipa{font-family:ui-monospace,monospace;color:#c2410c}"
+        ".sym{font-size:34px;font-weight:600;margin-top:6px}.ex{font-size:16px;color:#888;margin-top:8px}",
+)
+
 
 def audio_filename(phrase_id):
     return "tolya_" + phrase_id + ".mp3"
@@ -76,6 +99,19 @@ def phrase_to_note(phrase, audio):
         fields=[phrase["ru"], phrase["en"], audio_field, image_field, phrase.get("example", "")],
         guid=genanki.guid_for(phrase["id"]),
     )
+
+
+def sound_to_note(sound):
+    audio_field = "[sound:" + audio_filename(sound["id"]) + "]"
+    return genanki.Note(
+        model=SOUND_MODEL,
+        fields=[sound["symbol"], sound["word"], sound["ipa"], sound["hint"], audio_field],
+        guid=genanki.guid_for(sound["id"]),
+    )
+
+
+def sound_deck():
+    return genanki.Deck(SOUND_DECK_ID, "Толя · Английский A1::Транскрипция")
 
 
 def image_files_for(phrase):
