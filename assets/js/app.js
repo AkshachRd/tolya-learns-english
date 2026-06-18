@@ -176,6 +176,62 @@
     window.scrollTo(0, 0);
   }
 
+  var trainerState = { mode: "read", correct: 0, total: 0, round: null };
+
+  function randInt(n) { return Math.floor(Math.random() * n); }
+
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = randInt(i + 1);
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function pickDistractorIndices(sounds, targetIndex, count) {
+    var target = sounds[targetIndex], same = [], other = [];
+    sounds.forEach(function (s, i) {
+      if (i === targetIndex) return;
+      (s.category === target.category ? same : other).push(i);
+    });
+    return shuffle(same).concat(shuffle(other)).slice(0, count);
+  }
+
+  function nextRound() {
+    var sounds = (DATA.transcription || {}).sounds || [];
+    if (sounds.length < 2) { trainerState.round = null; renderTrainer(); return; }
+    var targetIndex = randInt(sounds.length);
+    var distractors = pickDistractorIndices(sounds, targetIndex, 2);
+    var answerPos = randInt(distractors.length + 1);
+    trainerState.round = L.buildTrainerRound(sounds, trainerState.mode, targetIndex, distractors, answerPos);
+    renderTrainer();
+  }
+
+  function renderTrainer() {
+    var host = document.getElementById("trainer");
+    if (!host) return;
+    var r = trainerState.round;
+    var modes =
+      '<div class="trainer-modes">' +
+      '<button class="tmode' + (trainerState.mode === "read" ? " on" : "") + '" data-mode="read">Транскрипция → слово</button>' +
+      '<button class="tmode' + (trainerState.mode === "listen" ? " on" : "") + '" data-mode="listen">Слово → транскрипция</button>' +
+      '</div>';
+    if (!r) { host.innerHTML = modes + "<p>Недостаточно звуков для тренировки.</p>"; return; }
+    var prompt = r.mode === "listen"
+      ? '<button class="play big" data-audio="' + L.escapeHtml(r.promptAudio) + '" data-say="' + L.escapeHtml(r.prompt) +
+        '" aria-label="Послушать">▶</button><span class="tword">' + L.escapeHtml(r.prompt) + "</span>"
+      : '<span class="tprompt ipa">[' + L.escapeHtml(r.prompt) + "]</span>";
+    var opts = r.options.map(function (o, i) {
+      return '<button class="topt" data-i="' + i + '">' + L.escapeHtml(o) + "</button>";
+    }).join("");
+    host.innerHTML = modes +
+      '<div class="trainer-prompt">' + prompt + "</div>" +
+      '<div class="trainer-opts">' + opts + "</div>" +
+      '<div class="trainer-foot"><span class="score">Верно: ' + trainerState.correct + " из " + trainerState.total + "</span>" +
+      '<button class="btn tnext" type="button">Дальше →</button></div>';
+  }
+
   function renderTranscription() {
     var tr = DATA.transcription || {};
     var groups = L.soundsByCategory(DATA);
@@ -199,6 +255,7 @@
       '<section class="card"><h3>Видео</h3>' + embed(tr.video || {}) + "</section>" +
       '<section class="card"><h2>Разбор</h2>' + table + "</section>" +
       '<section class="card"><h2>Тренировки</h2><div id="trainer"></div></section>';
+    nextRound();
   }
 
   var renderers = { home: renderProgram, anki: renderAnki, decks: renderDecks, lesson: renderLesson, transcription: renderTranscription };
@@ -206,6 +263,31 @@
   if (page === "lesson") { window.addEventListener("hashchange", renderLesson); }
 
   app.addEventListener("click", function (e) {
+    var tmode = e.target.closest(".tmode");
+    if (tmode) { trainerState.mode = tmode.getAttribute("data-mode"); nextRound(); return; }
+    var tnext = e.target.closest(".tnext");
+    if (tnext) { nextRound(); return; }
+    var topt = e.target.closest(".topt");
+    if (topt) {
+      var r = trainerState.round;
+      if (!r || r.answered) return;
+      r.answered = true;
+      trainerState.total += 1;
+      var ci = +topt.getAttribute("data-i");
+      var host = topt.closest("#trainer");
+      var buttons = host.querySelectorAll(".topt");
+      if (L.isTrainerAnswerCorrect(r, ci)) {
+        trainerState.correct += 1;
+        topt.classList.add("ok");
+      } else {
+        topt.classList.add("bad");
+        if (buttons[r.answerIndex]) buttons[r.answerIndex].classList.add("ok");
+      }
+      playPhrase(r.answerAudio, r.answerWord);
+      var sc = host.querySelector(".score");
+      if (sc) sc.textContent = "Верно: " + trainerState.correct + " из " + trainerState.total;
+      return;
+    }
     var facade = e.target.closest(".yt-facade");
     if (facade) { playFacade(facade); return; }
     var play = e.target.closest(".play");
