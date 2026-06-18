@@ -176,7 +176,32 @@
     window.scrollTo(0, 0);
   }
 
-  var renderers = { home: renderProgram, anki: renderAnki, decks: renderDecks, lesson: renderLesson };
+  function renderTranscription() {
+    var tr = DATA.transcription || {};
+    var groups = L.soundsByCategory(DATA);
+    var labels = { vowel: "Гласные", diphthong: "Дифтонги", consonant: "Согласные" };
+    function chip(s) {
+      return '<div class="sound-chip">' +
+        '<button class="play" data-audio="' + L.escapeHtml(L.soundAudioSrc(s)) +
+        '" data-say="' + L.escapeHtml(s.word) + '" aria-label="Произнести">▶</button>' +
+        '<span class="symbol">' + L.escapeHtml(s.symbol) + '</span>' +
+        '<span class="sw">' + L.escapeHtml(s.word) + ' <span class="ipa">[' + L.escapeHtml(s.ipa) + ']</span></span>' +
+        '<span class="hint">' + L.escapeHtml(s.hint) + '</span></div>';
+    }
+    var table = ["vowel", "diphthong", "consonant"].map(function (cat) {
+      if (!groups[cat].length) return "";
+      return '<h3>' + labels[cat] + '</h3><div class="sound-grid">' +
+        groups[cat].map(chip).join("") + '</div>';
+    }).join("");
+    app.innerHTML =
+      "<h1>Транскрипция</h1>" +
+      '<div class="card"><p>' + L.escapeHtml(tr.intro || "") + "</p></div>" +
+      '<section class="card"><h3>Видео</h3>' + embed(tr.video || {}) + "</section>" +
+      '<section class="card"><h2>Разбор</h2>' + table + "</section>" +
+      '<section class="card"><h2>Тренировки</h2><div id="trainer"></div></section>';
+  }
+
+  var renderers = { home: renderProgram, anki: renderAnki, decks: renderDecks, lesson: renderLesson, transcription: renderTranscription };
   (renderers[page] || function () {})();
   if (page === "lesson") { window.addEventListener("hashchange", renderLesson); }
 

@@ -44,3 +44,10 @@ h1 { font-size:1.6rem; } h2 { font-size:1.25rem; margin-top:2rem; }
 .complete-btn.done { background:#eaf7ee; color:var(--ok); border:1px solid var(--ok); }
 .confetti-piece { position:absolute; top:6px; left:50%; width:8px; height:8px; border-radius:2px; pointer-events:none; animation:confettiFly .9s ease-out forwards; }
 @keyframes confettiFly { to { transform:translate(var(--dx), var(--dy)) rotate(var(--rot)); opacity:0; } }
+.sound-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:.5rem; margin:.4rem 0 1rem; }
+.sound-chip { border:1px solid var(--line); border-radius:10px; padding:.6rem; }
+.sound-chip .play { margin-bottom:.35rem; }
+.sound-chip .symbol { font-size:1.5rem; font-weight:600; margin-left:.3rem; vertical-align:middle; }
+.sound-chip .sw { display:block; margin:.25rem 0; }
+.ipa { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--accent); }
+.sound-chip .hint { font-size:.85rem; color:var(--muted); }
