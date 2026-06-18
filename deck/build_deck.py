@@ -52,6 +52,14 @@ def voice_for(phrase_id):
     return VOICE_POOL[h % len(VOICE_POOL)]
 
 
+def sound_audio_jobs(data):
+    jobs = []
+    for s in data.get("transcription", {}).get("sounds", []):
+        out = os.path.join(AUDIO_DIR, audio_filename(s["id"]))
+        jobs.append({"word": s["word"], "out": out, "voice": voice_for(s["id"])})
+    return jobs
+
+
 def week_deck(week):
     return genanki.Deck(DECK_BASE_ID + week, "Толя · Английский A1::Неделя " + str(week))
 
@@ -97,6 +105,10 @@ def build(curriculum_path="content/curriculum.json"):
         media_files.append(out)
         media_files.extend(f for f in image_files_for(p) if os.path.exists(f))
         decks[p["week"]].add_note(phrase_to_note(p, audio=True))
+
+    for job in sound_audio_jobs(data):
+        if not os.path.exists(job["out"]):
+            asyncio.run(synthesize(job["word"], job["out"], job["voice"]))
 
     pkg = genanki.Package([decks[w] for w in (1, 2, 3, 4)])
     pkg.media_files = media_files

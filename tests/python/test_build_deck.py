@@ -48,3 +48,23 @@ def test_voice_for_spreads_across_pool():
     used = {bd.voice_for(i) for i in ids}
     assert used <= set(bd.VOICE_POOL)
     assert len(used) >= 4
+
+
+def test_sound_audio_filename_is_stable():
+    assert bd.audio_filename("snd-ae") == "tolya_snd-ae.mp3"
+
+
+def test_sound_audio_jobs_map_words_to_paths_and_voices():
+    data = {"transcription": {"sounds": [
+        {"id": "snd-ae", "category": "vowel", "symbol": "æ", "word": "cat", "ipa": "kæt", "hint": "x"},
+        {"id": "snd-p", "category": "consonant", "symbol": "p", "word": "pen", "ipa": "pen", "hint": "y"}
+    ]}}
+    jobs = bd.sound_audio_jobs(data)
+    assert [j["word"] for j in jobs] == ["cat", "pen"]
+    assert jobs[0]["out"].endswith("tolya_snd-ae.mp3")
+    assert "assets/audio" in jobs[0]["out"].replace("\\", "/")
+    assert all(j["voice"] in bd.VOICE_POOL for j in jobs)
+
+
+def test_sound_audio_jobs_empty_without_transcription():
+    assert bd.sound_audio_jobs({}) == []
