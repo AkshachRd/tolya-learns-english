@@ -83,6 +83,40 @@
     return "assets/audio/tolya_" + phrase.id + ".mp3";
   }
 
+  function soundAudioSrc(sound) {
+    return "assets/audio/tolya_" + sound.id + ".mp3";
+  }
+
+  function soundsByCategory(data) {
+    var groups = { vowel: [], diphthong: [], consonant: [] };
+    (((data || {}).transcription || {}).sounds || []).forEach(function (s) {
+      if (groups[s.category]) groups[s.category].push(s);
+    });
+    return groups;
+  }
+
+  function buildTrainerRound(sounds, mode, targetIndex, distractorIndices, answerPos) {
+    var target = sounds[targetIndex];
+    var valueOf = mode === "listen"
+      ? function (s) { return s.ipa; }
+      : function (s) { return s.word; };
+    var options = distractorIndices.map(function (i) { return valueOf(sounds[i]); });
+    options.splice(answerPos, 0, valueOf(target));
+    return {
+      mode: mode,
+      prompt: mode === "listen" ? target.word : target.ipa,
+      promptAudio: mode === "listen" ? soundAudioSrc(target) : null,
+      options: options,
+      answerIndex: answerPos,
+      answerAudio: soundAudioSrc(target),
+      answerWord: target.word
+    };
+  }
+
+  function isTrainerAnswerCorrect(round, choiceIndex) {
+    return choiceIndex === round.answerIndex;
+  }
+
   var api = {
     progressPercent: progressPercent,
     orderedLessonIds: orderedLessonIds,
@@ -94,7 +128,11 @@
     videoFacade: videoFacade,
     lessonNeighbors: lessonNeighbors,
     lessonLocation: lessonLocation,
-    audioSrc: audioSrc
+    audioSrc: audioSrc,
+    soundAudioSrc: soundAudioSrc,
+    soundsByCategory: soundsByCategory,
+    buildTrainerRound: buildTrainerRound,
+    isTrainerAnswerCorrect: isTrainerAnswerCorrect
   };
 
   if (typeof module !== "undefined" && module.exports) {

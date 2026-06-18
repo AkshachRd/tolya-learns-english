@@ -78,3 +78,56 @@ test("audioSrc builds the phrase mp3 path", () => {
   assert.strictEqual(L.audioSrc({ id: "w1-001" }), "assets/audio/tolya_w1-001.mp3");
   assert.strictEqual(L.audioSrc({ id: "w3-042" }), "assets/audio/tolya_w3-042.mp3");
 });
+
+test("soundAudioSrc builds the sound mp3 path", () => {
+  assert.strictEqual(L.soundAudioSrc({ id: "snd-ae" }), "assets/audio/tolya_snd-ae.mp3");
+  assert.strictEqual(L.soundAudioSrc({ id: "snd-th" }), "assets/audio/tolya_snd-th.mp3");
+});
+
+test("soundsByCategory groups sounds preserving order, tolerates empty", () => {
+  const data = { transcription: { sounds: [
+    { id: "snd-ae", category: "vowel" },
+    { id: "snd-p", category: "consonant" },
+    { id: "snd-ai", category: "diphthong" },
+    { id: "snd-i", category: "vowel" }
+  ] } };
+  const g = L.soundsByCategory(data);
+  assert.deepStrictEqual(g.vowel.map(s => s.id), ["snd-ae", "snd-i"]);
+  assert.deepStrictEqual(g.consonant.map(s => s.id), ["snd-p"]);
+  assert.deepStrictEqual(g.diphthong.map(s => s.id), ["snd-ai"]);
+  assert.deepStrictEqual(L.soundsByCategory({}), { vowel: [], diphthong: [], consonant: [] });
+});
+
+const SND = [
+  { id: "snd-ae", category: "vowel", symbol: "æ", word: "cat", ipa: "kæt" },
+  { id: "snd-i", category: "vowel", symbol: "ɪ", word: "sit", ipa: "sɪt" },
+  { id: "snd-e", category: "vowel", symbol: "e", word: "bed", ipa: "bed" }
+];
+
+test("buildTrainerRound read mode: prompt is ipa, options are words", () => {
+  const r = L.buildTrainerRound(SND, "read", 0, [1, 2], 1);
+  assert.strictEqual(r.mode, "read");
+  assert.strictEqual(r.prompt, "kæt");
+  assert.strictEqual(r.promptAudio, null);
+  assert.deepStrictEqual(r.options, ["sit", "cat", "bed"]);
+  assert.strictEqual(r.answerIndex, 1);
+  assert.strictEqual(r.options[r.answerIndex], "cat");
+  assert.strictEqual(r.answerAudio, "assets/audio/tolya_snd-ae.mp3");
+  assert.strictEqual(r.answerWord, "cat");
+});
+
+test("buildTrainerRound listen mode: prompt is word + audio, options are ipa", () => {
+  const r = L.buildTrainerRound(SND, "listen", 0, [1, 2], 0);
+  assert.strictEqual(r.mode, "listen");
+  assert.strictEqual(r.prompt, "cat");
+  assert.strictEqual(r.promptAudio, "assets/audio/tolya_snd-ae.mp3");
+  assert.deepStrictEqual(r.options, ["kæt", "sɪt", "bed"]);
+  assert.strictEqual(r.answerIndex, 0);
+  assert.strictEqual(r.answerWord, "cat");
+});
+
+test("isTrainerAnswerCorrect checks answerIndex", () => {
+  const r = { answerIndex: 2 };
+  assert.strictEqual(L.isTrainerAnswerCorrect(r, 2), true);
+  assert.strictEqual(L.isTrainerAnswerCorrect(r, 0), false);
+});
