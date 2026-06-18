@@ -1,7 +1,7 @@
 """Загрузка и проверка единого источника правды content/curriculum.json."""
 import json
 
-TOP_LEVEL_KEYS = ["meta", "dailyRoutine", "weeks", "phrases", "grammarTopics", "decks", "ankiGuide"]
+TOP_LEVEL_KEYS = ["meta", "dailyRoutine", "weeks", "phrases", "grammarTopics", "decks", "ankiGuide", "transcription"]
 
 EXPECTED_WEEKS = 4
 
@@ -85,5 +85,24 @@ def validate_curriculum(data):
     for k in ("videoId", "videoUrl", "steps"):
         _require(k in ag, f"ankiGuide missing {k}")
     _require(len(ag["steps"]) >= 1, "ankiGuide needs steps")
+
+    tr = data["transcription"]
+    for k in ("video", "sounds"):
+        _require(k in tr, f"transcription missing {k}")
+    for k in ("videoId", "videoUrl"):
+        _require(k in tr["video"], f"transcription.video missing {k}")
+    _require(len(tr["sounds"]) >= 1, "transcription needs at least 1 sound")
+    valid_categories = {"vowel", "diphthong", "consonant"}
+    sound_ids = set()
+    for s in tr["sounds"]:
+        for k in ("id", "category", "symbol", "word", "ipa", "hint"):
+            _require(k in s, f"transcription sound missing {k}")
+        _require(s["category"] in valid_categories,
+                 f"transcription sound {s['id']} bad category: {s['category']}")
+        _require(s["id"] not in sound_ids, f"duplicate transcription sound id: {s['id']}")
+        sound_ids.add(s["id"])
+        if "examples" in s:
+            _require(isinstance(s["examples"], list) and all(isinstance(x, str) for x in s["examples"]),
+                     f"transcription sound {s['id']} examples must be a list of strings")
 
     return True

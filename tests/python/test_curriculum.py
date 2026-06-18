@@ -86,3 +86,32 @@ def test_quiz_empty_explanation_for_wrong_option_fails():
 
 def test_quiz_with_full_explanations_passes():
     assert validate_curriculum(load_fix()) is True
+
+
+def test_transcription_block_required():
+    data = load_fix()
+    del data["transcription"]
+    with pytest.raises(ValueError, match="transcription"):
+        validate_curriculum(data)
+
+
+def test_transcription_bad_category_fails():
+    data = load_fix()
+    data["transcription"]["sounds"][0]["category"] = "nope"
+    with pytest.raises(ValueError, match="category"):
+        validate_curriculum(data)
+
+
+def test_transcription_sound_missing_field_fails():
+    data = load_fix()
+    del data["transcription"]["sounds"][0]["ipa"]
+    with pytest.raises(ValueError, match="ipa"):
+        validate_curriculum(data)
+
+
+def test_duplicate_transcription_sound_id_fails():
+    data = load_fix()
+    dup = dict(data["transcription"]["sounds"][0])
+    data["transcription"]["sounds"].append(dup)
+    with pytest.raises(ValueError, match="duplicate transcription sound id"):
+        validate_curriculum(data)

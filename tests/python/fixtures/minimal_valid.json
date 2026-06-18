@@ -47,5 +47,14 @@
       { "title": "Refold 1000 Words in English", "url": "https://ankiweb.net/shared/info/1296580445", "note": "en-en, позже" }
     ]
   },
-  "ankiGuide": { "videoId": "dummy", "videoUrl": "https://www.youtube.com/watch?v=dummy", "steps": ["Скачать Anki", "Импортировать колоду"] }
+  "ankiGuide": { "videoId": "dummy", "videoUrl": "https://www.youtube.com/watch?v=dummy", "steps": ["Скачать Anki", "Импортировать колоду"] },
+  "transcription": {
+    "intro": "Транскрипция — значки в [скобках].",
+    "video": { "videoId": "dummy", "videoUrl": "https://www.youtube.com/watch?v=dummy" },
+    "sounds": [
+      { "id": "snd-ae", "category": "vowel", "symbol": "æ", "word": "cat", "ipa": "kæt", "hint": "Короткое «э»" },
+      { "id": "snd-ai", "category": "diphthong", "symbol": "aɪ", "word": "my", "ipa": "maɪ", "hint": "«ай»" },
+      { "id": "snd-p", "category": "consonant", "symbol": "p", "word": "pen", "ipa": "pen", "hint": "«п»" }
+    ]
+  }
 }
