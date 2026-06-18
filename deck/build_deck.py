@@ -150,7 +150,12 @@ def build(curriculum_path="content/curriculum.json"):
         if not os.path.exists(job["out"]):
             asyncio.run(synthesize(job["word"], job["out"], job["voice"]))
 
-    pkg = genanki.Package([decks[w] for w in (1, 2, 3, 4)])
+    snd_deck = sound_deck()
+    for s in data["transcription"]["sounds"]:
+        snd_deck.add_note(sound_to_note(s))
+        media_files.append(os.path.join(AUDIO_DIR, audio_filename(s["id"])))
+
+    pkg = genanki.Package([decks[w] for w in (1, 2, 3, 4)] + [snd_deck])
     pkg.media_files = media_files
     pkg.write_to_file(OUT_APKG)
 
