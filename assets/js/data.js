@@ -4337,17 +4337,17 @@ window.DATA = {
       {
         "id": "snd-ii",
         "category": "vowel",
-        "symbol": "iː",
+        "symbol": "i",
         "word": "see",
-        "ipa": "siː",
-        "hint": "Долгое «и-и»"
+        "ipa": "si",
+        "hint": "Долгое «и»"
       },
       {
         "id": "snd-e",
         "category": "vowel",
-        "symbol": "e",
+        "symbol": "ɛ",
         "word": "bed",
-        "ipa": "bed",
+        "ipa": "bɛd",
         "hint": "Звук «э» как в «эти»"
       },
       {
@@ -4369,26 +4369,26 @@ window.DATA = {
       {
         "id": "snd-aa",
         "category": "vowel",
-        "symbol": "ɑː",
+        "symbol": "ɑ",
         "word": "arm",
-        "ipa": "ɑːm",
-        "hint": "Долгое заднее «а-а», рот широко открыт"
+        "ipa": "ɑrm",
+        "hint": "Открытое заднее «а» (амер., r произносится)"
       },
       {
         "id": "snd-o",
         "category": "vowel",
-        "symbol": "ɒ",
+        "symbol": "ɑ",
         "word": "hot",
-        "ipa": "hɒt",
-        "hint": "Короткое «о» с округлёнными губами (брит.)"
+        "ipa": "hɑt",
+        "hint": "Открытое «а» вместо британского «о» (амер.)"
       },
       {
         "id": "snd-oo",
         "category": "vowel",
-        "symbol": "ɔː",
+        "symbol": "ɔ",
         "word": "saw",
-        "ipa": "sɔː",
-        "hint": "Долгое «о-о», губы округлены"
+        "ipa": "sɔ",
+        "hint": "Округлённое «о», губы вперёд"
       },
       {
         "id": "snd-u",
@@ -4401,25 +4401,25 @@ window.DATA = {
       {
         "id": "snd-uu",
         "category": "vowel",
-        "symbol": "uː",
+        "symbol": "u",
         "word": "blue",
-        "ipa": "bluː",
-        "hint": "Долгое «у-у», губы трубочкой"
+        "ipa": "blu",
+        "hint": "Долгое «у», губы трубочкой"
       },
       {
         "id": "snd-er",
         "category": "vowel",
-        "symbol": "ɜː",
+        "symbol": "ɝ",
         "word": "bird",
-        "ipa": "bɜːd",
-        "hint": "Долгий «ё»-образный звук без «р» (брит.)"
+        "ipa": "bɝd",
+        "hint": "«ёр» с произносимым r (амер.)"
       },
       {
         "id": "snd-schwa",
         "category": "vowel",
         "symbol": "ə",
         "word": "ago",
-        "ipa": "əgəʊ",
+        "ipa": "əgoʊ",
         "hint": "Нейтральный безударный «э» — самый частый звук"
       },
       {
@@ -4457,41 +4457,41 @@ window.DATA = {
       {
         "id": "snd-ou",
         "category": "diphthong",
-        "symbol": "əʊ",
+        "symbol": "oʊ",
         "word": "go",
-        "ipa": "gəʊ",
-        "hint": "«эу» — от нейтрального к «у» (брит.)"
+        "ipa": "goʊ",
+        "hint": "«оу» (амер.)"
       },
       {
         "id": "snd-ia",
         "category": "diphthong",
-        "symbol": "ɪə",
+        "symbol": "ɪr",
         "word": "ear",
-        "ipa": "ɪə",
-        "hint": "«иэ» с лёгким скольжением"
+        "ipa": "ɪr",
+        "hint": "«ир» — гласный + r (амер.)"
       },
       {
         "id": "snd-ea",
         "category": "diphthong",
-        "symbol": "eə",
+        "symbol": "ɛr",
         "word": "air",
-        "ipa": "eə",
-        "hint": "«эа», открытый звук"
+        "ipa": "ɛr",
+        "hint": "«эр» — гласный + r (амер.)"
       },
       {
         "id": "snd-ua",
         "category": "diphthong",
-        "symbol": "ʊə",
+        "symbol": "ʊr",
         "word": "tour",
-        "ipa": "tʊə",
-        "hint": "«уэ»"
+        "ipa": "tʊr",
+        "hint": "«ур» — гласный + r (амер.)"
       },
       {
         "id": "snd-p",
         "category": "consonant",
         "symbol": "p",
         "word": "pen",
-        "ipa": "pen",
+        "ipa": "pɛn",
         "hint": "«п» с придыханием в начале слова"
       },
       {
@@ -4507,7 +4507,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "t",
         "word": "tea",
-        "ipa": "tiː",
+        "ipa": "ti",
         "hint": "«т», кончик языка у бугорков за зубами"
       },
       {
@@ -4515,7 +4515,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "d",
         "word": "dog",
-        "ipa": "dɒg",
+        "ipa": "dɔg",
         "hint": "«д», звонкий"
       },
       {
@@ -4523,7 +4523,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "k",
         "word": "key",
-        "ipa": "kiː",
+        "ipa": "ki",
         "hint": "«к» с придыханием"
       },
       {
@@ -4539,7 +4539,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "tʃ",
         "word": "cheese",
-        "ipa": "tʃiːz",
+        "ipa": "tʃiz",
         "hint": "«ч»"
       },
       {
@@ -4595,7 +4595,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "z",
         "word": "zoo",
-        "ipa": "zuː",
+        "ipa": "zu",
         "hint": "«з»"
       },
       {
@@ -4603,7 +4603,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "ʃ",
         "word": "shop",
-        "ipa": "ʃɒp",
+        "ipa": "ʃɑp",
         "hint": "«ш», мягче русского"
       },
       {
@@ -4635,7 +4635,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "n",
         "word": "no",
-        "ipa": "nəʊ",
+        "ipa": "noʊ",
         "hint": "«н»"
       },
       {
@@ -4651,7 +4651,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "l",
         "word": "leg",
-        "ipa": "leg",
+        "ipa": "lɛg",
         "hint": "«л»"
       },
       {
@@ -4659,7 +4659,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "r",
         "word": "red",
-        "ipa": "red",
+        "ipa": "rɛd",
         "hint": "«р» без вибрации, язык назад"
       },
       {
@@ -4667,7 +4667,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "w",
         "word": "wet",
-        "ipa": "wet",
+        "ipa": "wɛt",
         "hint": "«у»-образный согласный, губы трубочкой"
       },
       {
@@ -4675,7 +4675,7 @@ window.DATA = {
         "category": "consonant",
         "symbol": "j",
         "word": "yes",
-        "ipa": "jes",
+        "ipa": "jɛs",
         "hint": "«й»"
       }
     ]

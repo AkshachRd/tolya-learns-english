@@ -20,6 +20,10 @@ VOICE_POOL = [
     "en-US-JennyNeural",
     "en-US-GuyNeural",
 ]
+# Слова-примеры справочника транскрипции озвучиваются ОДНИМ постоянным
+# американским голосом (а не пулом): ровная приятная озвучка вместо «синтетических»
+# мультиязычных голосов, и акцент совпадает с американской транскрипцией.
+SOUND_VOICE = "en-US-JennyNeural"
 MEDIA_DIR = os.path.join(os.path.dirname(__file__), "media")
 AUDIO_DIR = "assets/audio"
 OUT_APKG = "dist/tolya_a1.apkg"
@@ -56,7 +60,7 @@ def sound_audio_jobs(data):
     jobs = []
     for s in data.get("transcription", {}).get("sounds", []):
         out = os.path.join(AUDIO_DIR, audio_filename(s["id"]))
-        jobs.append({"word": s["word"], "out": out, "voice": voice_for(s["id"])})
+        jobs.append({"word": s["word"], "out": out, "voice": SOUND_VOICE})
     return jobs
 
 

@@ -63,7 +63,10 @@ def test_sound_audio_jobs_map_words_to_paths_and_voices():
     assert [j["word"] for j in jobs] == ["cat", "pen"]
     assert jobs[0]["out"].endswith("tolya_snd-ae.mp3")
     assert "assets/audio" in jobs[0]["out"].replace("\\", "/")
-    assert all(j["voice"] in bd.VOICE_POOL for j in jobs)
+    # Слова справочника озвучиваются ОДНИМ постоянным голосом (а не пулом),
+    # чтобы озвучка была ровной и не звучала «синтетически».
+    assert all(j["voice"] == bd.SOUND_VOICE for j in jobs)
+    assert bd.SOUND_VOICE == "en-US-JennyNeural"
 
 
 def test_sound_audio_jobs_empty_without_transcription():
