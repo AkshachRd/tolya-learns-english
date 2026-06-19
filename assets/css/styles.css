@@ -105,3 +105,28 @@ h3 { font-size:16px; font-weight:600; letter-spacing:-0.01em; }
 .btn-load.snake-host, .btn-back.snake-host, .btn-save.snake-host, .lcard.snake-host, .tab.snake-host { overflow:visible; }
 .lcard.snake-host .ltile { border-radius:var(--radius); }
 .btn.snake-host, .btn-back.snake-host, .complete-btn.snake-host, .lcard.snake-host { overflow:visible; }
+
+/* ============================================================
+   HOME PAGE COMPONENTS (Task 4)
+   ============================================================ */
+.prog-row { display:flex; align-items:baseline; justify-content:space-between; margin-bottom:12px; }
+.progress { height:8px; background:var(--line-2); border-radius:999px; overflow:hidden; }
+.progress > i { display:block; height:100%; background:var(--ink); border-radius:999px; }
+.rhythm { display:flex; gap:10px; flex-wrap:wrap; margin-top:6px; }
+.rchip { border:1.5px solid var(--line-2); border-radius:999px; padding:8px 16px; display:flex; align-items:baseline; gap:8px; }
+.rchip .rk { font-size:14px; font-weight:500; } .rchip .rv { font-family:var(--fs-mono); font-size:12px; color:var(--ink-2); }
+.week { padding:0 36px; margin-top:28px; }
+.week-head { display:flex; align-items:baseline; gap:12px; }
+.week-cando { margin:6px 0 14px; font-size:13.5px; color:var(--ink-2); font-style:italic; }
+.lesson-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+.lcard { position:relative; display:flex; flex-direction:column; text-decoration:none; color:var(--ink);
+  border-radius:var(--radius); overflow:hidden; opacity:1; animation:cardrise .5s var(--spring) both;
+  transition:transform .35s var(--spring), box-shadow .35s var(--ease); cursor:pointer; }
+.lcard:hover { transform:translateY(-4px); box-shadow:0 22px 40px -24px rgba(0,0,0,0.4); }
+.ltile { position:relative; aspect-ratio:16/7; background:radial-gradient(130% 130% at 50% 30%, #1c1c1c 0%, #0a0a0a 80%);
+  border-radius:var(--radius); display:flex; align-items:center; justify-content:center; }
+.ltile .lcode { font-family:var(--fs-mono); font-size:13px; letter-spacing:0.18em; color:rgba(255,255,255,0.82); }
+.ltile .ldone { position:absolute; right:12px; bottom:10px; color:rgba(255,255,255,0.9); font-size:13px; }
+.lbody { padding:13px 6px 6px; }
+.ltitle { font-size:14.5px; font-weight:500; line-height:1.3; letter-spacing:-0.01em; margin:0 0 5px; }
+.lmeta { font-size:12.5px; color:var(--ink-3); }

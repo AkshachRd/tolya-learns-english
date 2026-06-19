@@ -68,21 +68,28 @@
     var nxt = L.nextLessonId(done, ordered);
     var r = DATA.dailyRoutine;
     app.innerHTML =
-      "<h1>" + L.escapeHtml(DATA.meta.title) + "</h1>" +
-      '<div class="card"><b>Прогресс: ' + pct + "%</b><div class=\"progress\"><i style=\"width:" + pct + '%"></i></div>' +
-      (nxt ? '<p><a class="btn" href="lesson.html#' + nxt + '">Продолжить</a></p>' : "<p>Все уроки пройдены 🎉</p>") + "</div>" +
-      '<div class="card"><b>Ежедневный ритм (~1 час)</b><p>Anki ~' + r.ankiMin + " мин → урок ~" + r.lessonMin + " мин → разговор с партнёром ~" + r.speakMin + " мин</p></div>" +
+      '<div class="mh"><h1>' + L.escapeHtml(DATA.meta.title) + '</h1>' +
+      '<p class="mh-tag">0 → A1 за месяц · коммуникативная методика</p><div class="wave mh-wave"></div></div>' +
+      '<div class="card"><div class="prog-row"><span class="mono">Прогресс</span><span class="idx" style="font-size:15px;color:var(--ink-2)">' + pct + '%</span></div>' +
+      '<div class="progress"><i style="width:' + pct + '%"></i></div>' +
+      (nxt ? '<div style="margin-top:18px"><a class="btn snake-host" data-shape="pill" href="lesson.html#' + nxt + '">Продолжить <span>→</span></a></div>'
+           : '<p style="margin-top:14px">Все уроки пройдены 🎉</p>') + '</div>' +
+      '<div class="card"><div class="mono clabel">Ежедневный ритм · ~1 час</div><div class="rhythm">' +
+      '<span class="rchip"><span class="rk">Anki</span><span class="rv">~' + r.ankiMin + ' мин</span></span>' +
+      '<span class="rchip"><span class="rk">Урок</span><span class="rv">~' + r.lessonMin + ' мин</span></span>' +
+      '<span class="rchip"><span class="rk">Разговор</span><span class="rv">~' + r.speakMin + ' мин</span></span></div></div>' +
       DATA.weeks.map(function (w) {
-        return '<section class="card week"><h2>Неделя ' + w.id + ". " + L.escapeHtml(w.title) + "</h2>" +
-          "<p><i>" + L.escapeHtml(w.canDo) + "</i></p><ul class=\"lesson-list\">" +
-          w.lessons.map(function (l) {
+        return '<section class="week"><div class="week-head"><span class="mono">Неделя ' + w.id + '</span><h3>' + L.escapeHtml(w.title) + '</h3></div>' +
+          '<p class="week-cando">' + L.escapeHtml(w.canDo) + '</p><div class="lesson-grid">' +
+          w.lessons.map(function (l, i) {
             var isDone = done.indexOf(l.id) !== -1;
-            return '<li><a href="lesson.html#' + l.id + '">' +
-              '<span class="mark">' + (isDone ? "✓" : "·") + "</span>" +
-              '<span class="lt">' + L.escapeHtml(l.title) + "</span>" +
-              '<span class="lc">— ' + L.escapeHtml(l.canDo) + "</span></a></li>";
-          }).join("") + "</ul></section>";
-      }).join("");
+            var code = 'У' + w.id + '·' + (i + 1 < 10 ? '0' + (i + 1) : (i + 1));
+            return '<a class="lcard snake-host" data-shape="round" href="lesson.html#' + l.id + '">' +
+              '<div class="ltile"><span class="lcode">' + code + '</span>' + (isDone ? '<span class="ldone">✓</span>' : '') + '</div>' +
+              '<div class="lbody"><div class="ltitle">' + L.escapeHtml(l.title) + '</div>' +
+              '<div class="lmeta">' + L.escapeHtml(l.canDo) + '</div></div></a>';
+          }).join('') + '</div></section>';
+      }).join('');
   }
 
   function renderAnki() {
