@@ -81,10 +81,16 @@
     function loop() { phase += 0.1; draw(); raf = requestAnimationFrame(loop); }
     function start() { if (running) return; running = true; measure(); draw(); if (!reduced()) raf = requestAnimationFrame(loop); }
     function stop() { running = false; cancelAnimationFrame(raf); }
+    // Drive the animation off the SAME condition that reveals the ring in CSS
+    // (:hover or :focus-visible). Binding start/stop to independent enter/leave
+    // events froze the ring (revealed via focus but stopped on mouseleave) and
+    // left it lingering after a mouse click.
+    function revealed() { return host.matches(":hover") || host.matches(":focus-visible"); }
+    function sync() { if (revealed()) start(); else stop(); }
 
     phase = 0; measure(); draw();
-    host.addEventListener("mouseenter", start); host.addEventListener("mouseleave", stop);
-    host.addEventListener("focusin", start); host.addEventListener("focusout", stop);
+    host.addEventListener("mouseenter", sync); host.addEventListener("mouseleave", sync);
+    host.addEventListener("focusin", sync); host.addEventListener("focusout", sync);
     if (typeof ResizeObserver !== "undefined") new ResizeObserver(function () { if (measure() && !running) draw(); }).observe(host);
   }
 
