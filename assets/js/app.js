@@ -238,7 +238,7 @@
       '<div class="trainer-prompt">' + prompt + "</div>" +
       '<div class="trainer-opts">' + opts + "</div>" +
       '<div class="trainer-foot"><span class="score">Верно: ' + trainerState.correct + " из " + trainerState.total + "</span>" +
-      '<button class="btn tnext" type="button">Дальше →</button></div>';
+      '<button class="btn tnext snake-host" data-shape="pill" type="button">Дальше →</button></div>';
   }
 
   function renderTranscription() {
@@ -259,11 +259,11 @@
         groups[cat].map(chip).join("") + '</div>';
     }).join("");
     app.innerHTML =
-      "<h1>Транскрипция</h1>" +
-      '<div class="card"><p>' + L.escapeHtml(tr.intro || "") + "</p></div>" +
-      '<section class="card"><h3>Видео</h3>' + embed(tr.video || {}) + "</section>" +
-      '<section class="card"><h2>Разбор</h2>' + table + "</section>" +
-      '<section class="card"><h2>Тренировки</h2><div id="trainer"></div></section>';
+      '<div class="mh"><h1>Транскрипция</h1><p class="mh-tag">Читать звуки английского по IPA</p><div class="wave mh-wave"></div></div>' +
+      '<div class="card"><p style="margin:0;line-height:1.6">' + L.escapeHtml(tr.intro || "") + '</p></div>' +
+      '<h2>Видео</h2><div style="padding:0 36px">' + embed(tr.video || {}) + '</div>' +
+      '<h2>Разбор</h2>' + table +
+      '<h2>Тренировки</h2><div style="padding:0 36px"><div id="trainer"></div></div>';
     nextRound();
   }
 
