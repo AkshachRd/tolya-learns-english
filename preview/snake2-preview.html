@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PREVIEW · Толя учит английский — стиль «Змейка 2»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;450;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   PREVIEW THEME — ported from design_handoff_snake2 (mono.css /
+   snake.css / stitch.css), adapted to the Tolya English textbook.
+   Throwaway mockup. Mock content. Not shipped.
+   ============================================================ */
+:root {
+  --paper:#ffffff; --paper-2:#f6f6f6; --paper-3:#efefef;
+  --ink:#0c0c0c; --ink-2:#707070; --ink-3:#a8a8a8;
+  --line:#e9e9e9; --line-2:#dcdcdc; --black:#0a0a0a;
+  --motion:0.55; --radius:20px; --r-sm:calc(var(--radius)*0.6); --r-lg:calc(var(--radius)*1.25);
+  --spring:cubic-bezier(0.16,1.1,0.3,1); --ease:cubic-bezier(0.33,0.9,0.4,1);
+  --fs-ui:'IBM Plex Sans',system-ui,sans-serif; --fs-mono:'IBM Plex Mono',ui-monospace,monospace;
+  --snake-sw:3px; --snake-dur:1.5s; --snake-amp:4px; --snake-gap:14px; --snake-wavelen:13px;
+  --wave-a:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='16' viewBox='0 0 60 16'%3E%3Cpath d='M0 8 C 10 1 20 1 30 8 C 40 15 50 15 60 8' fill='none' stroke='%23c4c4c4' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E");
+  --wave-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='16' viewBox='0 0 84 16'%3E%3Cpath d='M0 8 C 14 2 28 2 42 8 C 56 14 70 14 84 8' fill='none' stroke='%23dcdcdc' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  --wave-ink:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='6' viewBox='0 0 22 6'%3E%3Cpath d='M1 4 C 4 1 7 1 11 4 C 15 7 18 7 21 4' fill='none' stroke='%230c0c0c' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--paper); font-family:var(--fs-ui); color:var(--ink); -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+button { font-family:inherit; cursor:pointer; }
+input,select,button { font-family:inherit; }
+::selection { background:var(--ink); color:var(--paper); }
+.mono { font-family:var(--fs-mono); font-size:10.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-3); font-weight:500; }
+.idx { font-family:var(--fs-mono); font-variant-numeric:tabular-nums; }
+
+/* ---- decorative wave ---- */
+.wave { position:relative; display:block; width:100%; height:16px;
+  background-image:var(--wave-a); background-repeat:repeat-x; background-position:0 center; background-size:60px 16px;
+  animation:slither 3.1s linear infinite, bob 4.6s ease-in-out infinite; }
+.wave::after { content:''; position:absolute; inset:0; background-image:var(--wave-b); background-repeat:repeat-x; background-position:0 center; background-size:84px 16px; opacity:0.7; animation:slither-rev 5.4s linear infinite, bob2 6.2s ease-in-out infinite; }
+.viewport:not(.curves) .wave { display:none; }
+@keyframes slither { from{background-position-x:0} to{background-position-x:60px} }
+@keyframes slither-rev { from{background-position-x:0} to{background-position-x:-84px} }
+@keyframes bob { 0%,100%{transform:translateY(-1.5px)} 50%{transform:translateY(1.5px)} }
+@keyframes bob2 { 0%,100%{transform:translateY(1.5px)} 50%{transform:translateY(-2px)} }
+
+/* ---- full-bleed layout (no window frame) ---- */
+.viewport { min-height:100vh; }
+.window { width:100%; max-width:1080px; margin:0 auto; display:flex; flex-direction:column; }
+
+/* ---- top nav (full-width, sticky) ---- */
+.topnav { position:sticky; top:0; z-index:20; background:var(--paper); border-bottom:1px solid var(--line); }
+.tabs { display:flex; gap:8px; max-width:1080px; margin:0 auto; padding:11px 36px; flex-wrap:wrap; }
+.tab { border:1.5px solid var(--line-2); background:var(--paper); color:var(--ink-2);
+  padding:8px 16px; border-radius:999px; font-size:13px; font-weight:500; letter-spacing:-0.01em;
+  transition:border-color .2s, color .2s, background .2s, transform .4s var(--spring); }
+.tab:hover { border-color:var(--ink); color:var(--ink); }
+.tab.active { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+
+.stage { position:relative; min-height:520px; }
+.page[hidden] { display:none; }
+
+/* ---- masthead ---- */
+.mh { padding:30px 36px 8px; }
+.mh h1 { margin:0; font-size:34px; font-weight:500; letter-spacing:-0.02em; line-height:1.05; }
+.mh-tag { margin:8px 0 0; font-size:14px; color:var(--ink-2); }
+.mh-wave { margin-top:18px; height:18px; }
+
+/* ---- generic card ---- */
+.card { background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; margin:0 36px 16px; }
+.card .clabel { margin-bottom:10px; }
+.section-head { padding:0 36px; margin-top:26px; }
+.section-head h2 { margin:0; font-size:17px; font-weight:600; letter-spacing:-0.01em; }
+.section-head .wave { margin-top:12px; height:12px; }
+
+/* ---- progress ---- */
+.prog-row { display:flex; align-items:baseline; justify-content:space-between; margin-bottom:12px; }
+.prog-row b { font-size:15px; font-weight:600; }
+.tprogress { height:8px; background:var(--line-2); border-radius:999px; overflow:hidden; }
+.tprogress > i { display:block; height:100%; background:var(--ink); border-radius:999px; }
+.cta-row { margin-top:18px; }
+
+/* black pill button (btn-load) */
+.btn-load { border:0; background:var(--ink); color:var(--paper); padding:0 24px; height:44px; border-radius:999px;
+  font-size:14px; font-weight:500; letter-spacing:0.01em; display:inline-flex; align-items:center; gap:9px; white-space:nowrap;
+  transition:transform .4s var(--spring), opacity .2s; }
+.btn-load .arr { transition:transform .5s var(--spring); display:inline-block; }
+.btn-load:hover .arr { transform:translateX(calc(5px*var(--motion))); }
+.btn-load:active { transform:scale(0.97); }
+
+/* outline pill button (btn-back) */
+.btn-back { border:1.5px solid var(--line-2); background:var(--paper); padding:8px 16px; border-radius:999px;
+  font-size:13px; font-weight:500; color:var(--ink); display:inline-flex; align-items:center; gap:9px;
+  transition:border-color .2s, transform .4s var(--spring); }
+.btn-back:hover { border-color:var(--ink); }
+.btn-back .barr { transition:transform .45s var(--spring); }
+.btn-back:hover .barr { transform:translateX(calc(-4px*var(--motion))); }
+
+/* ---- daily rhythm chips ---- */
+.rhythm { display:flex; gap:10px; flex-wrap:wrap; margin-top:6px; }
+.rchip { border:1.5px solid var(--line-2); border-radius:999px; padding:8px 16px; display:flex; align-items:baseline; gap:8px; }
+.rchip .rk { font-size:14px; font-weight:500; }
+.rchip .rv { font-family:var(--fs-mono); font-size:12px; color:var(--ink-2); font-variant-numeric:tabular-nums; }
+
+/* ---- week + lesson cards ---- */
+.week { padding:0 36px; margin-top:28px; }
+.week-head { display:flex; align-items:baseline; gap:12px; }
+.week-head h3 { margin:0; font-size:17px; font-weight:600; letter-spacing:-0.01em; }
+.week-cando { margin:6px 0 14px; font-size:13.5px; color:var(--ink-2); font-style:italic; }
+.lesson-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+.lcard { position:relative; background:var(--paper); text-align:left; border:0; padding:0; display:flex; flex-direction:column;
+  cursor:pointer; border-radius:var(--radius); overflow:hidden; opacity:1;
+  animation:cardrise .5s var(--spring) both; transition:transform .35s var(--spring), box-shadow .35s var(--ease); }
+@keyframes cardrise { from{transform:translateY(calc(16px*var(--motion)))} to{transform:translateY(0)} }
+.lcard:hover { transform:translateY(-4px); box-shadow:0 22px 40px -24px rgba(0,0,0,0.4); }
+.ltile { position:relative; aspect-ratio:16/7; background:radial-gradient(130% 130% at 50% 30%, #1c1c1c 0%, #0a0a0a 80%); border-radius:var(--radius); overflow:hidden; display:flex; align-items:center; justify-content:center; }
+.ltile .lcode { font-family:var(--fs-mono); font-size:13px; letter-spacing:0.18em; color:rgba(255,255,255,0.82); }
+.ltile .ldone { position:absolute; right:12px; bottom:10px; color:rgba(255,255,255,0.9); font-size:13px; }
+.lbody { padding:13px 6px 6px; }
+.ltitle { font-size:14.5px; font-weight:500; line-height:1.3; letter-spacing:-0.01em; margin:0 0 5px; }
+.lmeta { font-size:12.5px; color:var(--ink-3); }
+
+/* ---- lesson page ---- */
+.player-view { padding:18px 36px 34px; }
+.crumb { margin:0 0 14px; }
+.crumb a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line-2); }
+.lesson-title { font-size:26px; font-weight:500; letter-spacing:-0.02em; margin:0 0 4px; }
+.lesson-cando { margin:0 0 22px; font-size:14px; color:var(--ink-2); font-style:italic; }
+.block-label { margin:26px 0 12px; }
+.ph-row { display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+.ph-play { width:36px; height:36px; flex:0 0 36px; border-radius:50%; border:1.5px solid var(--line-2); background:var(--paper); color:var(--ink);
+  display:flex; align-items:center; justify-content:center; transition:background .18s var(--ease), color .18s, border-color .18s, transform .3s var(--spring); }
+.ph-play:hover { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+.ph-play:active { transform:scale(0.9); }
+.ph-en { font-size:15px; font-weight:500; }
+.ph-ru { color:var(--ink-2); }
+.dialogue p { margin:0 0 10px; font-size:15px; line-height:1.5; }
+.dialogue .ru { color:var(--ink-2); }
+
+/* quiz — pure monochrome feedback */
+.quiz { margin:14px 0 0; }
+.quiz .q-prompt { font-size:15px; font-weight:500; margin:0 0 10px; }
+.q-opt { display:block; width:100%; text-align:left; margin:8px 0; padding:12px 16px; border:1.5px solid var(--line-2); border-radius:14px;
+  background:var(--paper); color:var(--ink); font-size:14.5px; transition:border-color .18s, background .18s, transform .3s var(--spring); position:relative; }
+.q-opt:hover { border-color:var(--ink); }
+.q-opt .tick { float:right; font-weight:600; }
+.q-opt.ok { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+.q-opt.bad { color:var(--ink-3); border-color:var(--line); text-decoration:line-through; }
+.q-opt.reveal { border-color:var(--ink); background:var(--paper-2); }
+.q-why { display:inline-block; margin:4px 2px 8px; padding:7px 14px; border:1.5px solid var(--line-2); border-radius:999px; background:var(--paper); color:var(--ink-2); font-size:13px; }
+.q-exp { margin:4px 0 10px; padding:12px 16px; border:1.5px solid var(--line-2); border-radius:14px; background:var(--paper-2); color:var(--ink-2); font-size:14px; line-height:1.5; }
+
+/* complete button */
+.complete-wrap { display:flex; justify-content:center; margin-top:28px; }
+.btn-save { border:0; background:var(--ink); color:var(--paper); padding:13px 26px; border-radius:999px; font-size:14px; font-weight:500;
+  display:inline-flex; align-items:center; gap:10px; transition:transform .3s var(--spring), background .2s, color .2s; }
+.btn-save:hover { transform:translateY(-1px); }
+.btn-save.saved { background:var(--paper-2); color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--line-2); }
+.btn-save .chk { width:13px; height:7px; border-left:2px solid currentColor; border-bottom:2px solid currentColor; transform:rotate(-45deg); display:none; }
+.btn-save.saved .chk { display:block; }
+.lesson-nav { display:flex; justify-content:space-between; gap:12px; margin-top:26px; }
+
+/* ---- transcription ---- */
+.sound-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:14px; margin:6px 0 8px; }
+.sound-chip { border:1px solid var(--line); border-radius:var(--r-sm); padding:14px; background:var(--paper);
+  transition:transform .3s var(--spring), box-shadow .3s var(--ease), border-color .2s; }
+.sound-chip:hover { transform:translateY(-2px); box-shadow:0 14px 30px -20px rgba(0,0,0,0.4); border-color:var(--line-2); }
+.sc-top { display:flex; align-items:center; gap:12px; }
+.sc-symbol { font-size:26px; font-weight:600; line-height:1; }
+.ipa { font-family:var(--fs-mono); color:var(--ink-2); }
+.sc-word { display:block; margin:10px 0 4px; font-size:14.5px; }
+.sc-hint { font-size:12.5px; color:var(--ink-3); }
+
+.trainer { background:var(--paper-2); border-radius:var(--radius); padding:22px; margin-top:6px; }
+.trainer-modes { display:flex; gap:8px; margin-bottom:18px; flex-wrap:wrap; }
+.tmode { padding:8px 16px; border:1.5px solid var(--line-2); border-radius:999px; background:var(--paper); color:var(--ink-2); font-size:13px; font-weight:500;
+  transition:border-color .2s, color .2s, background .2s; }
+.tmode:hover { border-color:var(--ink); color:var(--ink); }
+.tmode.on { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+.trainer-prompt { display:flex; gap:12px; align-items:center; justify-content:center; margin:26px 0; min-height:3rem; }
+.tprompt { font-size:34px; }
+.trainer-opts { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+.topt { padding:10px 18px; border:1.5px solid var(--line-2); border-radius:14px; background:var(--paper); font-size:16px;
+  transition:border-color .18s, background .18s; }
+.topt:hover { border-color:var(--ink); }
+.topt.ok { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+.trainer-foot { display:flex; justify-content:space-between; align-items:center; margin-top:24px; }
+.trainer-foot .score { font-family:var(--fs-mono); font-size:12px; color:var(--ink-2); }
+
+.simple-list { list-style:none; margin:8px 0 0; padding:0; }
+.simple-list li { padding:10px 0; border-top:1px solid var(--line); font-size:14.5px; }
+.simple-list li:first-child { border-top:0; }
+.link-mono { color:var(--ink); text-decoration:none; font-family:var(--fs-mono); font-size:11px; letter-spacing:0.06em; text-transform:uppercase; border-bottom:1px solid var(--line-2); }
+.link-mono:hover { border-color:var(--ink); }
+
+/* ============================================================
+   SNAKE RING (snake.css + stitch.css, ported)
+   ============================================================ */
+.snake-host { position:relative; transition:transform .4s var(--spring); }
+.snake-svg { position:absolute; left:calc(-1*var(--snake-gap)); top:calc(-1*var(--snake-gap)); overflow:visible; pointer-events:none;
+  opacity:0; transform:scale(0.96); transition:opacity .2s var(--ease), transform .4s var(--spring); z-index:6; }
+.snake-svg[data-shape="round"] { --snake-gap:16px; }
+.snake-svg[data-shape="circle"] { --snake-gap:12px; }
+.snake-path { fill:none; stroke:var(--ink); stroke-width:var(--snake-sw); stroke-linecap:round; stroke-linejoin:round;
+  stroke-dasharray:none; vector-effect:non-scaling-stroke; }
+.snakes .snake-host:hover > .snake-svg,
+.snakes .snake-host:focus-within > .snake-svg { opacity:1; transform:scale(1) rotate(0.001deg); }
+.btn-load.snake-host, .btn-back.snake-host, .btn-save.snake-host, .lcard.snake-host, .tab.snake-host { overflow:visible; }
+.lcard.snake-host .ltile { border-radius:var(--radius); }
+
+@media (prefers-reduced-motion: reduce) {
+  .wave, .wave::after { animation:none; }
+}
+</style>
+</head>
+<body>
+<div class="viewport stitch snakes curves">
+  <header class="topnav">
+    <nav class="tabs">
+      <button class="tab active" data-tab="home">Главная</button>
+      <button class="tab" data-tab="transcription">Транскрипция</button>
+      <button class="tab" data-tab="lesson">Урок</button>
+      <button class="tab" data-tab="anki">Anki</button>
+      <button class="tab" data-tab="decks">Колоды</button>
+    </nav>
+  </header>
+
+  <main class="window">
+    <div class="stage">
+
+      <!-- ============ HOME ============ -->
+      <section class="page" data-page="home">
+        <div class="mh">
+          <h1>Толя учит английский</h1>
+          <p class="mh-tag">0 → A1 за месяц · коммуникативная методика</p>
+          <div class="wave mh-wave"></div>
+        </div>
+
+        <div class="card">
+          <div class="prog-row"><b>Прогресс</b><span class="idx" style="font-size:15px;color:var(--ink-2)">35%</span></div>
+          <div class="tprogress"><i style="width:35%"></i></div>
+          <div class="cta-row">
+            <button class="btn-load snake-host" data-shape="pill">Продолжить <span class="arr">→</span></button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="mono clabel">Ежедневный ритм · ~1 час</div>
+          <div class="rhythm">
+            <span class="rchip"><span class="rk">Anki</span><span class="rv">~25 мин</span></span>
+            <span class="rchip"><span class="rk">Урок</span><span class="rv">~25 мин</span></span>
+            <span class="rchip"><span class="rk">Разговор</span><span class="rv">~10 мин</span></span>
+          </div>
+        </div>
+
+        <div class="week">
+          <div class="week-head"><span class="mono">Неделя 1</span><h3>Знакомство</h3></div>
+          <p class="week-cando">Представиться и расспросить нового человека</p>
+          <div class="lesson-grid">
+            <button class="lcard snake-host" data-shape="round"><div class="ltile"><span class="lcode">У1 · 01</span><span class="ldone">✓</span></div><div class="lbody"><div class="ltitle">Привет и имя</div><div class="lmeta">сказать «привет» и назвать себя</div></div></button>
+            <button class="lcard snake-host" data-shape="round"><div class="ltile"><span class="lcode">У1 · 02</span><span class="ldone">✓</span></div><div class="lbody"><div class="ltitle">Откуда ты?</div><div class="lmeta">страна и город</div></div></button>
+            <button class="lcard snake-host" data-shape="round"><div class="ltile"><span class="lcode">У1 · 03</span></div><div class="lbody"><div class="ltitle">Сколько тебе лет?</div><div class="lmeta">числа и возраст</div></div></button>
+            <button class="lcard snake-host" data-shape="round"><div class="ltile"><span class="lcode">У1 · 04</span></div><div class="lbody"><div class="ltitle">Приятно познакомиться</div><div class="lmeta">вежливые формулы</div></div></button>
+          </div>
+        </div>
+
+        <div class="week">
+          <div class="week-head"><span class="mono">Неделя 2</span><h3>Семья и день</h3></div>
+          <p class="week-cando">Рассказать о семье и своём дне</p>
+          <div class="lesson-grid">
+            <button class="lcard snake-host" data-shape="round"><div class="ltile"><span class="lcode">У2 · 01</span></div><div class="lbody"><div class="ltitle">Моя семья</div><div class="lmeta">члены семьи</div></div></button>
+            <button class="lcard snake-host" data-shape="round"><div class="ltile"><span class="lcode">У2 · 02</span></div><div class="lbody"><div class="ltitle">Мой день</div><div class="lmeta">распорядок и время</div></div></button>
+          </div>
+        </div>
+        <div style="height:34px"></div>
+      </section>
+
+      <!-- ============ TRANSCRIPTION ============ -->
+      <section class="page" data-page="transcription" hidden>
+        <div class="mh">
+          <h1>Транскрипция</h1>
+          <p class="mh-tag">Читать звуки английского по IPA</p>
+          <div class="wave mh-wave"></div>
+        </div>
+
+        <div class="section-head"><h2>Разбор · гласные</h2><div class="wave"></div></div>
+        <div style="padding:0 36px">
+          <div class="sound-grid">
+            <div class="sound-chip"><div class="sc-top"><button class="ph-play" aria-label="Произнести">▶</button><span class="sc-symbol">iː</span></div><span class="sc-word">see <span class="ipa">[siː]</span></span><span class="sc-hint">долгое «и», губы в улыбке</span></div>
+            <div class="sound-chip"><div class="sc-top"><button class="ph-play" aria-label="Произнести">▶</button><span class="sc-symbol">æ</span></div><span class="sc-word">cat <span class="ipa">[kæt]</span></span><span class="sc-hint">широкое «э», рот открыт</span></div>
+            <div class="sound-chip"><div class="sc-top"><button class="ph-play" aria-label="Произнести">▶</button><span class="sc-symbol">ə</span></div><span class="sc-word">about <span class="ipa">[əˈbaʊt]</span></span><span class="sc-hint">нейтральный «шва»</span></div>
+            <div class="sound-chip"><div class="sc-top"><button class="ph-play" aria-label="Произнести">▶</button><span class="sc-symbol">ʌ</span></div><span class="sc-word">cup <span class="ipa">[kʌp]</span></span><span class="sc-hint">короткое «а»</span></div>
+          </div>
+        </div>
+
+        <div class="section-head"><h2>Тренажёр</h2><div class="wave"></div></div>
+        <div style="padding:18px 36px 34px">
+          <div class="trainer">
+            <div class="trainer-modes">
+              <button class="tmode on">Транскрипция → слово</button>
+              <button class="tmode">Слово → транскрипция</button>
+            </div>
+            <div class="trainer-prompt"><span class="tprompt ipa">[kæt]</span></div>
+            <div class="trainer-opts">
+              <button class="topt">cat</button>
+              <button class="topt">cut</button>
+              <button class="topt">kite</button>
+            </div>
+            <div class="trainer-foot"><span class="score">Верно: 7 из 9</span><button class="btn-load snake-host" data-shape="pill">Дальше <span class="arr">→</span></button></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ LESSON ============ -->
+      <section class="page" data-page="lesson" hidden>
+        <div class="player-view">
+          <p class="crumb mono"><a href="#">← Программа</a> · Неделя 1 · урок 1 из 4</p>
+          <h1 class="lesson-title">Привет и имя</h1>
+          <p class="lesson-cando">Сказать «привет» и назвать себя</p>
+
+          <div class="mono block-label">Диалог</div>
+          <div class="dialogue">
+            <p>Hi! I'm Tolya.<br><span class="ru">Привет! Я Толя.</span></p>
+            <p>Nice to meet you.<br><span class="ru">Приятно познакомиться.</span></p>
+          </div>
+
+          <div class="mono block-label">Ключевые фразы</div>
+          <div class="ph-row"><button class="ph-play" aria-label="Произнести">▶</button><span><span class="ph-en">My name is…</span> — <span class="ph-ru">Меня зовут…</span></span></div>
+          <div class="ph-row"><button class="ph-play" aria-label="Произнести">▶</button><span><span class="ph-en">What's your name?</span> — <span class="ph-ru">Как тебя зовут?</span></span></div>
+          <div class="ph-row"><button class="ph-play" aria-label="Произнести">▶</button><span><span class="ph-en">Nice to meet you.</span> — <span class="ph-ru">Приятно познакомиться.</span></span></div>
+
+          <div class="mono block-label">Самопроверка</div>
+          <div class="quiz">
+            <p class="q-prompt">Как спросить имя?</p>
+            <button class="q-opt ok">What's your name? <span class="tick">✓</span></button>
+            <button class="q-opt">How old are you?</button>
+            <button class="q-opt">Where are you from?</button>
+          </div>
+          <div class="quiz">
+            <p class="q-prompt">Выбери перевод «Меня зовут Толя»</p>
+            <button class="q-opt bad">I am from Tolya.</button>
+            <button class="q-opt reveal">My name is Tolya. <span class="tick">✓</span></button>
+            <button class="q-opt">Nice to meet Tolya.</button>
+            <div class="q-exp">«I am from…» — это «Я из…» (о месте), а не имя. Имя называют через «My name is…».</div>
+          </div>
+
+          <div class="complete-wrap">
+            <button class="btn-save saved snake-host" data-shape="pill"><span class="chk"></span> Урок пройден!</button>
+          </div>
+
+          <div class="lesson-nav">
+            <button class="btn-back snake-host" data-shape="pill"><span class="barr">←</span> Программа</button>
+            <button class="btn-back snake-host" data-shape="pill">Следующий <span class="barr" style="transform:none">→</span></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ANKI ============ -->
+      <section class="page" data-page="anki" hidden>
+        <div class="mh"><h1>Anki — как учить</h1><p class="mh-tag">Интервальные повторения</p><div class="wave mh-wave"></div></div>
+        <div class="card"><p style="margin:0;line-height:1.6">Anki сама показывает карточку именно тогда, когда ты вот-вот её забудешь. Так слова уходят в долгую память за минимум времени.</p></div>
+        <div class="card">
+          <div class="mono clabel">Шаги установки</div>
+          <ul class="simple-list">
+            <li>Установи Anki Desktop</li>
+            <li>File → Import → выбери tolya_a1.apkg</li>
+            <li>Начни с первой сессии</li>
+          </ul>
+          <div style="margin-top:16px"><button class="btn-load snake-host" data-shape="pill">Перейти к колодам <span class="arr">→</span></button></div>
+        </div>
+        <div style="height:34px"></div>
+      </section>
+
+      <!-- ============ DECKS ============ -->
+      <section class="page" data-page="decks" hidden>
+        <div class="mh"><h1>Колоды</h1><p class="mh-tag">375 заметок · 816 карточек</p><div class="wave mh-wave"></div></div>
+        <div class="card">
+          <div class="mono clabel">Основная</div>
+          <h3 style="margin:0 0 6px;font-size:17px;font-weight:600">tolya_a1.apkg</h3>
+          <p style="margin:0 0 16px;color:var(--ink-2);line-height:1.6">RU→EN, Listening, Picture + саб-колода «Транскрипция» (88 карточек).</p>
+          <button class="btn-load snake-host" data-shape="pill">Скачать .apkg <span class="arr">↓</span></button>
+        </div>
+        <div class="card">
+          <div class="mono clabel">Готовые колоды</div>
+          <ul class="simple-list">
+            <li><a class="link-mono" href="#">Открыть на AnkiWeb →</a></li>
+            <li><a class="link-mono" href="#">Открыть на AnkiWeb →</a></li>
+          </ul>
+        </div>
+        <div style="height:34px"></div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<script>
+(function(){
+  var NS = "http://www.w3.org/2000/svg";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---- SnakeBorder, ported from the handoff TSX to vanilla JS ---- */
+  function attachSnake(host){
+    var shape = host.getAttribute("data-shape") || "pill";
+    var svg = document.createElementNS(NS,"svg");
+    svg.setAttribute("class","snake-svg");
+    svg.setAttribute("data-shape",shape);
+    svg.setAttribute("aria-hidden","true");
+    svg.setAttribute("preserveAspectRatio","none");
+    var path = document.createElementNS(NS,"path");
+    path.setAttribute("class","snake-path");
+    path.setAttribute("pathLength","100");
+    svg.appendChild(path);
+    host.appendChild(svg);
+
+    var base=[], cum=[], amp=4, K=0, raf=0, phase=Math.random()*6.28, running=false;
+    function num(el,prop,fb){ var v=parseFloat(getComputedStyle(el).getPropertyValue(prop)); return isNaN(v)?fb:v; }
+
+    function measure(){
+      var root=document.documentElement;
+      var gap=num(svg,"--snake-gap",14), sw=num(root,"--snake-sw",3);
+      amp=num(root,"--snake-amp",4);
+      var r=host.getBoundingClientRect();
+      if(!r.width || !r.height) return false;
+      var W=Math.round(r.width)+gap*2, H=Math.round(r.height)+gap*2;
+      var rad = shape==="round" ? num(root,"--radius",20)+gap : Math.min(W,H)/2;
+      svg.setAttribute("viewBox","0 0 "+W+" "+H);
+      svg.setAttribute("width",W); svg.setAttribute("height",H);
+      var inset=sw/2+amp+0.5, x0=inset, y0=inset, x1=W-inset, y1=H-inset;
+      var rr=Math.max(0,Math.min(rad,Math.min(x1-x0,y1-y0)/2)), step=5, pts=[];
+      function line(ax,ay,bx,by){ var len=Math.hypot(bx-ax,by-ay), n=Math.max(1,Math.ceil(len/step)); for(var i=0;i<n;i++) pts.push([ax+(bx-ax)*i/n, ay+(by-ay)*i/n]); }
+      function arc(cx,cy,a0,a1){ var n=Math.max(2,Math.ceil(Math.abs(a1-a0)*rr/step)); for(var i=0;i<n;i++){ var a=a0+(a1-a0)*i/n; pts.push([cx+Math.cos(a)*rr, cy+Math.sin(a)*rr]); } }
+      line(x0+rr,y0,x1-rr,y0); arc(x1-rr,y0+rr,-Math.PI/2,0);
+      line(x1,y0+rr,x1,y1-rr); arc(x1-rr,y1-rr,0,Math.PI/2);
+      line(x1-rr,y1,x0+rr,y1); arc(x0+rr,y1-rr,Math.PI/2,Math.PI);
+      line(x0,y1-rr,x0,y0+rr); arc(x0+rr,y0+rr,Math.PI,Math.PI*1.5);
+      base=pts;
+      cum=[0]; for(var i=1;i<base.length;i++) cum[i]=cum[i-1]+Math.hypot(base[i][0]-base[i-1][0], base[i][1]-base[i-1][1]);
+      var last=base[base.length-1];
+      var seg=Math.hypot(base[0][0]-last[0], base[0][1]-last[1]);
+      var total=cum[cum.length-1]+seg;
+      var wl=num(root,"--snake-wavelen",13);
+      var waves=Math.max(4,Math.round(total/wl));
+      K=waves*2*Math.PI/total;
+      return true;
+    }
+    function build(ph){
+      var n=base.length, P=new Array(n);
+      for(var i=0;i<n;i++){
+        var p=base[i], a=base[(i-1+n)%n], b=base[(i+1)%n];
+        var tx=b[0]-a[0], ty=b[1]-a[1], tl=Math.hypot(tx,ty)||1; tx/=tl; ty/=tl;
+        var off=amp*Math.sin(K*cum[i]+ph);
+        P[i]=[p[0]-ty*off, p[1]+tx*off];
+      }
+      function mid(u,v){ return [(u[0]+v[0])/2,(u[1]+v[1])/2]; }
+      var m0=mid(P[n-1],P[0]), d="M"+m0[0].toFixed(1)+" "+m0[1].toFixed(1);
+      for(var i=0;i<n;i++){ var cur=P[i], nx=P[(i+1)%n], m=mid(cur,nx); d+=" Q"+cur[0].toFixed(1)+" "+cur[1].toFixed(1)+" "+m[0].toFixed(1)+" "+m[1].toFixed(1); }
+      return d+"Z";
+    }
+    function draw(){ if(base.length) path.setAttribute("d",build(phase)); }
+    function loop(){ phase+=0.1; draw(); raf=requestAnimationFrame(loop); }
+    function start(){ if(running) return; running=true; measure(); draw(); if(!reduce) raf=requestAnimationFrame(loop); }
+    function stop(){ running=false; cancelAnimationFrame(raf); }
+
+    measure(); draw();
+    host.addEventListener("mouseenter",start);
+    host.addEventListener("mouseleave",stop);
+    host.addEventListener("focusin",start);
+    host.addEventListener("focusout",stop);
+    if(window.ResizeObserver){ new ResizeObserver(function(){ if(measure() && !running) draw(); }).observe(host); }
+  }
+  document.querySelectorAll(".snake-host").forEach(attachSnake);
+
+  /* ---- tab switching ---- */
+  var tabs=document.querySelectorAll(".tab"), pages=document.querySelectorAll(".page");
+  tabs.forEach(function(t){ t.addEventListener("click",function(){
+    var id=t.getAttribute("data-tab");
+    tabs.forEach(function(x){ x.classList.toggle("active", x===t); });
+    pages.forEach(function(p){ p.hidden = p.getAttribute("data-page")!==id; });
+    window.scrollTo(0,0);
+  }); });
+
+  /* ---- play-button press feedback (no audio in preview) ---- */
+  document.querySelectorAll(".ph-play").forEach(function(b){
+    b.addEventListener("click",function(){ b.style.transform="scale(0.9)"; setTimeout(function(){ b.style.transform=""; },120); });
+  });
+})();
+</script>
+</body>
+</html>
