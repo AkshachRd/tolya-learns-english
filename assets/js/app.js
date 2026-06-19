@@ -115,14 +115,14 @@
   }
 
   function completeBtn(id, isDone) {
-    return '<div class="complete-wrap"><button type="button" class="complete-btn' + (isDone ? " done" : "") +
-      '" data-id="' + id + '"><span class="cb-label">' +
+    return '<div class="complete-wrap"><button type="button" class="complete-btn snake-host' + (isDone ? " done" : "") +
+      '" data-shape="pill" data-id="' + id + '"><span class="cb-label">' +
       (isDone ? "Урок пройден!" : "Отметить урок пройденным") + "</span></button></div>";
   }
 
   function spawnConfetti(host) {
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    var colors = ["#7F77DD", "#1D9E75", "#D85A30", "#EF9F27", "#D4537E"];
+    var colors = ["#0c0c0c", "#707070", "#a8a8a8", "#dcdcdc", "#0a0a0a"];
     for (var i = 0; i < 30; i++) {
       var p = document.createElement("span");
       p.className = "confetti-piece";
@@ -139,11 +139,11 @@
 
   function navBtns(nb) {
     var prev = nb.prevId
-      ? '<a class="btn" href="lesson.html#' + nb.prevId + '">← Предыдущий</a>'
-      : '<a class="btn" href="index.html">← Программа</a>';
+      ? '<a class="btn-back snake-host" data-shape="pill" href="lesson.html#' + nb.prevId + '">← Предыдущий</a>'
+      : '<a class="btn-back snake-host" data-shape="pill" href="index.html">← Программа</a>';
     var next = nb.nextId
-      ? '<a class="btn" href="lesson.html#' + nb.nextId + '">Следующий →</a>'
-      : '<a class="btn" href="index.html">Программа →</a>';
+      ? '<a class="btn-back snake-host" data-shape="pill" href="lesson.html#' + nb.nextId + '">Следующий →</a>'
+      : '<a class="btn-back snake-host" data-shape="pill" href="index.html">Программа →</a>';
     return '<div class="lesson-nav">' + prev + next + "</div>";
   }
 
@@ -161,24 +161,26 @@
     var nb = L.lessonNeighbors(DATA, id);
     var done = loadDone();
     app.innerHTML =
-      '<p class="crumb"><a href="index.html">← Программа</a> · Неделя ' + loc.week.id +
+      '<p class="crumb mono"><a href="index.html">← Программа</a> · Неделя ' + loc.week.id +
       " · урок " + loc.position + " из " + loc.weekTotal + "</p>" +
+      '<div class="lesson-body">' +
       "<h1>" + L.escapeHtml(l.title) + "</h1><p><i>" + L.escapeHtml(l.canDo) + "</i></p>" +
-      "<b>Диалог</b>" + l.intro.dialogue.map(function (d) {
+      '<div class="mono block-label">Диалог</div>' + l.intro.dialogue.map(function (d) {
         return "<p>" + L.escapeHtml(d.en) + "<br><span class=\"ru\">" + L.escapeHtml(d.ru) + "</span></p>";
       }).join("") +
-      "<b>Ключевые фразы</b>" + phrases.map(phraseRow).join("") +
-      "<b>Грамматика: " + L.escapeHtml(topic.title || "") + "</b><p>" + L.escapeHtml(l.grammar.note) + "</p>" + embed(topic) +
-      '<b>Разговор с партнёром: ' + L.escapeHtml(l.speakingTask.title) + "</b><p>" + L.escapeHtml(l.speakingTask.context) + "</p>" +
+      '<div class="mono block-label">Ключевые фразы</div>' + phrases.map(phraseRow).join("") +
+      '<div class="mono block-label">Грамматика: ' + L.escapeHtml(topic.title || "") + "</div><p>" + L.escapeHtml(l.grammar.note) + "</p>" + embed(topic) +
+      '<div class="mono block-label">Разговор с партнёром: ' + L.escapeHtml(l.speakingTask.title) + "</div><p>" + L.escapeHtml(l.speakingTask.context) + "</p>" +
       '<div class="speak"><p class="you"><b>Ты:</b> ' + l.speakingTask.you.map(L.escapeHtml).join(" / ") + "</p>" +
       '<p class="tolya"><b>Толя:</b> ' + l.speakingTask.tolya.map(L.escapeHtml).join(" / ") + "</p></div>" +
-      "<b>Самопроверка</b>" + l.quiz.map(function (q, qi) {
+      '<div class="mono block-label">Самопроверка</div>' + l.quiz.map(function (q, qi) {
         return '<div class="quiz" data-lesson="' + l.id + '" data-q="' + qi + '"><p>' + L.escapeHtml(q.prompt) + "</p>" +
           q.options.map(function (opt, oi) {
             return '<button class="quiz-opt" data-i="' + oi + '">' + L.escapeHtml(opt) + "</button>";
           }).join("") + "</div>";
       }).join("") +
       completeBtn(l.id, done.indexOf(l.id) !== -1) +
+      '</div>' +
       navBtns(nb);
     window.scrollTo(0, 0);
   }

@@ -130,3 +130,41 @@ h3 { font-size:16px; font-weight:600; letter-spacing:-0.01em; }
 .lbody { padding:13px 6px 6px; }
 .ltitle { font-size:14.5px; font-weight:500; line-height:1.3; letter-spacing:-0.01em; margin:0 0 5px; }
 .lmeta { font-size:12.5px; color:var(--ink-3); }
+
+/* ============================================================
+   LESSON PAGE COMPONENTS (Task 5)
+   ============================================================ */
+.crumb { margin:18px 36px 0; }
+.crumb a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line-2); }
+.lesson-body { padding:0 36px; }
+.block-label { margin:26px 0 12px; }
+.phrase { display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+.phrase .en { font-size:15px; font-weight:500; } .phrase .ru { color:var(--ink-2); }
+.play { width:36px; height:36px; flex:0 0 36px; border-radius:50%; border:1.5px solid var(--line-2);
+  background:var(--paper); color:var(--ink); display:flex; align-items:center; justify-content:center;
+  transition:background .18s var(--ease), color .18s, border-color .18s, transform .3s var(--spring); }
+.play:hover { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+.play:active { transform:scale(0.9); }
+.play.big { width:48px; height:48px; flex:0 0 48px; font-size:1.1rem; }
+.speak .you { color:var(--ink); font-weight:500; } .speak .tolya { color:var(--ink-2); }
+/* квиз — монохром */
+.quiz { margin:14px 0 0; }
+.quiz-opt { display:block; width:100%; text-align:left; margin:8px 0; padding:12px 16px; border:1.5px solid var(--line-2);
+  border-radius:14px; background:var(--paper); color:var(--ink); font-size:14.5px;
+  transition:border-color .18s, background .18s; }
+.quiz-opt:hover { border-color:var(--ink); }
+.quiz-opt.ok { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+.quiz-opt.bad { color:var(--ink-3); border-color:var(--line); text-decoration:line-through; }
+.quiz-ok-tag { font-family:var(--fs-mono); font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:inherit; margin-left:8px; }
+.quiz-why { display:inline-block; margin:4px 2px 8px; padding:7px 14px; border:1.5px solid var(--line-2); border-radius:999px; background:var(--paper); color:var(--ink-2); font-size:13px; }
+.quiz-why:hover { border-color:var(--ink); color:var(--ink); }
+.quiz-exp { margin:4px 0 10px; padding:12px 16px; border:1.5px solid var(--line-2); border-radius:14px; background:var(--paper-2); color:var(--ink-2); font-size:14px; line-height:1.5; }
+/* завершение */
+.complete-wrap { position:relative; display:flex; justify-content:center; margin-top:28px; }
+.complete-btn { display:inline-flex; align-items:center; gap:10px; border:0; background:var(--ink); color:var(--paper);
+  padding:13px 26px; border-radius:999px; font-size:14px; font-weight:500; transition:transform .3s var(--spring), background .2s, color .2s; }
+.complete-btn:active { transform:scale(0.97); }
+.complete-btn.done { background:var(--paper-2); color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--line-2); }
+.lesson-nav { display:flex; justify-content:space-between; gap:12px; margin:26px 36px 0; }
+.confetti-piece { position:absolute; top:6px; left:50%; width:8px; height:8px; border-radius:2px; pointer-events:none; animation:confettiFly .9s ease-out forwards; }
+@keyframes confettiFly { to { transform:translate(var(--dx), var(--dy)) rotate(var(--rot)); opacity:0; } }
