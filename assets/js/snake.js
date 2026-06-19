@@ -51,6 +51,15 @@
   function reduced() { return typeof matchMedia !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches; }
   function num(el, prop, fb) { var v = parseFloat(getComputedStyle(el).getPropertyValue(prop)); return isNaN(v) ? fb : v; }
 
+  // Shared last-known pointer position — lets a host re-check whether the
+  // cursor is still over it after a resize that didn't fire pointerleave.
+  var lastPx = -1, lastPy = -1, ptrBound = false;
+  function bindPointer() {
+    if (ptrBound || !hasDoc()) return; ptrBound = true;
+    document.addEventListener("pointermove", function (e) { lastPx = e.clientX; lastPy = e.clientY; }, true);
+  }
+  function pointerEl() { return (lastPx < 0 || !hasDoc()) ? null : document.elementFromPoint(lastPx, lastPy); }
+
   function attachSnake(host) {
     if (host.getAttribute("data-snake")) return;
     host.setAttribute("data-snake", "1");
@@ -62,14 +71,15 @@
     path.setAttribute("class", "snake-path"); path.setAttribute("pathLength", "100");
     svg.appendChild(path); host.appendChild(svg);
 
-    var base = [], cum = [], total = 0, amp = 4, K = 0, raf = 0, phase = 0, running = false;
+    var base = [], cum = [], total = 0, amp = 4, K = 0, raf = 0, phase = 0, running = false, shown = false, hostW = 0, hostH = 0;
     function measure() {
       var rootEl = document.documentElement;
       var gap = num(svg, "--snake-gap", 14), sw = num(rootEl, "--snake-sw", 3);
       amp = num(rootEl, "--snake-amp", 4);
       var r = host.getBoundingClientRect();
       if (!r.width || !r.height) return false;
-      var W = Math.round(r.width) + gap * 2, H = Math.round(r.height) + gap * 2;
+      hostW = Math.round(r.width); hostH = Math.round(r.height);
+      var W = hostW + gap * 2, H = hostH + gap * 2;
       var rad = shape === "round" ? num(rootEl, "--radius", 20) + gap : Math.min(W, H) / 2;
       svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.setAttribute("width", W); svg.setAttribute("height", H);
       base = api.samplePerimeter(W, H, rad, sw / 2 + amp + 0.5, 5);
@@ -78,20 +88,33 @@
       return true;
     }
     function draw() { if (base.length) path.setAttribute("d", api.buildPath(base, cum, K, amp, phase)); }
-    function loop() { phase += 0.1; draw(); raf = requestAnimationFrame(loop); }
+    function sizeChanged() { var r = host.getBoundingClientRect(); return Math.round(r.width) !== hostW || Math.round(r.height) !== hostH; }
+    // Re-measure inside the loop when the host changed size, so the ring always
+    // tracks the host even if it resizes mid-animation (ResizeObserver delivery
+    // can lag a frame; this is deterministic).
+    function loop() { if (sizeChanged()) measure(); phase += 0.1; draw(); raf = requestAnimationFrame(loop); }
     function start() { if (running) return; running = true; measure(); draw(); if (!reduced()) raf = requestAnimationFrame(loop); }
     function stop() { running = false; cancelAnimationFrame(raf); }
-    // Drive the animation off the SAME condition that reveals the ring in CSS
-    // (:hover or :focus-visible). Binding start/stop to independent enter/leave
-    // events froze the ring (revealed via focus but stopped on mouseleave) and
-    // left it lingering after a mouse click.
-    function revealed() { return host.matches(":hover") || host.matches(":focus-visible"); }
-    function sync() { if (revealed()) start(); else stop(); }
+    // JS owns BOTH visibility (.snake-on) and animation, so they can never
+    // desync. show/hide are the only entry points.
+    function show() { if (shown) return; shown = true; host.classList.add("snake-on"); start(); }
+    function hide() { if (!shown) return; shown = false; host.classList.remove("snake-on"); stop(); }
+    function pointerOver() { var el = pointerEl(); return !!el && host.contains(el); }
 
     phase = 0; measure(); draw();
-    host.addEventListener("mouseenter", sync); host.addEventListener("mouseleave", sync);
-    host.addEventListener("focusin", sync); host.addEventListener("focusout", sync);
-    if (typeof ResizeObserver !== "undefined") new ResizeObserver(function () { if (measure() && !running) draw(); }).observe(host);
+    host.addEventListener("pointerenter", show);
+    host.addEventListener("pointerleave", hide);
+    host.addEventListener("focus", function () { if (host.matches(":focus-visible")) show(); });
+    host.addEventListener("blur", hide);
+    if (typeof ResizeObserver !== "undefined") new ResizeObserver(function () {
+      measure(); if (!running) draw();
+      // The host can resize out from under a stationary cursor (e.g. the
+      // complete button shrinks on toggle) without firing pointerleave.
+      // If it's shown only because of hover and the pointer is no longer over
+      // it, hide it.
+      if (shown && !host.matches(":focus-visible") && !pointerOver()) hide();
+    }).observe(host);
+    bindPointer();
   }
 
   function refresh() {
