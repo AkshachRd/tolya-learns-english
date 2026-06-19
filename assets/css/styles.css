@@ -89,3 +89,19 @@ h3 { font-size:16px; font-weight:600; letter-spacing:-0.01em; }
   border-style:solid; border-width:11px 0 11px 19px; border-color:transparent transparent transparent #fff; }
 
 @media (prefers-reduced-motion: reduce) { .wave, .wave::after { animation:none; } }
+
+/* ============================================================
+   SNAKE RING (snake.css + stitch.css, ported)
+   ============================================================ */
+.snake-host { position:relative; transition:transform .4s var(--spring); }
+.snake-svg { position:absolute; left:calc(-1*var(--snake-gap)); top:calc(-1*var(--snake-gap)); overflow:visible; pointer-events:none;
+  opacity:0; transform:scale(0.96); transition:opacity .2s var(--ease), transform .4s var(--spring); z-index:6; }
+.snake-svg[data-shape="round"] { --snake-gap:16px; }
+.snake-svg[data-shape="circle"] { --snake-gap:12px; }
+.snake-path { fill:none; stroke:var(--ink); stroke-width:var(--snake-sw); stroke-linecap:round; stroke-linejoin:round;
+  stroke-dasharray:none; vector-effect:non-scaling-stroke; }
+.snakes .snake-host:hover > .snake-svg,
+.snakes .snake-host:focus-within > .snake-svg { opacity:1; transform:scale(1) rotate(0.001deg); }
+.btn-load.snake-host, .btn-back.snake-host, .btn-save.snake-host, .lcard.snake-host, .tab.snake-host { overflow:visible; }
+.lcard.snake-host .ltile { border-radius:var(--radius); }
+.btn.snake-host, .btn-back.snake-host, .complete-btn.snake-host, .lcard.snake-host { overflow:visible; }

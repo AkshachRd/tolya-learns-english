@@ -46,7 +46,67 @@
     return d + "Z";
   }
 
-  var api = { samplePerimeter: samplePerimeter, cumulative: cumulative, waveK: waveK, buildPath: buildPath };
+  var NS = "http://www.w3.org/2000/svg";
+  function hasDoc() { return typeof document !== "undefined"; }
+  function reduced() { return typeof matchMedia !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches; }
+  function num(el, prop, fb) { var v = parseFloat(getComputedStyle(el).getPropertyValue(prop)); return isNaN(v) ? fb : v; }
+
+  function attachSnake(host) {
+    if (host.getAttribute("data-snake")) return;
+    host.setAttribute("data-snake", "1");
+    var shape = host.getAttribute("data-shape") || "pill";
+    var svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("class", "snake-svg"); svg.setAttribute("data-shape", shape);
+    svg.setAttribute("aria-hidden", "true"); svg.setAttribute("preserveAspectRatio", "none");
+    var path = document.createElementNS(NS, "path");
+    path.setAttribute("class", "snake-path"); path.setAttribute("pathLength", "100");
+    svg.appendChild(path); host.appendChild(svg);
+
+    var base = [], cum = [], total = 0, amp = 4, K = 0, raf = 0, phase = 0, running = false;
+    function measure() {
+      var rootEl = document.documentElement;
+      var gap = num(svg, "--snake-gap", 14), sw = num(rootEl, "--snake-sw", 3);
+      amp = num(rootEl, "--snake-amp", 4);
+      var r = host.getBoundingClientRect();
+      if (!r.width || !r.height) return false;
+      var W = Math.round(r.width) + gap * 2, H = Math.round(r.height) + gap * 2;
+      var rad = shape === "round" ? num(rootEl, "--radius", 20) + gap : Math.min(W, H) / 2;
+      svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.setAttribute("width", W); svg.setAttribute("height", H);
+      base = api.samplePerimeter(W, H, rad, sw / 2 + amp + 0.5, 5);
+      var c = api.cumulative(base); cum = c.cum; total = c.total;
+      K = api.waveK(total, num(rootEl, "--snake-wavelen", 13));
+      return true;
+    }
+    function draw() { if (base.length) path.setAttribute("d", api.buildPath(base, cum, K, amp, phase)); }
+    function loop() { phase += 0.1; draw(); raf = requestAnimationFrame(loop); }
+    function start() { if (running) return; running = true; measure(); draw(); if (!reduced()) raf = requestAnimationFrame(loop); }
+    function stop() { running = false; cancelAnimationFrame(raf); }
+
+    phase = 0; measure(); draw();
+    host.addEventListener("mouseenter", start); host.addEventListener("mouseleave", stop);
+    host.addEventListener("focusin", start); host.addEventListener("focusout", stop);
+    if (typeof ResizeObserver !== "undefined") new ResizeObserver(function () { if (measure() && !running) draw(); }).observe(host);
+  }
+
+  function refresh() {
+    if (!hasDoc()) return;
+    var hosts = document.querySelectorAll(".snake-host:not([data-snake])");
+    for (var i = 0; i < hosts.length; i++) attachSnake(hosts[i]);
+  }
+
+  function init() {
+    if (!hasDoc()) return;
+    refresh();
+    var appEl = document.getElementById("app");
+    if (appEl && typeof MutationObserver !== "undefined")
+      new MutationObserver(function () { refresh(); }).observe(appEl, { childList: true, subtree: true });
+  }
+  var api = { samplePerimeter: samplePerimeter, cumulative: cumulative, waveK: waveK, buildPath: buildPath, refresh: refresh, attachSnake: attachSnake };
   if (typeof module !== "undefined" && module.exports) { module.exports = api; }
-  else { root.Snake = api; }   // DOM-слой задачи 3 расширит root.Snake
+  else { root.Snake = api; }
+
+  if (hasDoc()) {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+    else init();
+  }
 })(typeof window !== "undefined" ? window : globalThis);
