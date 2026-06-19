@@ -71,7 +71,7 @@ h3 { font-size:16px; font-weight:600; letter-spacing:-0.01em; }
 /* ---- .btn-back — outline pill ---- */
 .btn-back { border:1.5px solid var(--line-2); background:var(--paper); color:var(--ink);
   padding:8px 16px; height:auto; border-radius:999px; font-size:13px; font-weight:500;
-  display:inline-flex; align-items:center; gap:9px; transition:border-color .2s, transform .4s var(--spring); cursor:pointer; }
+  display:inline-flex; align-items:center; gap:9px; transition:border-color .2s, transform .4s var(--spring); cursor:pointer; text-decoration:none; }
 .btn-back:hover { border-color:var(--ink); }
 
 /* ---- @keyframes for card animations ---- */
@@ -102,7 +102,6 @@ h3 { font-size:16px; font-weight:600; letter-spacing:-0.01em; }
   stroke-dasharray:none; vector-effect:non-scaling-stroke; }
 .snakes .snake-host:hover > .snake-svg,
 .snakes .snake-host:focus-within > .snake-svg { opacity:1; transform:scale(1) rotate(0.001deg); }
-.btn-load.snake-host, .btn-back.snake-host, .btn-save.snake-host, .lcard.snake-host, .tab.snake-host { overflow:visible; }
 .lcard.snake-host .ltile { border-radius:var(--radius); }
 .btn.snake-host, .btn-back.snake-host, .complete-btn.snake-host, .lcard.snake-host { overflow:visible; }
 
