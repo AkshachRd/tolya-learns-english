@@ -94,24 +94,26 @@
 
   function renderAnki() {
     var g = DATA.ankiGuide;
-    app.innerHTML = "<h1>Anki — как учить</h1>" +
-      '<div class="card"><p>Anki — программа интервальных повторений: она сама показывает карточку именно тогда, когда ты вот-вот её забудешь. Так слова уходят в долгую память за минимум времени.</p></div>' +
-      '<section class="card"><h3>Видео-объяснение</h3>' + embed(g) + "</section>" +
-      '<section class="card"><h3>Шаги установки</h3><ol>' +
-      g.steps.map(function (s) { return "<li>" + L.escapeHtml(s) + "</li>"; }).join("") + "</ol>" +
-      '<p><a class="btn" href="decks.html">Перейти к колодам</a></p></section>';
+    app.innerHTML =
+      '<div class="mh"><h1>Anki — как учить</h1><p class="mh-tag">Интервальные повторения</p><div class="wave mh-wave"></div></div>' +
+      '<div class="card"><p style="margin:0;line-height:1.6">Anki — программа интервальных повторений: она сама показывает карточку именно тогда, когда ты вот-вот её забудешь. Так слова уходят в долгую память за минимум времени.</p></div>' +
+      '<h2>Видео-объяснение</h2><div style="padding:0 36px">' + embed(g) + '</div>' +
+      '<div class="card"><div class="mono clabel">Шаги установки</div><ul class="simple-list">' +
+      g.steps.map(function (s) { return '<li>' + L.escapeHtml(s) + '</li>'; }).join('') + '</ul>' +
+      '<div style="margin-top:16px"><a class="btn snake-host" data-shape="pill" href="decks.html">Перейти к колодам <span>→</span></a></div></div>';
   }
 
   function renderDecks() {
     var d = DATA.decks;
-    app.innerHTML = "<h1>Колоды</h1>" +
-      '<section class="card"><h3>' + L.escapeHtml(d.custom.title) + " (основная)</h3><p>" + L.escapeHtml(d.custom.desc) + "</p>" +
-      '<p><a class="btn" href="' + L.escapeHtml(d.custom.file) + '" download>Скачать колоду (.apkg)</a></p></section>' +
-      "<h2>Готовые колоды (усиление потом)</h2>" +
+    app.innerHTML =
+      '<div class="mh"><h1>Колоды</h1><p class="mh-tag">375 заметок · 816 карточек</p><div class="wave mh-wave"></div></div>' +
+      '<div class="card"><div class="mono clabel">Основная</div><h3>' + L.escapeHtml(d.custom.title) + '</h3>' +
+      '<p style="margin:6px 0 16px;color:var(--ink-2);line-height:1.6">' + L.escapeHtml(d.custom.desc) + '</p>' +
+      '<a class="btn snake-host" data-shape="pill" href="' + L.escapeHtml(d.custom.file) + '" download>Скачать .apkg <span>↓</span></a></div>' +
+      '<div class="card"><div class="mono clabel">Готовые колоды</div><ul class="simple-list">' +
       d.recommended.map(function (x) {
-        return '<section class="card"><h3>' + L.escapeHtml(x.title) + "</h3><p>" + L.escapeHtml(x.note) + "</p>" +
-          '<p><a href="' + L.escapeHtml(x.url) + '" target="_blank" rel="noopener">Открыть на AnkiWeb</a></p></section>';
-      }).join("");
+        return '<li><a class="link-mono" href="' + L.escapeHtml(x.url) + '" target="_blank" rel="noopener">' + L.escapeHtml(x.title) + ' →</a></li>';
+      }).join('') + '</ul></div>';
   }
 
   function completeBtn(id, isDone) {

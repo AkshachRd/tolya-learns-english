@@ -193,3 +193,11 @@ h3 { font-size:16px; font-weight:600; letter-spacing:-0.01em; }
 .topt.bad { color:var(--ink-3); border-color:var(--line); text-decoration:line-through; }
 .trainer-foot { display:flex; justify-content:space-between; align-items:center; margin-top:24px; }
 .trainer-foot .score { font-family:var(--fs-mono); font-size:12px; color:var(--ink-2); }
+/* ============================================================
+   ANKI & DECKS PAGES (Task 7)
+   ============================================================ */
+.simple-list { list-style:none; margin:8px 0 0; padding:0; }
+.simple-list li { padding:10px 0; border-top:1px solid var(--line); font-size:14.5px; }
+.simple-list li:first-child { border-top:0; }
+.link-mono { color:var(--ink); text-decoration:none; font-family:var(--fs-mono); font-size:11px; letter-spacing:0.06em; text-transform:uppercase; border-bottom:1px solid var(--line-2); }
+.link-mono:hover { border-color:var(--ink); }
