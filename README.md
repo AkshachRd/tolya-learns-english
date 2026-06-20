@@ -62,12 +62,14 @@
 
 ## Деплой на GitHub Pages
 
-1. Запушь репозиторий в GitHub.
-2. В настройках репозитория: **Settings → Pages → Source → Deploy from branch**.
-3. Выбери ветку `main`, папку `/` (root).
-4. Через минуту сайт будет доступен по адресу `https://<username>.github.io/<repo>/`.
+Деплой автоматический через GitHub Actions ([`.github/workflows/pages.yml`](.github/workflows/pages.yml)): на каждый пуш в `main` собирается чистый сайт (только HTML, `assets/`, `dist/`) и публикуется на Pages.
 
-Сборка не требуется — все файлы статические.
+1. Запушь репозиторий в GitHub.
+2. Один раз: **Settings → Pages → Source → GitHub Actions**.
+3. Дальше каждый пуш в `main` сам деплоит сайт (можно запустить и вручную: вкладка **Actions → Deploy to GitHub Pages → Run workflow**).
+4. Через минуту сайт доступен по адресу `https://<username>.github.io/<repo>/`.
+
+Сборка не требуется — все файлы статические; `.nojekyll` отключает обработку Jekyll.
 
 ---
 
