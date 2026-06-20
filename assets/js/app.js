@@ -273,6 +273,21 @@
   (renderers[page] || function () {})();
   if (page === "lesson") { window.addEventListener("hashchange", renderLesson); }
 
+  // На file:// браузеры держат localStorage отдельно для каждой страницы, поэтому
+  // прогресс не доходит до Главной. Подсказываем открыть через локальный сервер.
+  // Баннер вставляется ВНЕ #app, чтобы перерисовки рендереров его не стирали.
+  if (location.protocol === "file:") {
+    var note = document.createElement("div");
+    note.className = "fileproto-note";
+    note.innerHTML =
+      '<div class="fp-inner">' +
+      '<span class="fp-label">file://</span>' +
+      '<span class="fp-msg">Прогресс не сохраняется при открытии файлом. Запусти <code>python -m http.server</code> и открой через <b>http://localhost:8000</b>.</span>' +
+      '<button type="button" class="fp-x" aria-label="Скрыть">&times;</button></div>';
+    app.parentNode.insertBefore(note, app);
+    note.querySelector(".fp-x").addEventListener("click", function () { note.remove(); });
+  }
+
   app.addEventListener("click", function (e) {
     var tmode = e.target.closest(".tmode");
     if (tmode) { trainerState.mode = tmode.getAttribute("data-mode"); nextRound(); return; }

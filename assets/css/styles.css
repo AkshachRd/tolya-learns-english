@@ -47,6 +47,18 @@ nav a:hover { border-color:var(--ink); color:var(--ink); }
 nav a.active { background:var(--ink); color:var(--paper); border-color:var(--ink); }
 main { max-width:1080px; margin:0 auto; padding:0 0 40px; }
 
+/* подсказка при открытии через file:// (прогресс не сохраняется) */
+.fileproto-note { max-width:1080px; margin:14px auto 0; padding:0 36px; box-sizing:border-box; }
+.fileproto-note .fp-inner { display:flex; align-items:center; gap:12px; padding:11px 16px;
+  background:var(--paper-2); border:1px solid var(--line-2); border-radius:var(--r-sm); }
+.fileproto-note .fp-label { font-family:var(--fs-mono); font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-3); flex:0 0 auto; }
+.fileproto-note .fp-msg { font-size:13px; color:var(--ink-2); line-height:1.45; }
+.fileproto-note code { font-family:var(--fs-mono); font-size:12px; background:var(--paper-3); padding:1px 6px; border-radius:6px; color:var(--ink); }
+.fileproto-note b { color:var(--ink); font-weight:500; }
+.fileproto-note .fp-x { margin-left:auto; flex:0 0 auto; width:26px; height:26px; border-radius:50%; border:0;
+  background:transparent; color:var(--ink-3); font-size:18px; line-height:1; cursor:pointer; transition:background .15s, color .15s; }
+.fileproto-note .fp-x:hover { background:var(--ink); color:var(--paper); }
+
 h1 { font-size:34px; font-weight:500; letter-spacing:-0.02em; line-height:1.05; margin:30px 36px 0; }
 h2 { font-size:17px; font-weight:600; letter-spacing:-0.01em; margin:26px 36px 8px; }
 h3 { font-size:16px; font-weight:600; letter-spacing:-0.01em; }
