@@ -1356,7 +1356,7 @@ window.DATA = {
       "week": 3,
       "ru": "пицца",
       "en": "pizza",
-      "example": "Can I have a pizza, please? I'm hungry after work.",
+      "example": "Can I have a pizza, please? I'm hungry after the night shift.",
       "image": "<img src='openmoji_1F355.png'>"
     },
     {
@@ -3566,7 +3566,7 @@ window.DATA = {
             "title": "Что есть в холодильнике?",
             "context": "Ты — Даня. Толя пришёл домой голодный после ночной смены. Вы решаете, что приготовить: ты спрашиваешь, что есть в холодильнике и что он хочет поесть. Говорите по-английски.",
             "you": [
-              "You're hungry after the night shift. Is there any bread?",
+              "Are you hungry after the night shift? Is there any bread?",
               "Are there any eggs in our fridge?",
               "Have you got any cheese?",
               "What would you like for dinner?"
@@ -3627,8 +3627,8 @@ window.DATA = {
           "intro": {
             "dialogue": [
               {
-                "en": "Good afternoon! What would you like?",
-                "ru": "Добрый день! Что вы будете?"
+                "en": "Good morning! What would you like?",
+                "ru": "Доброе утро! Что вы будете?"
               },
               {
                 "en": "I would like a coffee and a sandwich, please.",
