@@ -732,14 +732,14 @@ window.DATA = {
       "week": 2,
       "ru": "девушка (любимая)",
       "en": "girlfriend",
-      "example": "My girlfriend's name is Anna."
+      "example": "His girlfriend's name is Lena."
     },
     {
       "id": "w2-010",
       "week": 2,
       "ru": "парень (любимый)",
       "en": "boyfriend",
-      "example": "Her boyfriend is from Moscow."
+      "example": "My boyfriend Danya is a frontend developer."
     },
     {
       "id": "w2-011",
@@ -810,14 +810,14 @@ window.DATA = {
       "week": 2,
       "ru": "её",
       "en": "her",
-      "example": "Her name is Anna. Her brother is tall."
+      "example": "Her name is Lena. Her brother is tall."
     },
     {
       "id": "w2-021",
       "week": 2,
       "ru": "наш / наша / наше",
       "en": "our",
-      "example": "Our family is big. Our house is in Moscow."
+      "example": "Our flat is in Yoshkar-Ola. Our home is small."
     },
     {
       "id": "w2-022",
@@ -852,21 +852,21 @@ window.DATA = {
       "week": 2,
       "ru": "вставать",
       "en": "get up",
-      "example": "I get up at seven every morning."
+      "example": "I get up at noon. I work at night."
     },
     {
       "id": "w2-027",
       "week": 2,
       "ru": "идти на работу",
       "en": "go to work",
-      "example": "I go to work at nine o'clock."
+      "example": "I go to work in the evening. I work at night."
     },
     {
       "id": "w2-028",
       "week": 2,
       "ru": "возвращаться домой",
       "en": "come home",
-      "example": "I come home at six in the evening."
+      "example": "I come home in the morning. I'm tired after work."
     },
     {
       "id": "w2-029",
@@ -889,7 +889,7 @@ window.DATA = {
       "week": 2,
       "ru": "спать",
       "en": "sleep",
-      "example": "I sleep eight hours every night.",
+      "example": "I work at night, so I sleep in the day.",
       "image": "<img src='openmoji_1F4A4.png'>"
     },
     {
@@ -904,7 +904,7 @@ window.DATA = {
       "week": 2,
       "ru": "работать",
       "en": "work",
-      "example": "I work from nine to six."
+      "example": "I work in tech support. I work at night."
     },
     {
       "id": "w2-034",
@@ -918,7 +918,7 @@ window.DATA = {
       "week": 2,
       "ru": "готовить",
       "en": "cook",
-      "example": "I cook dinner in the evening.",
+      "example": "Danya and I cook dinner together.",
       "image": "<img src='openmoji_1F373.png'>"
     },
     {
@@ -926,7 +926,7 @@ window.DATA = {
       "week": 2,
       "ru": "смотреть телевизор",
       "en": "watch TV",
-      "example": "I watch TV after dinner.",
+      "example": "We watch TV together after dinner.",
       "image": "<img src='openmoji_1F4FA.png'>"
     },
     {
@@ -1162,7 +1162,7 @@ window.DATA = {
       "week": 2,
       "ru": "Мы вместе ужинаем.",
       "en": "We eat dinner together.",
-      "example": "We eat dinner together every evening."
+      "example": "We eat dinner together before I go to work."
     },
     {
       "id": "w2-070",
@@ -1212,42 +1212,42 @@ window.DATA = {
       "week": 2,
       "ru": "Ты живёшь один?",
       "en": "Do you live alone?",
-      "example": "Do you live alone? — No, I live with my girlfriend."
+      "example": "Do you live alone? — No, I live with my boyfriend, Danya."
     },
     {
       "id": "w2-077",
       "week": 2,
       "ru": "Я живу с родителями.",
       "en": "I live with my parents.",
-      "example": "I live with my parents in Moscow."
+      "example": "My parents live in Krasnodar."
     },
     {
       "id": "w2-078",
       "week": 2,
-      "ru": "Я живу с девушкой.",
-      "en": "I live with my girlfriend.",
-      "example": "I live with my girlfriend. We have a flat in Moscow."
+      "ru": "Я живу с парнем.",
+      "en": "I live with my boyfriend.",
+      "example": "I live with my boyfriend. We have a flat in Yoshkar-Ola."
     },
     {
       "id": "w2-079",
       "week": 2,
       "ru": "Мой рабочий день начинается в девять.",
       "en": "My working day starts at nine.",
-      "example": "My working day starts at nine in the morning."
+      "example": "My working day starts at nine at night."
     },
     {
       "id": "w2-080",
       "week": 2,
       "ru": "Мой рабочий день заканчивается в шесть.",
       "en": "My working day ends at six.",
-      "example": "My working day ends at six in the evening."
+      "example": "My working day ends at six in the morning."
     },
     {
       "id": "w2-081",
       "week": 2,
       "ru": "После работы я иду домой.",
       "en": "After work I go home.",
-      "example": "After work I go home and cook dinner."
+      "example": "After work I go home and sleep. I'm tired."
     },
     {
       "id": "w2-082",
@@ -3107,18 +3107,18 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Расскажи о своей семье",
-            "context": "Ты (девушка) спрашиваешь Толю о его семье. Он отвечает и задаёт вопросы тебе. Говорите по-английски.",
+            "context": "Ты — Даня. Ты спрашиваешь Толю о его семье и о вашем доме. Он отвечает и задаёт вопросы тебе. Говорите по-английски.",
             "you": [
               "Have you got a big family?",
               "Have you got any brothers or sisters?",
-              "What does your mum do?",
-              "Do you live with your family?"
+              "Do your parents live in Krasnodar?",
+              "And do you live alone here?"
             ],
             "tolya": [
               "Not very big. I have got a mum, a dad and a sister.",
               "I have got one sister. Her name is Lena.",
-              "My mum is a teacher. And your mum?",
-              "No, I live with my girlfriend."
+              "Yes, my family is in Krasnodar. And your family?",
+              "No, I live with you. We live together in Yoshkar-Ola."
             ]
           },
           "quiz": [
@@ -3182,8 +3182,8 @@ window.DATA = {
                 "ru": "А чья это сумка?"
               },
               {
-                "en": "It's her bag. Her name is Anna.",
-                "ru": "Это её сумка. Её зовут Анна."
+                "en": "It's her bag. Her name is Lena.",
+                "ru": "Это её сумка. Её зовут Лена."
               }
             ]
           },
@@ -3208,18 +3208,18 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Чьё это?",
-            "context": "Ты (девушка) и Толя разбирают вещи. Ты указываешь на разные предметы и спрашиваешь, чьи они.",
+            "context": "Ты — Даня. Вы с Толей дома разбираете вещи. Ты указываешь на разные предметы и спрашиваешь, чьи они.",
             "you": [
               "Is this your bag?",
               "Whose phone is this?",
               "Have you got our keys?",
-              "Is this her jacket?"
+              "Is this your sister's jacket?"
             ],
             "tolya": [
               "No, it's not my bag. My bag is black.",
-              "It's my phone. Her phone is on the table.",
+              "It's my phone. Your phone is on the table.",
               "Yes, our keys are here.",
-              "Yes, it's her jacket. Her name is Anna."
+              "Yes, it's her jacket. Her name is Lena."
             ]
           },
           "quiz": [
@@ -3250,7 +3250,7 @@ window.DATA = {
               }
             },
             {
-              "prompt": "У Анны есть кошка. Как сказать по-английски «её кошка»?",
+              "prompt": "У Лены есть кошка. Как сказать по-английски «её кошка»?",
               "options": [
                 "his cat",
                 "their cat",
@@ -3258,8 +3258,8 @@ window.DATA = {
               ],
               "answer": 2,
               "explanations": {
-                "0": "«his» — это «его» (мужской род). Анна — женщина, поэтому нужно «her»: her cat.",
-                "1": "«their» — это «их» (множественное число). Речь об одной Анне, поэтому нужно «her»: her cat."
+                "0": "«his» — это «его» (мужской род). Лена — женщина, поэтому нужно «her»: her cat.",
+                "1": "«their» — это «их» (множественное число). Речь об одной Лене, поэтому нужно «her»: her cat."
               }
             }
           ]
@@ -3271,20 +3271,20 @@ window.DATA = {
           "intro": {
             "dialogue": [
               {
-                "en": "What time do you usually get up, Tolya?",
-                "ru": "В какое время ты обычно встаёшь, Толя?"
+                "en": "Tolya, you work at night. What do you do in the day?",
+                "ru": "Толя, ты работаешь ночью. Что ты делаешь днём?"
               },
               {
-                "en": "I usually get up at seven. Then I drink coffee and go to work.",
-                "ru": "Обычно встаю в семь. Потом пью кофе и иду на работу."
+                "en": "I work at night. In the day I sleep and play games.",
+                "ru": "Я работаю ночью. Днём я сплю и играю в игры."
               },
               {
-                "en": "What time do you come home?",
-                "ru": "В какое время ты приходишь домой?"
+                "en": "What time do you get up?",
+                "ru": "В какое время ты встаёшь?"
               },
               {
-                "en": "I come home at six. We eat dinner together.",
-                "ru": "Прихожу домой в шесть. Мы вместе ужинаем."
+                "en": "I get up at noon. We eat dinner before I go to work.",
+                "ru": "Встаю в полдень. Мы ужинаем перед тем, как я иду на работу."
               }
             ]
           },
@@ -3335,18 +3335,18 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Интервью о распорядке дня",
-            "context": "Ты (девушка) берёшь интервью у Толи о его типичном рабочем дне. Задавай вопросы и отвечай на его вопросы про себя.",
+            "context": "Ты — Даня. Ты расспрашиваешь Толю о его дне с ночными сменами. Задавай вопросы и отвечай на его вопросы про себя.",
             "you": [
               "What time do you usually get up?",
-              "Do you have breakfast at home?",
+              "What do you do in the day?",
               "What time do you go to work?",
-              "What do you do in the evening?"
+              "What do we do in the evening?"
             ],
             "tolya": [
-              "I usually get up at seven o'clock.",
-              "Yes, I always have breakfast. I drink coffee and eat bread.",
-              "I go to work at nine. My working day starts then.",
-              "I come home at six. We eat dinner together and watch TV."
+              "I usually get up at noon. I work at night.",
+              "In the day I sleep and play games.",
+              "I go to work in the evening. I'm tired after work.",
+              "We eat dinner together before I go to work."
             ]
           },
           "quiz": [
@@ -3437,18 +3437,18 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Распорядок по дням недели",
-            "context": "Ты (девушка) и Толя планируете неделю. Спрашивай, что он делает в разные дни, и рассказывай о своих планах.",
+            "context": "Ты — Даня. Вы с Толей планируете неделю. Спрашивай, что он делает в разные дни, и рассказывай о своих планах.",
             "you": [
               "What do you do on Monday?",
-              "Do you work on Saturday?",
+              "Do you work at the weekend?",
               "What time do you usually go to bed?",
-              "Do you want to go to the gym on Thursday?"
+              "Do you want to play games on Thursday?"
             ],
             "tolya": [
-              "On Monday I go to work. My working day starts at nine.",
-              "No, I don't work at the weekend. I stay at home.",
-              "I usually go to bed at eleven o'clock.",
-              "Yes! I usually do sport on Thursday. What time?"
+              "On Monday I go to work at night. My shift starts at nine.",
+              "Yes, I work at night. I sleep in the day.",
+              "I go to bed in the morning. I work at night.",
+              "Yes! In the day I'm free. What time?"
             ]
           },
           "quiz": [
