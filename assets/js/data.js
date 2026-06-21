@@ -1892,7 +1892,7 @@ window.DATA = {
       "week": 4,
       "ru": "бегать",
       "en": "run",
-      "example": "In Dead by Daylight you run from the killer.",
+      "example": "I run from the killer in Dead by Daylight.",
       "image": "<img src='openmoji_1F3C3.png'>"
     },
     {
@@ -2848,7 +2848,7 @@ window.DATA = {
           ],
           "grammar": {
             "topicId": "to-be",
-            "note": "Возраст по-английски: I'm twenty-five (years old). Глагол to be здесь тоже нужен — без него нельзя. Сравни: «Мне двадцать пять» vs «I am twenty-five»."
+            "note": "Возраст по-английски: I'm twenty-one (years old). Глагол to be здесь тоже нужен — без него нельзя. Сравни: «Мне двадцать один» vs «I am twenty-one»."
           },
           "speakingTask": {
             "title": "Заполняем анкету на работе",
@@ -4248,13 +4248,13 @@ window.DATA = {
               "Hi! What are you doing right now?",
               "Are you playing on the Switch too?",
               "Are you drinking coffee or tea?",
-              "What is the cat doing?"
+              "What is Lena doing?"
             ],
             "tolya": [
               "Hi! I'm listening to music. It's great!",
               "No, I'm watching Euphoria in the bedroom.",
               "I'm drinking coffee. It's delicious!",
-              "He's sleeping on the sofa. It's so cute!"
+              "She's watching TV in the living room."
             ]
           },
           "quiz": [
