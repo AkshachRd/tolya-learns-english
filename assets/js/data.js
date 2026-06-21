@@ -2450,6 +2450,118 @@ window.DATA = {
       "ru": "Я собираюсь позвонить тебе позже.",
       "en": "I'm going to call you later.",
       "example": "I'm going to call you later, OK?"
+    },
+    {
+      "id": "w1-p01",
+      "week": 1,
+      "ru": "Я из Краснодара.",
+      "en": "I'm from Krasnodar.",
+      "example": "I'm from Krasnodar. Now I live in Yoshkar-Ola."
+    },
+    {
+      "id": "w1-p02",
+      "week": 1,
+      "ru": "Я работаю в техподдержке.",
+      "en": "I work in tech support.",
+      "example": "I work in tech support at night."
+    },
+    {
+      "id": "w1-p03",
+      "week": 1,
+      "ru": "Это мой парень, Даня.",
+      "en": "This is my boyfriend, Danya.",
+      "example": "This is my boyfriend, Danya. He's a frontend developer."
+    },
+    {
+      "id": "w2-p01",
+      "week": 2,
+      "ru": "Я работаю ночью.",
+      "en": "I work at night.",
+      "example": "I work at night, so I sleep in the day."
+    },
+    {
+      "id": "w2-p02",
+      "week": 2,
+      "ru": "Я сплю днём.",
+      "en": "I sleep in the day.",
+      "example": "I work at night and I sleep in the day."
+    },
+    {
+      "id": "w2-p03",
+      "week": 2,
+      "ru": "Я устал после работы.",
+      "en": "I'm tired after work.",
+      "example": "I'm tired after work. I want to sleep."
+    },
+    {
+      "id": "w2-p04",
+      "week": 2,
+      "ru": "Мы живём вместе.",
+      "en": "We live together.",
+      "example": "Danya and I live together in Yoshkar-Ola."
+    },
+    {
+      "id": "w3-p01",
+      "week": 3,
+      "ru": "Можно мне кофе?",
+      "en": "Can I have a coffee, please?",
+      "example": "Can I have a coffee, please? I'm tired."
+    },
+    {
+      "id": "w3-p02",
+      "week": 3,
+      "ru": "Я хочу купить новую игру.",
+      "en": "I want to buy a new game.",
+      "example": "I want to buy a new game for the Switch."
+    },
+    {
+      "id": "w3-p03",
+      "week": 3,
+      "ru": "Я голодный после ночной смены.",
+      "en": "I'm hungry after the night shift.",
+      "example": "I'm hungry after the night shift. Let's eat."
+    },
+    {
+      "id": "w4-p01",
+      "week": 4,
+      "ru": "Я обожаю видеоигры.",
+      "en": "I love video games.",
+      "example": "I love video games. I play every day."
+    },
+    {
+      "id": "w4-p02",
+      "week": 4,
+      "ru": "Хочешь поиграть вечером?",
+      "en": "Do you want to play tonight?",
+      "example": "Do you want to play Dead by Daylight tonight?"
+    },
+    {
+      "id": "w4-p03",
+      "week": 4,
+      "ru": "Это хоррор-игра.",
+      "en": "It's a horror game.",
+      "example": "Hunt: Showdown is great. It's a horror game."
+    },
+    {
+      "id": "w4-p04",
+      "week": 4,
+      "ru": "Давай посмотрим фильм.",
+      "en": "Let's watch a movie.",
+      "example": "Let's watch a movie tonight. The Shining?"
+    },
+    {
+      "id": "w4-p05",
+      "week": 4,
+      "ru": "Мне нравится этот сериал.",
+      "en": "I like this show.",
+      "example": "I like this show. It's Euphoria."
+    },
+    {
+      "id": "w4-p06",
+      "week": 4,
+      "ru": "Давай поиграем на Switch.",
+      "en": "Let's play on the Switch.",
+      "example": "Let's play on the Switch together."
     }
   ],
   "weeks": [
@@ -2612,7 +2724,9 @@ window.DATA = {
             "w1-035",
             "w1-063",
             "w1-064",
-            "w1-065"
+            "w1-065",
+            "w1-p01",
+            "w1-p02"
           ],
           "grammar": {
             "topicId": "articles",
@@ -2858,7 +2972,8 @@ window.DATA = {
             "w1-082",
             "w1-083",
             "w1-084",
-            "w1-085"
+            "w1-085",
+            "w1-p03"
           ],
           "grammar": {
             "topicId": "articles",
@@ -2979,7 +3094,8 @@ window.DATA = {
             "w2-075",
             "w2-076",
             "w2-077",
-            "w2-078"
+            "w2-078",
+            "w2-p04"
           ],
           "grammar": {
             "topicId": "have-got",
@@ -3204,7 +3320,10 @@ window.DATA = {
             "w2-080",
             "w2-081",
             "w2-082",
-            "w2-083"
+            "w2-083",
+            "w2-p01",
+            "w2-p02",
+            "w2-p03"
           ],
           "grammar": {
             "topicId": "present-simple",
@@ -3432,7 +3551,8 @@ window.DATA = {
             "w3-041",
             "w3-042",
             "w3-043",
-            "w3-083"
+            "w3-083",
+            "w3-p03"
           ],
           "grammar": {
             "topicId": "there-is-are",
@@ -3546,7 +3666,8 @@ window.DATA = {
             "w1-066",
             "w1-067",
             "w1-069",
-            "w1-079"
+            "w1-079",
+            "w3-p01"
           ],
           "grammar": {
             "topicId": "would-like",
@@ -3663,7 +3784,8 @@ window.DATA = {
             "w3-082",
             "w1-066",
             "w1-067",
-            "w1-071"
+            "w1-071",
+            "w3-p02"
           ],
           "grammar": {
             "topicId": "there-is-are",
@@ -3899,7 +4021,10 @@ window.DATA = {
             "w4-076",
             "w4-077",
             "w4-078",
-            "w4-079"
+            "w4-079",
+            "w4-p01",
+            "w4-p03",
+            "w4-p05"
           ],
           "grammar": {
             "topicId": "like-ing",
@@ -4222,7 +4347,10 @@ window.DATA = {
             "w4-071",
             "w4-072",
             "w4-073",
-            "w4-080"
+            "w4-080",
+            "w4-p02",
+            "w4-p04",
+            "w4-p06"
           ],
           "grammar": {
             "topicId": "present-continuous",
