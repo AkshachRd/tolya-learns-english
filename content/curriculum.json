@@ -4449,363 +4449,52 @@
   },
   "transcription": {
     "intro": "Транскрипция — это значки в [квадратных скобках], которыми в словаре записано, как слово звучит. Зная их, ты прочитаешь и произнесёшь любое новое слово, даже не слыша его. Ниже — все звуки английского с примером и озвучкой, а потом — тренажёр.",
-    "video": {
-      "videoId": "wpulXyoMik8",
-      "videoUrl": "https://www.youtube.com/watch?v=wpulXyoMik8"
-    },
+    "video": {"videoId": "wpulXyoMik8", "videoUrl": "https://www.youtube.com/watch?v=wpulXyoMik8"},
     "sounds": [
-      {
-        "id": "snd-i",
-        "category": "vowel",
-        "symbol": "ɪ",
-        "word": "sit",
-        "ipa": "sɪt",
-        "hint": "Краткое расслабленное «и»"
-      },
-      {
-        "id": "snd-ii",
-        "category": "vowel",
-        "symbol": "i",
-        "word": "see",
-        "ipa": "si",
-        "hint": "Долгое «и»"
-      },
-      {
-        "id": "snd-e",
-        "category": "vowel",
-        "symbol": "ɛ",
-        "word": "bed",
-        "ipa": "bɛd",
-        "hint": "Звук «э» как в «эти»"
-      },
-      {
-        "id": "snd-ae",
-        "category": "vowel",
-        "symbol": "æ",
-        "word": "cat",
-        "ipa": "kæt",
-        "hint": "Среднее между «э» и «а», широкий рот"
-      },
-      {
-        "id": "snd-uh",
-        "category": "vowel",
-        "symbol": "ʌ",
-        "word": "cup",
-        "ipa": "kʌp",
-        "hint": "Короткое «а» под ударением"
-      },
-      {
-        "id": "snd-aa",
-        "category": "vowel",
-        "symbol": "ɑ",
-        "word": "arm",
-        "ipa": "ɑrm",
-        "hint": "Открытое заднее «а» (амер., r произносится)"
-      },
-      {
-        "id": "snd-o",
-        "category": "vowel",
-        "symbol": "ɑ",
-        "word": "hot",
-        "ipa": "hɑt",
-        "hint": "Открытое «а» вместо британского «о» (амер.)"
-      },
-      {
-        "id": "snd-oo",
-        "category": "vowel",
-        "symbol": "ɔ",
-        "word": "saw",
-        "ipa": "sɔ",
-        "hint": "Округлённое «о», губы вперёд"
-      },
-      {
-        "id": "snd-u",
-        "category": "vowel",
-        "symbol": "ʊ",
-        "word": "book",
-        "ipa": "bʊk",
-        "hint": "Краткое «у»"
-      },
-      {
-        "id": "snd-uu",
-        "category": "vowel",
-        "symbol": "u",
-        "word": "blue",
-        "ipa": "blu",
-        "hint": "Долгое «у», губы трубочкой"
-      },
-      {
-        "id": "snd-er",
-        "category": "vowel",
-        "symbol": "ɝ",
-        "word": "bird",
-        "ipa": "bɝd",
-        "hint": "«ёр» с произносимым r (амер.)"
-      },
-      {
-        "id": "snd-schwa",
-        "category": "vowel",
-        "symbol": "ə",
-        "word": "ago",
-        "ipa": "əgoʊ",
-        "hint": "Нейтральный безударный «э» — самый частый звук"
-      },
-      {
-        "id": "snd-ei",
-        "category": "diphthong",
-        "symbol": "eɪ",
-        "word": "day",
-        "ipa": "deɪ",
-        "hint": "«эй» — скольжение от «э» к «и»"
-      },
-      {
-        "id": "snd-ai",
-        "category": "diphthong",
-        "symbol": "aɪ",
-        "word": "my",
-        "ipa": "maɪ",
-        "hint": "«ай»"
-      },
-      {
-        "id": "snd-oi",
-        "category": "diphthong",
-        "symbol": "ɔɪ",
-        "word": "boy",
-        "ipa": "bɔɪ",
-        "hint": "«ой»"
-      },
-      {
-        "id": "snd-au",
-        "category": "diphthong",
-        "symbol": "aʊ",
-        "word": "now",
-        "ipa": "naʊ",
-        "hint": "«ау»"
-      },
-      {
-        "id": "snd-ou",
-        "category": "diphthong",
-        "symbol": "oʊ",
-        "word": "go",
-        "ipa": "goʊ",
-        "hint": "«оу» (амер.)"
-      },
-      {
-        "id": "snd-ia",
-        "category": "diphthong",
-        "symbol": "ɪr",
-        "word": "ear",
-        "ipa": "ɪr",
-        "hint": "«ир» — гласный + r (амер.)"
-      },
-      {
-        "id": "snd-ea",
-        "category": "diphthong",
-        "symbol": "ɛr",
-        "word": "air",
-        "ipa": "ɛr",
-        "hint": "«эр» — гласный + r (амер.)"
-      },
-      {
-        "id": "snd-ua",
-        "category": "diphthong",
-        "symbol": "ʊr",
-        "word": "tour",
-        "ipa": "tʊr",
-        "hint": "«ур» — гласный + r (амер.)"
-      },
-      {
-        "id": "snd-p",
-        "category": "consonant",
-        "symbol": "p",
-        "word": "pen",
-        "ipa": "pɛn",
-        "hint": "«п» с придыханием в начале слова"
-      },
-      {
-        "id": "snd-b",
-        "category": "consonant",
-        "symbol": "b",
-        "word": "bad",
-        "ipa": "bæd",
-        "hint": "«б», звонкий"
-      },
-      {
-        "id": "snd-t",
-        "category": "consonant",
-        "symbol": "t",
-        "word": "tea",
-        "ipa": "ti",
-        "hint": "«т», кончик языка у бугорков за зубами"
-      },
-      {
-        "id": "snd-d",
-        "category": "consonant",
-        "symbol": "d",
-        "word": "dog",
-        "ipa": "dɔg",
-        "hint": "«д», звонкий"
-      },
-      {
-        "id": "snd-k",
-        "category": "consonant",
-        "symbol": "k",
-        "word": "key",
-        "ipa": "ki",
-        "hint": "«к» с придыханием"
-      },
-      {
-        "id": "snd-g",
-        "category": "consonant",
-        "symbol": "g",
-        "word": "gas",
-        "ipa": "gæs",
-        "hint": "«г», звонкий"
-      },
-      {
-        "id": "snd-ch",
-        "category": "consonant",
-        "symbol": "tʃ",
-        "word": "cheese",
-        "ipa": "tʃiz",
-        "hint": "«ч»"
-      },
-      {
-        "id": "snd-dzh",
-        "category": "consonant",
-        "symbol": "dʒ",
-        "word": "jam",
-        "ipa": "dʒæm",
-        "hint": "«дж», звонкий"
-      },
-      {
-        "id": "snd-f",
-        "category": "consonant",
-        "symbol": "f",
-        "word": "fish",
-        "ipa": "fɪʃ",
-        "hint": "«ф»"
-      },
-      {
-        "id": "snd-v",
-        "category": "consonant",
-        "symbol": "v",
-        "word": "van",
-        "ipa": "væn",
-        "hint": "«в»"
-      },
-      {
-        "id": "snd-th",
-        "category": "consonant",
-        "symbol": "θ",
-        "word": "thin",
-        "ipa": "θɪn",
-        "hint": "Глухой межзубный: язык между зубами, «с»-образно"
-      },
-      {
-        "id": "snd-dh",
-        "category": "consonant",
-        "symbol": "ð",
-        "word": "this",
-        "ipa": "ðɪs",
-        "hint": "Звонкий межзубный: язык между зубами, «з»-образно"
-      },
-      {
-        "id": "snd-s",
-        "category": "consonant",
-        "symbol": "s",
-        "word": "sun",
-        "ipa": "sʌn",
-        "hint": "«с»"
-      },
-      {
-        "id": "snd-z",
-        "category": "consonant",
-        "symbol": "z",
-        "word": "zoo",
-        "ipa": "zu",
-        "hint": "«з»"
-      },
-      {
-        "id": "snd-sh",
-        "category": "consonant",
-        "symbol": "ʃ",
-        "word": "shop",
-        "ipa": "ʃɑp",
-        "hint": "«ш», мягче русского"
-      },
-      {
-        "id": "snd-zh",
-        "category": "consonant",
-        "symbol": "ʒ",
-        "word": "vision",
-        "ipa": "vɪʒən",
-        "hint": "«ж», мягкий"
-      },
-      {
-        "id": "snd-h",
-        "category": "consonant",
-        "symbol": "h",
-        "word": "hat",
-        "ipa": "hæt",
-        "hint": "Лёгкий выдох «х»"
-      },
-      {
-        "id": "snd-m",
-        "category": "consonant",
-        "symbol": "m",
-        "word": "man",
-        "ipa": "mæn",
-        "hint": "«м»"
-      },
-      {
-        "id": "snd-n",
-        "category": "consonant",
-        "symbol": "n",
-        "word": "no",
-        "ipa": "noʊ",
-        "hint": "«н»"
-      },
-      {
-        "id": "snd-ng",
-        "category": "consonant",
-        "symbol": "ŋ",
-        "word": "sing",
-        "ipa": "sɪŋ",
-        "hint": "Носовой «н» задней частью языка (как «нг»)"
-      },
-      {
-        "id": "snd-l",
-        "category": "consonant",
-        "symbol": "l",
-        "word": "leg",
-        "ipa": "lɛg",
-        "hint": "«л»"
-      },
-      {
-        "id": "snd-r",
-        "category": "consonant",
-        "symbol": "r",
-        "word": "red",
-        "ipa": "rɛd",
-        "hint": "«р» без вибрации, язык назад"
-      },
-      {
-        "id": "snd-w",
-        "category": "consonant",
-        "symbol": "w",
-        "word": "wet",
-        "ipa": "wɛt",
-        "hint": "«у»-образный согласный, губы трубочкой"
-      },
-      {
-        "id": "snd-y",
-        "category": "consonant",
-        "symbol": "j",
-        "word": "yes",
-        "ipa": "jɛs",
-        "hint": "«й»"
-      }
+      {"id": "snd-i", "category": "vowel", "symbol": "ɪ", "word": "sit", "ipa": "sɪt", "hint": "Краткое расслабленное «и»"},
+      {"id": "snd-ii", "category": "vowel", "symbol": "i", "word": "see", "ipa": "si", "hint": "Долгое «и»"},
+      {"id": "snd-e", "category": "vowel", "symbol": "ɛ", "word": "bed", "ipa": "bɛd", "hint": "Звук «э» как в «эти»"},
+      {"id": "snd-ae", "category": "vowel", "symbol": "æ", "word": "cat", "ipa": "kæt", "hint": "Среднее между «э» и «а», широкий рот"},
+      {"id": "snd-uh", "category": "vowel", "symbol": "ʌ", "word": "cup", "ipa": "kʌp", "hint": "Короткое «а» под ударением"},
+      {"id": "snd-aa", "category": "vowel", "symbol": "ɑ", "word": "arm", "ipa": "ɑrm", "hint": "Открытое заднее «а» (амер., r произносится)"},
+      {"id": "snd-o", "category": "vowel", "symbol": "ɑ", "word": "hot", "ipa": "hɑt", "hint": "Открытое «а» вместо британского «о» (амер.)"},
+      {"id": "snd-oo", "category": "vowel", "symbol": "ɔ", "word": "saw", "ipa": "sɔ", "hint": "Округлённое «о», губы вперёд"},
+      {"id": "snd-u", "category": "vowel", "symbol": "ʊ", "word": "book", "ipa": "bʊk", "hint": "Краткое «у»"},
+      {"id": "snd-uu", "category": "vowel", "symbol": "u", "word": "blue", "ipa": "blu", "hint": "Долгое «у», губы трубочкой"},
+      {"id": "snd-er", "category": "vowel", "symbol": "ɝ", "word": "bird", "ipa": "bɝd", "hint": "«ёр» с произносимым r (амер.)"},
+      {"id": "snd-schwa", "category": "vowel", "symbol": "ə", "word": "ago", "ipa": "əgoʊ", "hint": "Нейтральный безударный «э» — самый частый звук"},
+      {"id": "snd-ei", "category": "diphthong", "symbol": "eɪ", "word": "day", "ipa": "deɪ", "hint": "«эй» — скольжение от «э» к «и»"},
+      {"id": "snd-ai", "category": "diphthong", "symbol": "aɪ", "word": "my", "ipa": "maɪ", "hint": "«ай»"},
+      {"id": "snd-oi", "category": "diphthong", "symbol": "ɔɪ", "word": "boy", "ipa": "bɔɪ", "hint": "«ой»"},
+      {"id": "snd-au", "category": "diphthong", "symbol": "aʊ", "word": "now", "ipa": "naʊ", "hint": "«ау»"},
+      {"id": "snd-ou", "category": "diphthong", "symbol": "oʊ", "word": "go", "ipa": "goʊ", "hint": "«оу» (амер.)"},
+      {"id": "snd-ia", "category": "diphthong", "symbol": "ɪr", "word": "ear", "ipa": "ɪr", "hint": "«ир» — гласный + r (амер.)"},
+      {"id": "snd-ea", "category": "diphthong", "symbol": "ɛr", "word": "air", "ipa": "ɛr", "hint": "«эр» — гласный + r (амер.)"},
+      {"id": "snd-ua", "category": "diphthong", "symbol": "ʊr", "word": "tour", "ipa": "tʊr", "hint": "«ур» — гласный + r (амер.)"},
+      {"id": "snd-p", "category": "consonant", "symbol": "p", "word": "pen", "ipa": "pɛn", "hint": "«п» с придыханием в начале слова"},
+      {"id": "snd-b", "category": "consonant", "symbol": "b", "word": "bad", "ipa": "bæd", "hint": "«б», звонкий"},
+      {"id": "snd-t", "category": "consonant", "symbol": "t", "word": "tea", "ipa": "ti", "hint": "«т», кончик языка у бугорков за зубами"},
+      {"id": "snd-d", "category": "consonant", "symbol": "d", "word": "dog", "ipa": "dɔg", "hint": "«д», звонкий"},
+      {"id": "snd-k", "category": "consonant", "symbol": "k", "word": "key", "ipa": "ki", "hint": "«к» с придыханием"},
+      {"id": "snd-g", "category": "consonant", "symbol": "g", "word": "gas", "ipa": "gæs", "hint": "«г», звонкий"},
+      {"id": "snd-ch", "category": "consonant", "symbol": "tʃ", "word": "cheese", "ipa": "tʃiz", "hint": "«ч»"},
+      {"id": "snd-dzh", "category": "consonant", "symbol": "dʒ", "word": "jam", "ipa": "dʒæm", "hint": "«дж», звонкий"},
+      {"id": "snd-f", "category": "consonant", "symbol": "f", "word": "fish", "ipa": "fɪʃ", "hint": "«ф»"},
+      {"id": "snd-v", "category": "consonant", "symbol": "v", "word": "van", "ipa": "væn", "hint": "«в»"},
+      {"id": "snd-th", "category": "consonant", "symbol": "θ", "word": "thin", "ipa": "θɪn", "hint": "Глухой межзубный: язык между зубами, «с»-образно"},
+      {"id": "snd-dh", "category": "consonant", "symbol": "ð", "word": "this", "ipa": "ðɪs", "hint": "Звонкий межзубный: язык между зубами, «з»-образно"},
+      {"id": "snd-s", "category": "consonant", "symbol": "s", "word": "sun", "ipa": "sʌn", "hint": "«с»"},
+      {"id": "snd-z", "category": "consonant", "symbol": "z", "word": "zoo", "ipa": "zu", "hint": "«з»"},
+      {"id": "snd-sh", "category": "consonant", "symbol": "ʃ", "word": "shop", "ipa": "ʃɑp", "hint": "«ш», мягче русского"},
+      {"id": "snd-zh", "category": "consonant", "symbol": "ʒ", "word": "vision", "ipa": "vɪʒən", "hint": "«ж», мягкий"},
+      {"id": "snd-h", "category": "consonant", "symbol": "h", "word": "hat", "ipa": "hæt", "hint": "Лёгкий выдох «х»"},
+      {"id": "snd-m", "category": "consonant", "symbol": "m", "word": "man", "ipa": "mæn", "hint": "«м»"},
+      {"id": "snd-n", "category": "consonant", "symbol": "n", "word": "no", "ipa": "noʊ", "hint": "«н»"},
+      {"id": "snd-ng", "category": "consonant", "symbol": "ŋ", "word": "sing", "ipa": "sɪŋ", "hint": "Носовой «н» задней частью языка (как «нг»)"},
+      {"id": "snd-l", "category": "consonant", "symbol": "l", "word": "leg", "ipa": "lɛg", "hint": "«л»"},
+      {"id": "snd-r", "category": "consonant", "symbol": "r", "word": "red", "ipa": "rɛd", "hint": "«р» без вибрации, язык назад"},
+      {"id": "snd-w", "category": "consonant", "symbol": "w", "word": "wet", "ipa": "wɛt", "hint": "«у»-образный согласный, губы трубочкой"},
+      {"id": "snd-y", "category": "consonant", "symbol": "j", "word": "yes", "ipa": "jɛs", "hint": "«й»"}
     ]
   }
 }
