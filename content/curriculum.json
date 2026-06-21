@@ -1284,7 +1284,7 @@
       "week": 3,
       "ru": "сыр",
       "en": "cheese",
-      "example": "I would like a cheese sandwich.",
+      "example": "I would like a cheese sandwich after the night shift.",
       "image": "<img src='openmoji_1F9C0.png'>"
     },
     {
@@ -1292,7 +1292,7 @@
       "week": 3,
       "ru": "яйцо / яйца",
       "en": "egg / eggs",
-      "example": "There are two eggs in the fridge.",
+      "example": "There are two eggs in our fridge.",
       "image": "<img src='openmoji_1F95A.png'>"
     },
     {
@@ -1356,7 +1356,7 @@
       "week": 3,
       "ru": "пицца",
       "en": "pizza",
-      "example": "Can I have a pizza, please?",
+      "example": "Can I have a pizza, please? I'm hungry after work.",
       "image": "<img src='openmoji_1F355.png'>"
     },
     {
@@ -1364,7 +1364,7 @@
       "week": 3,
       "ru": "бургер",
       "en": "burger",
-      "example": "I would like a burger, please.",
+      "example": "I would like a burger, please. Danya wants one too.",
       "image": "<img src='openmoji_1F354.png'>"
     },
     {
@@ -1428,7 +1428,7 @@
       "week": 3,
       "ru": "кофе",
       "en": "coffee",
-      "example": "I would like a coffee, please.",
+      "example": "I would like a coffee, please. I'm tired after the night shift.",
       "image": "<img src='openmoji_2615.png'>"
     },
     {
@@ -1578,7 +1578,7 @@
       "week": 3,
       "ru": "Я голоден. / Я голодна.",
       "en": "I am hungry.",
-      "example": "I am hungry. Can we go to a cafe?"
+      "example": "I am hungry after the night shift. Can we go to a cafe?"
     },
     {
       "id": "w3-042",
@@ -1600,7 +1600,7 @@
       "week": 3,
       "ru": "столик",
       "en": "table",
-      "example": "There is a table near the window.",
+      "example": "There is a table near the window. Let's sit there.",
       "image": "<img src='openmoji_1F4BA.png'>"
     },
     {
@@ -1615,7 +1615,7 @@
       "week": 3,
       "ru": "магазин",
       "en": "shop",
-      "example": "There is a big shop near my house.",
+      "example": "There is a big shop near our house in Yoshkar-Ola.",
       "image": "<img src='openmoji_1F6D2.png'>"
     },
     {
@@ -1623,7 +1623,7 @@
       "week": 3,
       "ru": "рынок",
       "en": "market",
-      "example": "There is a market in the city centre.",
+      "example": "There is a market in the city centre of Yoshkar-Ola.",
       "image": "<img src='openmoji_1F3EA.png'>"
     },
     {
@@ -1653,7 +1653,7 @@
       "week": 3,
       "ru": "дорого",
       "en": "expensive",
-      "example": "This bag is very expensive!"
+      "example": "This new game is very expensive!"
     },
     {
       "id": "w3-052",
@@ -1730,28 +1730,28 @@
       "week": 3,
       "ru": "У вас есть...?",
       "en": "Have you got...?",
-      "example": "Have you got any apples? — Yes, of course."
+      "example": "Have you got this game for the Switch? — Yes, of course."
     },
     {
       "id": "w3-063",
       "week": 3,
       "ru": "Можно мне это, пожалуйста?",
       "en": "Can I have this, please?",
-      "example": "Can I have this, please? — Sure, here you are."
+      "example": "Can I have this game, please? — Sure, here you are."
     },
     {
       "id": "w3-064",
       "week": 3,
       "ru": "Есть... (ед. ч.)",
       "en": "There is...",
-      "example": "There is a cafe on this street."
+      "example": "There is a nice cafe near our house in Yoshkar-Ola."
     },
     {
       "id": "w3-065",
       "week": 3,
       "ru": "Есть... (мн. ч.)",
       "en": "There are...",
-      "example": "There are two cafes near the station."
+      "example": "There are two cafes near our house."
     },
     {
       "id": "w3-066",
@@ -1786,7 +1786,7 @@
       "week": 3,
       "ru": "В холодильнике есть молоко.",
       "en": "There is some milk in the fridge.",
-      "example": "There is some milk in the fridge. Do you want some?"
+      "example": "There is some milk in our fridge. Do you want some?"
     },
     {
       "id": "w3-071",
@@ -1821,7 +1821,7 @@
       "week": 3,
       "ru": "Здесь есть два кафе.",
       "en": "There are two cafes here.",
-      "example": "There are two cafes here. Let's go to the cheap one."
+      "example": "There are two cafes near our house. Let's go to the cheap one."
     },
     {
       "id": "w3-076",
@@ -1870,14 +1870,14 @@
       "week": 3,
       "ru": "в центре города",
       "en": "in the city centre",
-      "example": "There is a big market in the city centre."
+      "example": "There is a big market in the city centre of Yoshkar-Ola."
     },
     {
       "id": "w3-083",
       "week": 3,
       "ru": "Пойдём в кафе!",
       "en": "Let's go to a cafe!",
-      "example": "I'm hungry. Let's go to a cafe!"
+      "example": "I'm hungry after the night shift. Let's go to a cafe!"
     },
     {
       "id": "w4-001",
@@ -3564,10 +3564,10 @@
           },
           "speakingTask": {
             "title": "Что есть в холодильнике?",
-            "context": "Ты (девушка) и Толя решаете, что приготовить. Ты спрашиваешь, что есть в холодильнике и что он хочет поесть.",
+            "context": "Ты — Даня. Толя пришёл домой голодный после ночной смены. Вы решаете, что приготовить: ты спрашиваешь, что есть в холодильнике и что он хочет поесть. Говорите по-английски.",
             "you": [
-              "I am hungry. Is there any bread?",
-              "Are there any eggs in the fridge?",
+              "You're hungry after the night shift. Is there any bread?",
+              "Are there any eggs in our fridge?",
               "Have you got any cheese?",
               "What would you like for dinner?"
             ],
@@ -3679,16 +3679,16 @@
           },
           "speakingTask": {
             "title": "Ролевая игра: в кафе",
-            "context": "Ты (девушка) — официантка в кафе. Толя — клиент. Он делает заказ по-английски.",
+            "context": "Ты — официант в кафе утром, после ночной смены Толи. Толя — клиент, он делает заказ по-английски. (Эту роль отыгрывает Даня.)",
             "you": [
-              "Good afternoon! What would you like?",
+              "Good morning! What would you like?",
               "Of course! Anything else?",
               "Would you like a small or a large coffee?",
               "Here you are. Enjoy your meal!"
             ],
             "tolya": [
-              "I would like a pizza and a salad, please.",
-              "Can I have a glass of orange juice too, please?",
+              "I would like a sandwich and a salad, please.",
+              "Can I have a large coffee too, please? I'm tired after the night shift.",
               "A large coffee, please.",
               "Thank you! It looks delicious."
             ]
@@ -3796,18 +3796,18 @@
             "note": "Заметь: this — «это» (рядом), that — «то» (вдали). «How much is this?» — сколько стоит это (что рядом)? «How much is that?» — сколько стоит то (что вдали)? В русском разница не так заметна, в английском она важна."
           },
           "speakingTask": {
-            "title": "Ролевая игра: в магазине",
-            "context": "Ты (девушка) — продавец на рынке. Толя — покупатель. Он спрашивает о ценах и делает покупку.",
+            "title": "Ролевая игра: в магазине игр",
+            "context": "Ты — продавец в магазине игр. Толя — покупатель, он хочет купить новую игру для Switch и спрашивает о ценах по-английски. (Эту роль отыгрывает Даня.)",
             "you": [
               "Good morning! Can I help you?",
-              "This apple is forty roubles.",
-              "That cake is one hundred roubles. Anything else?",
-              "That is one hundred and forty roubles in total."
+              "This new game is ninety roubles.",
+              "That game is one hundred roubles. Anything else?",
+              "That is one hundred and ninety roubles in total."
             ],
             "tolya": [
-              "Good morning! How much is this apple?",
-              "And how much is that cake?",
-              "Can I have the apple and the cake, please?",
+              "Good morning! I want to buy a new game. How much is this game?",
+              "And how much is that game for the Switch?",
+              "Can I have this game, please?",
               "Here you are. Thank you!"
             ]
           },
@@ -3911,15 +3911,15 @@
           },
           "speakingTask": {
             "title": "Опиши свой район",
-            "context": "Ты (девушка) спрашиваешь Толю о его районе в Москве. Он рассказывает, что там есть.",
+            "context": "Ты — новый знакомый Толи из онлайн-игры. Ты спрашиваешь его про район в Йошкар-Оле, где он живёт с Даней. Он рассказывает, что там есть. (Эту роль отыгрывает Даня.)",
             "you": [
-              "Is there a supermarket near your house?",
+              "Is there a supermarket near your house in Yoshkar-Ola?",
               "Are there any cafes near you?",
               "Is there a market in your area?",
               "What is that big building over there?"
             ],
             "tolya": [
-              "Yes, there is a big supermarket near my house.",
+              "Yes, there is a big supermarket near our house.",
               "Yes, there are two cafes. One is cheap and one is expensive.",
               "No, there is no market. But there is a big shop.",
               "That is a cinema. There are films every day."
