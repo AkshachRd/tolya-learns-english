@@ -4243,18 +4243,18 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Что происходит прямо сейчас?",
-            "context": "Ты — Даня. Ты звонишь Толе с работы и спрашиваешь, что он сейчас делает дома. Он отвечает про себя и про то, что происходит вокруг.",
+            "context": "Ты — друг Толи. Ты звонишь и спрашиваешь, что Толя и Даня сейчас делают дома. Толя отвечает про себя и про Даню.",
             "you": [
               "Hi! What are you doing right now?",
               "Are you playing on the Switch too?",
               "Are you drinking coffee or tea?",
-              "What is Lena doing?"
+              "What is Danya doing?"
             ],
             "tolya": [
               "Hi! I'm listening to music. It's great!",
               "No, I'm watching Euphoria in the bedroom.",
               "I'm drinking coffee. It's delicious!",
-              "She's watching TV in the living room."
+              "He's playing on the Switch. He loves Mario Kart!"
             ]
           },
           "quiz": [
