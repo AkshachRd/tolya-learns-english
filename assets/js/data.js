@@ -94,7 +94,7 @@ window.DATA = {
       "week": 1,
       "ru": "Добрый день!",
       "en": "Good afternoon!",
-      "example": "Good afternoon! I'm Anna."
+      "example": "Good afternoon! I'm Max, your new coworker."
     },
     {
       "id": "w1-005",
@@ -150,7 +150,7 @@ window.DATA = {
       "week": 1,
       "ru": "Как тебя зовут?",
       "en": "What's your name?",
-      "example": "Hi! What's your name? I'm Anna."
+      "example": "Hi! What's your name? I'm Max."
     },
     {
       "id": "w1-013",
@@ -206,7 +206,7 @@ window.DATA = {
       "week": 1,
       "ru": "Я из России.",
       "en": "I'm from Russia.",
-      "example": "Hi! I'm from Russia. Where are you from?"
+      "example": "Hi! I'm from Russia, from Krasnodar. Where are you from?"
     },
     {
       "id": "w1-021",
@@ -218,16 +218,16 @@ window.DATA = {
     {
       "id": "w1-022",
       "week": 1,
-      "ru": "Я живу в Москве.",
-      "en": "I live in Moscow.",
-      "example": "I'm from Russia. I live in Moscow."
+      "ru": "Я живу в Йошкар-Оле.",
+      "en": "I live in Yoshkar-Ola.",
+      "example": "I'm from Krasnodar. Now I live in Yoshkar-Ola."
     },
     {
       "id": "w1-023",
       "week": 1,
       "ru": "Я русский. / Я русская.",
       "en": "I'm Russian.",
-      "example": "I'm Russian and I'm from Moscow."
+      "example": "I'm Russian and I'm from Krasnodar."
     },
     {
       "id": "w1-024",
@@ -248,14 +248,14 @@ window.DATA = {
       "week": 1,
       "ru": "Мы из России.",
       "en": "We're from Russia.",
-      "example": "We're from Russia. We live in Moscow."
+      "example": "We're from Russia. We live in Yoshkar-Ola."
     },
     {
       "id": "w1-027",
       "week": 1,
       "ru": "Я инженер.",
       "en": "I'm an engineer.",
-      "example": "I'm an engineer. I work in Moscow."
+      "example": "I'm an engineer. I work in Krasnodar."
     },
     {
       "id": "w1-028",
@@ -283,7 +283,7 @@ window.DATA = {
       "week": 1,
       "ru": "Я программист.",
       "en": "I'm a programmer.",
-      "example": "I'm a programmer. I work from home."
+      "example": "Danya is a programmer. He works from home."
     },
     {
       "id": "w1-032",
@@ -507,14 +507,14 @@ window.DATA = {
       "week": 1,
       "ru": "Это мой друг.",
       "en": "This is my friend.",
-      "example": "This is my friend Tolya. He's from Russia."
+      "example": "This is my friend Tolya. He's from Krasnodar."
     },
     {
       "id": "w1-064",
       "week": 1,
       "ru": "Это моя подруга.",
       "en": "This is my girlfriend.",
-      "example": "This is my girlfriend. Her name is Anna."
+      "example": "This is my girlfriend. Her name is Marie."
     },
     {
       "id": "w1-065",
@@ -2577,8 +2577,8 @@ window.DATA = {
           "intro": {
             "dialogue": [
               {
-                "en": "Hi! I'm Anna. What's your name?",
-                "ru": "Привет! Я Анна. Как тебя зовут?"
+                "en": "Hi! I'm Max. I'm new on the night shift. What's your name?",
+                "ru": "Привет! Я Макс. Я новенький в ночной смене. Как тебя зовут?"
               },
               {
                 "en": "Hello! My name is Tolya. Nice to meet you!",
@@ -2620,8 +2620,8 @@ window.DATA = {
             "note": "Заметь: I'm (I am), you're (you are), he's (he is), she's (she is) — это глагол to be. Он нужен там, где в русском его нет: «Я студент» = I'm a student."
           },
           "speakingTask": {
-            "title": "Знакомство на вечеринке",
-            "context": "Ты (девушка) играешь нового человека на вечеринке. Толя подходит знакомиться по-английски.",
+            "title": "Знакомство с новым коллегой",
+            "context": "Ты играешь нового коллегу в ночную смену в техподдержке. Толя знакомится по-английски.",
             "you": [
               "Hi! What's your name?",
               "Where are you from?",
@@ -2630,7 +2630,7 @@ window.DATA = {
             ],
             "tolya": [
               "Hi! My name is Tolya.",
-              "I'm from Russia. And you?",
+              "I'm from Krasnodar. And you?",
               "I'm great, thanks!",
               "Nice to meet you too!"
             ]
@@ -2688,16 +2688,16 @@ window.DATA = {
                 "ru": "Итак, откуда ты, Толя?"
               },
               {
-                "en": "I'm from Russia. I live in Moscow. And you?",
-                "ru": "Я из России. Живу в Москве. А ты?"
+                "en": "I'm from Krasnodar. Now I live in Yoshkar-Ola. And you?",
+                "ru": "Я из Краснодара. Сейчас живу в Йошкар-Оле. А ты?"
               },
               {
                 "en": "I'm from Germany. What do you do?",
                 "ru": "Я из Германии. Кем ты работаешь?"
               },
               {
-                "en": "I'm a programmer. And you?",
-                "ru": "Я программист. А ты?"
+                "en": "I work in tech support. And you?",
+                "ru": "Я работаю в техподдержке. А ты?"
               },
               {
                 "en": "I'm a student. I study at university.",
@@ -2733,8 +2733,8 @@ window.DATA = {
             "note": "Заметь артикль a/an перед профессиями: I'm a teacher, I'm an engineer. «a» — перед согласным звуком, «an» — перед гласным. В русском так не говорят, в английском артикль обязателен."
           },
           "speakingTask": {
-            "title": "Интервью — знакомство",
-            "context": "Ты (девушка) берёшь интервью у Толи, как будто вы только что познакомились на языковом курсе.",
+            "title": "Разговор с новым коллегой",
+            "context": "Ты — новый коллега в ночную смену. Расспроси Толю, откуда он и кем работает.",
             "you": [
               "Where are you from?",
               "What do you do?",
@@ -2742,10 +2742,10 @@ window.DATA = {
               "How old are you?"
             ],
             "tolya": [
-              "I'm from Russia. I live in Moscow.",
-              "I'm a programmer. I work in an office.",
+              "I'm from Krasnodar. I live in Yoshkar-Ola.",
+              "I work in tech support. I work at night.",
               "Yes, I like it. It's interesting.",
-              "I'm twenty-five years old."
+              "I'm twenty-one years old."
             ]
           },
           "quiz": [
@@ -2801,8 +2801,8 @@ window.DATA = {
                 "ru": "Сколько тебе лет, Толя?"
               },
               {
-                "en": "I'm twenty-five. And you?",
-                "ru": "Мне двадцать пять. А тебе?"
+                "en": "I'm twenty-one. And you?",
+                "ru": "Мне двадцать один. А тебе?"
               },
               {
                 "en": "I'm twenty years old.",
@@ -2851,15 +2851,15 @@ window.DATA = {
             "note": "Возраст по-английски: I'm twenty-five (years old). Глагол to be здесь тоже нужен — без него нельзя. Сравни: «Мне двадцать пять» vs «I am twenty-five»."
           },
           "speakingTask": {
-            "title": "Мини-перепись населения",
-            "context": "Ты (девушка) задаёшь Толе вопросы, как будто заполняешь анкету на английском.",
+            "title": "Заполняем анкету на работе",
+            "context": "Ты — новый коллега и заполняешь анкету для Толи. Задай ему вопросы по-английски.",
             "you": [
               "How old are you?",
               "What's your phone number?",
               "How many people are in your family?"
             ],
             "tolya": [
-              "I'm twenty-five years old.",
+              "I'm twenty-one years old.",
               "It's nine one six, five five five, zero one.",
               "There are four people in my family."
             ]
@@ -2913,32 +2913,36 @@ window.DATA = {
           "intro": {
             "dialogue": [
               {
-                "en": "Hi! I'm Anna. Nice to meet you!",
-                "ru": "Привет! Я Анна. Приятно познакомиться!"
+                "en": "Hi! I'm Max. Nice to meet you!",
+                "ru": "Привет! Я Макс. Приятно познакомиться!"
               },
               {
-                "en": "Hi Anna! I'm Tolya. Nice to meet you too!",
-                "ru": "Привет, Анна! Я Толя. Мне тоже приятно!"
+                "en": "Hi Max! I'm Tolya. Nice to meet you too!",
+                "ru": "Привет, Макс! Я Толя. Мне тоже приятно!"
               },
               {
                 "en": "Where are you from, Tolya?",
                 "ru": "Откуда ты, Толя?"
               },
               {
-                "en": "I'm from Russia. I'm a programmer. And you?",
-                "ru": "Я из России. Я программист. А ты?"
+                "en": "I'm from Krasnodar. I work in tech support. And you?",
+                "ru": "Я из Краснодара. Я работаю в техподдержке. А ты?"
               },
               {
                 "en": "I'm from Germany. I'm a student. I'm twenty years old.",
                 "ru": "Я из Германии. Я студентка. Мне двадцать лет."
               },
               {
-                "en": "Great! Do you speak English?",
-                "ru": "Здорово! Ты говоришь по-английски?"
+                "en": "Nice! And this is my boyfriend, Danya. He's a frontend developer.",
+                "ru": "Здорово! А это мой парень, Даня. Он фронтенд-разработчик."
               },
               {
-                "en": "Yes! A little. I'm learning.",
-                "ru": "Да! Немного. Я учу."
+                "en": "Hello, Danya! Do you speak English?",
+                "ru": "Привет, Даня! Ты говоришь по-английски?"
+              },
+              {
+                "en": "Yes! A little. We're learning together.",
+                "ru": "Да! Немного. Мы учим вместе."
               }
             ]
           },
@@ -2981,7 +2985,7 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Полное знакомство — финальная сцена",
-            "context": "Разыграйте сцену: вы встречаетесь первый раз на вечеринке. Говорите только по-английски от начала до конца.",
+            "context": "Разыграйте сцену: вы — новый коллега, знакомитесь с Толей в ночную смену. Говорите только по-английски от начала до конца.",
             "you": [
               "Hi! What's your name?",
               "Nice to meet you, Tolya! Where are you from?",
@@ -2991,9 +2995,9 @@ window.DATA = {
             ],
             "tolya": [
               "Hi! I'm Tolya. And you?",
-              "I'm from Russia. I live in Moscow. And you?",
-              "I'm a programmer. I work in an office.",
-              "I'm twenty-five years old.",
+              "I'm from Krasnodar. I live in Yoshkar-Ola. And you?",
+              "I work in tech support. I work at night.",
+              "I'm twenty-one years old.",
               "A little. I'm learning. But I want to speak well!"
             ]
           },
