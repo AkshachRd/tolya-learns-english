@@ -1892,7 +1892,7 @@ window.DATA = {
       "week": 4,
       "ru": "бегать",
       "en": "run",
-      "example": "I like running in the park.",
+      "example": "In Dead by Daylight you run from the killer.",
       "image": "<img src='openmoji_1F3C3.png'>"
     },
     {
@@ -1984,7 +1984,7 @@ window.DATA = {
       "week": 4,
       "ru": "Мне нравится смотреть фильмы.",
       "en": "I like watching films.",
-      "example": "I like watching films in the evening."
+      "example": "I like watching films with Danya in the evening."
     },
     {
       "id": "w4-015",
@@ -2012,7 +2012,7 @@ window.DATA = {
       "week": 4,
       "ru": "Мне нравится играть в игры.",
       "en": "I like playing games.",
-      "example": "I like playing games on my phone."
+      "example": "I like playing games on the Switch with Danya."
     },
     {
       "id": "w4-019",
@@ -2089,7 +2089,7 @@ window.DATA = {
       "week": 4,
       "ru": "Она сейчас смотрит телевизор.",
       "en": "She's watching TV.",
-      "example": "She's watching TV. Don't call her now."
+      "example": "She's watching TV. It's a horror movie."
     },
     {
       "id": "w4-030",
@@ -2103,7 +2103,7 @@ window.DATA = {
       "week": 4,
       "ru": "Я сейчас слушаю музыку.",
       "en": "I'm listening to music.",
-      "example": "I'm listening to music. It's so relaxing!"
+      "example": "I'm listening to music after the night shift."
     },
     {
       "id": "w4-032",
@@ -2117,7 +2117,7 @@ window.DATA = {
       "week": 4,
       "ru": "Он сейчас готовит обед.",
       "en": "He's cooking lunch.",
-      "example": "He's cooking lunch. It smells good!"
+      "example": "Danya is cooking lunch. It smells good!"
     },
     {
       "id": "w4-034",
@@ -2131,7 +2131,7 @@ window.DATA = {
       "week": 4,
       "ru": "Я сейчас не сплю, я работаю.",
       "en": "I'm not sleeping, I'm working.",
-      "example": "I'm not sleeping, I'm working on my English!"
+      "example": "I'm not sleeping, I'm working the night shift."
     },
     {
       "id": "w4-036",
@@ -2152,7 +2152,7 @@ window.DATA = {
       "week": 4,
       "ru": "Я собираюсь пойти в кино.",
       "en": "I'm going to go to the cinema.",
-      "example": "I'm going to go to the cinema on Saturday."
+      "example": "I'm going to go to the cinema to see Mickey 17."
     },
     {
       "id": "w4-039",
@@ -2173,7 +2173,7 @@ window.DATA = {
       "week": 4,
       "ru": "Давай посмотрим фильм!",
       "en": "Let's watch a film!",
-      "example": "I'm bored. Let's watch a film!"
+      "example": "I'm bored. Let's watch a film! Borat?"
     },
     {
       "id": "w4-042",
@@ -2365,14 +2365,14 @@ window.DATA = {
       "week": 4,
       "ru": "Я сейчас занят.",
       "en": "I'm busy right now.",
-      "example": "Sorry, I'm busy right now. Let's talk later."
+      "example": "Sorry, I'm busy right now. I'm playing Hunt: Showdown."
     },
     {
       "id": "w4-069",
       "week": 4,
       "ru": "Я хочу пойти куда-нибудь в субботу.",
       "en": "I want to go somewhere on Saturday.",
-      "example": "I want to go somewhere on Saturday. Any ideas?"
+      "example": "I want to go somewhere on Saturday, like Novorossiysk."
     },
     {
       "id": "w4-070",
@@ -2386,14 +2386,14 @@ window.DATA = {
       "week": 4,
       "ru": "Я собираюсь остаться дома.",
       "en": "I'm going to stay at home.",
-      "example": "I'm going to stay at home and watch films."
+      "example": "I'm going to stay at home and play on the Switch."
     },
     {
       "id": "w4-072",
       "week": 4,
       "ru": "Давай встретимся в субботу!",
       "en": "Let's meet on Saturday!",
-      "example": "Let's meet on Saturday! We can go to the park."
+      "example": "Let's meet on Saturday! We can play on the Switch."
     },
     {
       "id": "w4-073",
@@ -2435,7 +2435,7 @@ window.DATA = {
       "week": 4,
       "ru": "У меня есть хобби.",
       "en": "I've got a hobby.",
-      "example": "I've got a hobby. I love drawing."
+      "example": "I've got a hobby. I love video games."
     },
     {
       "id": "w4-079",
@@ -2449,7 +2449,7 @@ window.DATA = {
       "week": 4,
       "ru": "Я собираюсь позвонить тебе позже.",
       "en": "I'm going to call you later.",
-      "example": "I'm going to call you later, OK?"
+      "example": "I'm going to call you later, after my shift."
     },
     {
       "id": "w1-p01",
@@ -3985,12 +3985,12 @@ window.DATA = {
                 "ru": "Что ты любишь делать по выходным?"
               },
               {
-                "en": "I love swimming and I like reading books. What about you?",
-                "ru": "Я обожаю плавать и люблю читать книги. А ты?"
+                "en": "I love playing video games and I like watching Euphoria. What about you?",
+                "ru": "Я обожаю играть в видеоигры и люблю смотреть «Эйфорию». А ты?"
               },
               {
-                "en": "I like watching films, but I hate getting up early!",
-                "ru": "Я люблю смотреть фильмы, но ненавижу вставать рано!"
+                "en": "I like watching horror films, but I hate getting up early!",
+                "ru": "Я люблю смотреть хорроры, но ненавижу вставать рано!"
               },
               {
                 "en": "Me too! I don't like cooking either.",
@@ -4036,32 +4036,32 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Что мы любим?",
-            "context": "Ты (девушка) и Толя рассказываете друг другу о своих вкусах и хобби. Используйте like/love/hate + -ing.",
+            "context": "Ты — Даня. Вы с Толей рассказываете друг другу о своих вкусах и хобби. Используйте like/love/hate + -ing.",
             "you": [
               "What do you like doing at weekends?",
               "Do you like cooking?",
-              "I love swimming! Do you like swimming too?",
+              "I love playing video games! Do you like playing too?",
               "What do you hate doing?"
             ],
             "tolya": [
-              "I like watching films and listening to music at weekends.",
+              "I like playing Death Stranding and watching Euphoria at weekends.",
               "No, I don't like cooking. I hate cooking!",
-              "Yes, I like swimming. It's fun!",
+              "Yes, I love playing games. It's fun!",
               "I hate getting up early. It's terrible!"
             ]
           },
           "quiz": [
             {
-              "prompt": "Как сказать «Она обожает плавать»?",
+              "prompt": "Как сказать «Он обожает играть в видеоигры»?",
               "options": [
-                "She loves swim.",
-                "She loves swimming.",
-                "She love to swim."
+                "He loves play video games.",
+                "He loves playing video games.",
+                "He love to play video games."
               ],
               "answer": 1,
               "explanations": {
-                "0": "После love/like/hate нужна форма глагола на -ing, а не инфинитив без to. Правильно: She loves SWIMMING.",
-                "2": "Два недочёта: с she нужно loves (не love) — это главная ошибка. Форма to swim тоже допустима, но в курсе мы используем loves swimming — более частый вариант для A1."
+                "0": "После love/like/hate нужна форма глагола на -ing, а не инфинитив без to. Правильно: He loves PLAYING video games.",
+                "2": "Два недочёта: с he нужно loves (не love) — это главная ошибка. Форма to play тоже допустима, но в курсе мы используем loves playing — более частый вариант для A1."
               }
             },
             {
@@ -4099,12 +4099,12 @@ window.DATA = {
           "intro": {
             "dialogue": [
               {
-                "en": "Can you swim?",
-                "ru": "Ты умеешь плавать?"
+                "en": "Can you play Hunt: Showdown?",
+                "ru": "Ты умеешь играть в Hunt: Showdown?"
               },
               {
-                "en": "Yes, I can swim! But I can't dive. Can you cook?",
-                "ru": "Да, умею плавать! Но нырять не умею. Ты умеешь готовить?"
+                "en": "Yes, I can play for hours! But I can't cook. Can you cook?",
+                "ru": "Да, могу играть часами! Но готовить не умею. Ты умеешь готовить?"
               },
               {
                 "en": "I can cook a little. And I can play the guitar!",
@@ -4140,18 +4140,18 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Что мы умеем?",
-            "context": "Ты (девушка) и Толя рассказываете, что умеете и не умеете делать. Используйте can и can't.",
+            "context": "Ты — Даня. Вы с Толей рассказываете, что умеете и не умеете делать. Используйте can и can't.",
             "you": [
-              "Can you swim?",
+              "Can you play Hunt: Showdown?",
               "Can you cook? I can't cook at all!",
               "I can sing a little. Can you play the guitar?",
               "What can you do really well?"
             ],
             "tolya": [
-              "Yes, I can swim. I go to the pool every week.",
+              "Yes, I can play Hunt: Showdown for hours!",
               "Yes, I can cook. I like cooking!",
               "No, I can't play the guitar. But I can sing!",
-              "I can draw. I love drawing!"
+              "I can play Death Stranding really well. I love it!"
             ]
           },
           "quiz": [
@@ -4207,16 +4207,16 @@ window.DATA = {
                 "ru": "Привет! Что ты сейчас делаешь?"
               },
               {
-                "en": "I'm reading a book. And I'm drinking coffee.",
-                "ru": "Читаю книгу. И пью кофе."
+                "en": "I'm watching Euphoria. And I'm drinking coffee.",
+                "ru": "Смотрю «Эйфорию». И пью кофе."
               },
               {
-                "en": "Nice! I'm watching TV. My brother is cooking lunch.",
-                "ru": "Здорово! Я сейчас смотрю телевизор. Мой брат сейчас готовит обед."
+                "en": "Nice! Danya is playing on the Switch right now.",
+                "ru": "Здорово! Даня сейчас играет на Switch."
               },
               {
-                "en": "Are they playing football in the park?",
-                "ru": "Они сейчас играют в футбол в парке?"
+                "en": "Is he playing Mario Kart?",
+                "ru": "Он сейчас играет в Mario Kart?"
               }
             ]
           },
@@ -4243,18 +4243,18 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Что происходит прямо сейчас?",
-            "context": "Ты (девушка) звонишь Толе и спрашиваешь, что он и другие сейчас делают. Он отвечает про себя и про окружающих.",
+            "context": "Ты — Даня. Ты звонишь Толе с работы и спрашиваешь, что он сейчас делает дома. Он отвечает про себя и про то, что происходит вокруг.",
             "you": [
               "Hi! What are you doing right now?",
-              "Is your sister watching TV too?",
+              "Are you playing on the Switch too?",
               "Are you drinking coffee or tea?",
-              "What is your mum doing?"
+              "What is the cat doing?"
             ],
             "tolya": [
               "Hi! I'm listening to music. It's great!",
-              "No, she's reading a book in her room.",
+              "No, I'm watching Euphoria in the bedroom.",
               "I'm drinking coffee. It's delicious!",
-              "She's cooking dinner. It smells amazing!"
+              "He's sleeping on the sofa. It's so cute!"
             ]
           },
           "quiz": [
@@ -4310,16 +4310,16 @@ window.DATA = {
                 "ru": "Что ты собираешься делать на этих выходных?"
               },
               {
-                "en": "I'm going to stay at home on Saturday. Would you like to go to the cinema on Sunday?",
-                "ru": "В субботу я собираюсь остаться дома. Хочешь пойти в кино в воскресенье?"
+                "en": "I'm going to stay at home and play on the Switch. Would you like to play Dead by Daylight tonight?",
+                "ru": "Я собираюсь остаться дома и поиграть на Switch. Хочешь сегодня вечером поиграть в Dead by Daylight?"
               },
               {
-                "en": "Yes, I'd love to! What time? Let's meet at six o'clock.",
-                "ru": "Да, с удовольствием! В котором часу? Давай встретимся в шесть."
+                "en": "Yes, I'd love to! And then let's watch a movie. The Shining?",
+                "ru": "Да, с удовольствием! А потом давай посмотрим фильм. «Сияние»?"
               },
               {
-                "en": "That sounds great! Let's meet at the entrance.",
-                "ru": "Звучит здорово! Встретимся у входа."
+                "en": "That sounds great! Let's play first, then watch the film.",
+                "ru": "Звучит здорово! Давай сначала поиграем, а потом посмотрим фильм."
               }
             ]
           },
@@ -4362,18 +4362,18 @@ window.DATA = {
           },
           "speakingTask": {
             "title": "Планируем выходные вместе",
-            "context": "Итоговое задание курса! Ты (девушка) и Толя планируете провести выходные вместе по-английски. Предложите занятия, примите или откажитесь, договоритесь о времени и месте встречи.",
+            "context": "Итоговое задание курса! Вечер пятницы. Ты — Даня. Договоритесь с Толей, во что поиграть сегодня и какой фильм посмотреть на выходных. Предложите занятия, примите приглашение и договоритесь о времени.",
             "you": [
-              "What are you going to do this weekend?",
-              "Would you like to go to the park on Saturday?",
-              "Let's meet at two o'clock near the entrance!",
-              "And on Sunday — would you like to go to the cinema?"
+              "What are you going to do tonight?",
+              "Would you like to play on the Switch first?",
+              "Let's play at eight o'clock, then watch a movie!",
+              "And on Sunday — would you like to watch Mickey 17?"
             ],
             "tolya": [
-              "I'm going to stay at home on Saturday morning. What about you?",
+              "I'm going to play Dead by Daylight tonight. What about you?",
               "Yes, I'd love to! That sounds great! What time?",
-              "Perfect! It's a deal! I'm going to bring a coffee.",
-              "Yes, I'd love to! Let's meet at six o'clock. Would you like to have dinner after?"
+              "Perfect! It's a deal! I'm going to make some coffee.",
+              "Yes, I'd love to! Let's watch it at six o'clock. Would you like to order pizza after?"
             ]
           },
           "quiz": [
@@ -4404,7 +4404,7 @@ window.DATA = {
               }
             },
             {
-              "prompt": "Друг говорит «Would you like to play tennis?». Ты соглашаешься. Что сказать?",
+              "prompt": "Даня говорит «Would you like to play Dead by Daylight?». Ты соглашаешься. Что сказать?",
               "options": [
                 "Yes, I like.",
                 "Yes, I'd love to!",
