@@ -1224,9 +1224,9 @@ window.DATA = {
     {
       "id": "w2-078",
       "week": 2,
-      "ru": "Я живу с парнем.",
-      "en": "I live with my boyfriend.",
-      "example": "I live with my boyfriend. We have a flat in Yoshkar-Ola."
+      "ru": "Я живу с девушкой.",
+      "en": "I live with my girlfriend.",
+      "example": "I live with my boyfriend, Danya. We have a flat in Yoshkar-Ola."
     },
     {
       "id": "w2-079",
@@ -3340,7 +3340,7 @@ window.DATA = {
               "What time do you usually get up?",
               "What do you do in the day?",
               "What time do you go to work?",
-              "What do we do in the evening?"
+              "What do you do in the evening?"
             ],
             "tolya": [
               "I usually get up at noon. I work at night.",
@@ -3447,7 +3447,7 @@ window.DATA = {
             "tolya": [
               "On Monday I go to work at night. My shift starts at nine.",
               "Yes, I work at night. I sleep in the day.",
-              "I go to bed in the morning. I work at night.",
+              "I usually go to bed at six in the morning. I work at night.",
               "Yes! In the day I'm free. What time?"
             ]
           },
