@@ -262,7 +262,7 @@
       "week": 1,
       "ru": "Я студент. / Я студентка.",
       "en": "I'm a student.",
-      "example": "I'm a student at Moscow University."
+      "example": "She's a student at university."
     },
     {
       "id": "w1-029",
@@ -325,14 +325,14 @@
       "week": 1,
       "ru": "один",
       "en": "one",
-      "example": "I have one sister."
+      "example": "I have one brother."
     },
     {
       "id": "w1-038",
       "week": 1,
       "ru": "два",
       "en": "two",
-      "example": "I have two brothers."
+      "example": "She has two brothers."
     },
     {
       "id": "w1-039",
@@ -465,7 +465,7 @@
       "week": 1,
       "ru": "Сколько тебе лет?",
       "en": "How old are you?",
-      "example": "How old are you? — I'm twenty-five."
+      "example": "How old are you? — I'm twenty-one."
     },
     {
       "id": "w1-058",
@@ -684,7 +684,7 @@
       "week": 2,
       "ru": "сестра",
       "en": "sister",
-      "example": "I have got one sister. Her name is Lena.",
+      "example": "His sister's name is Lena.",
       "image": "<img src='openmoji_1F467.png'>"
     },
     {
@@ -692,7 +692,7 @@
       "week": 2,
       "ru": "брат",
       "en": "brother",
-      "example": "My brother is twenty years old.",
+      "example": "My brother's name is Vlad.",
       "image": "<img src='openmoji_1F466.png'>"
     },
     {
@@ -732,7 +732,7 @@
       "week": 2,
       "ru": "девушка (любимая)",
       "en": "girlfriend",
-      "example": "His girlfriend's name is Lena."
+      "example": "His girlfriend's name is Marina."
     },
     {
       "id": "w2-010",
@@ -3061,16 +3061,16 @@
                 "ru": "Толя, у тебя большая семья?"
               },
               {
-                "en": "Not very big. I have got a mum, a dad and a sister.",
-                "ru": "Не очень. У меня есть мама, папа и сестра."
+                "en": "Not very big. I have got a mum and a brother.",
+                "ru": "Не очень. У меня есть мама и брат."
               },
               {
-                "en": "What does your sister do?",
-                "ru": "Кем работает твоя сестра?"
+                "en": "What's your brother's name?",
+                "ru": "Как зовут твоего брата?"
               },
               {
-                "en": "She's a student. And your family?",
-                "ru": "Она студентка. А твоя семья?"
+                "en": "His name is Vlad. And your family?",
+                "ru": "Его зовут Влад. А твоя семья?"
               }
             ]
           },
@@ -3103,7 +3103,7 @@
           ],
           "grammar": {
             "topicId": "have-got",
-            "note": "Have got = «есть у меня». I have got a sister = У меня есть сестра. Отрицание: I haven't got. Вопрос: Have you got…? В разговорной речи часто сокращают: I've got, she's got."
+            "note": "Have got = «есть у меня». I have got a brother = У меня есть брат. Отрицание: I haven't got. Вопрос: Have you got…? В разговорной речи часто сокращают: I've got, she's got."
           },
           "speakingTask": {
             "title": "Расскажи о своей семье",
@@ -3111,13 +3111,13 @@
             "you": [
               "Have you got a big family?",
               "Have you got any brothers or sisters?",
-              "Do your parents live in Krasnodar?",
+              "Does your family live in Krasnodar?",
               "And do you live alone here?"
             ],
             "tolya": [
-              "Not very big. I have got a mum, a dad and a sister.",
-              "I have got one sister. Her name is Lena.",
-              "Yes, my family is in Krasnodar. And your family?",
+              "Not very big. I have got a mum and a brother.",
+              "Yes, I have got one brother. His name is Vlad.",
+              "Yes, my mum Susanna and Vlad live in Krasnodar. And your family?",
               "No, I live with you. We live together in Yoshkar-Ola."
             ]
           },
@@ -3213,13 +3213,13 @@
               "Is this your bag?",
               "Whose phone is this?",
               "Have you got our keys?",
-              "Is this your sister's jacket?"
+              "Is this your brother's jacket?"
             ],
             "tolya": [
               "No, it's not my bag. My bag is black.",
               "It's my phone. Your phone is on the table.",
               "Yes, our keys are here.",
-              "Yes, it's her jacket. Her name is Lena."
+              "Yes, it's his jacket. His name is Vlad."
             ]
           },
           "quiz": [
